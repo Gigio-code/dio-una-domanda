@@ -63,23 +63,6 @@
   max-width: 65ch;
   line-height: 1.6;
 }
-.co-gallery {
-  align-items: start;
-}
-.co-img-card summary {
-  cursor: pointer;
-  font-size: 1.18rem;
-  color: var(--cream);
-  padding-block: 0.45rem;
-}
-.co-img-card[open] summary {
-  margin-bottom: 0.8rem;
-}
-.co-img-card summary .co-simbolo {
-  display: inline;
-  margin-right: 0.35em;
-  font-size: 1.25em;
-}
 :focus-visible {
   outline: 2px solid var(--cream);
   outline-offset: 3px;

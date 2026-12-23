@@ -43,10 +43,15 @@ for (const route of routes) assert(sitemap.includes("<loc>" + origin + route + "
 copyFileSync("dist/sitemap-0.xml", "dist/sitemap.xml");
 console.log(routes.length + " pagine verificate, " + links + " collegamenti interni.");
 
-const gallery = pages.get("/mito-e-sacro/sacro-profano/");
-const illustrations = [...gallery.matchAll(/<img\b[^>]*src="\/(scene\/[^"]+)"[^>]*>/g)];
-assert.equal(new Set(illustrations.map((match) => match[1])).size, 8);
-for (const [image, file] of illustrations) {
-  assert(files.includes(file), file);
-  assert(/alt="[^"]+"/.test(image), file);
+for (const [url, count] of [
+  ["/mito-e-sacro/sacro-profano/", 8],
+  ["/dio-coscienza-liberta/coscienza/", 10],
+]) {
+  const gallery = pages.get(url);
+  const illustrations = [...gallery.matchAll(/<img\b[^>]*src="\/((?:scene|coscienza)\/[^"]+)"[^>]*>/g)];
+  assert.equal(new Set(illustrations.map((match) => match[1])).size, count);
+  for (const [image, file] of illustrations) {
+    assert(files.includes(file), file);
+    assert(/alt="[^"]+"/.test(image), file);
+  }
 }

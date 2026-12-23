@@ -1,4 +1,5 @@
 ---
+import { scenes } from "../../data/scene";
 import Scene from "../../components/Scene.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 const title = "Sacro e profano | DIO. UNA DOMANDA";
@@ -122,7 +123,11 @@ const description = "Che cosa non vuoi venga trattato come una cosa qualunque?";
       </p>
     </div>
   </section>
-  <Scene />
+  <Scene items={scenes} folder="scene" heading="Sacro o profano?" eyebrow="Otto scene da discutere"
+    invitation="Scegli una scena. Quale dettaglio hai guardato per primo? Confrontati con chi ha notato qualcosa di diverso."
+    credit="Scene immaginarie illustrate con l’IA." reading="Una possibile lettura">
+    Ripensa alla prima scena. Se il cartellone pagasse il restauro della facciata, cambieresti idea? E se a decidere fosse chi frequenta la cattedrale?
+  </Scene>
   <section class="section band">
     <div class="shell">
       <p class="label-kicker">Tre criteri per orientarsi</p>

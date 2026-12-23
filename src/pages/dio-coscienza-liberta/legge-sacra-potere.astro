@@ -1,14 +1,567 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHero from "../../components/PageHero.astro";
-
-const title = "Legge sacra e potere";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Legge sacra e potere | DIO. UNA DOMANDA";
+const description =
+  "Una legge sacra custodisce quando protegge la vita. Diventa potere quando controlla le persone.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Dio, coscienza e libertà" title={title} intro={description} />
+<BaseLayout {title} {description}>
+  <PageHero>
+    <p class="eyebrow">Dio, coscienza e libertà</p>
+    <h1>Legge sacra e potere</h1>
+    <p class="lead">
+      Una legge sacra custodisce quando protegge la vita. Diventa potere quando controlla le persone.
+    </p>
+  </PageHero>
   <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+    <div class="lp-intro">
+      <p>
+        Una legge sacra nasce, spesso, per custodire. Può dare forma alla vita. Può ricordare il bene. Può educare
+        il desiderio. Può proteggere i deboli.
+      </p>
+      <p>
+        Ma la stessa legge può essere usata male. Può diventare controllo. Può diventare paura. Può diventare arma.
+      </p>
+      <blockquote class="lp-quote">
+        La domanda non è solo: <em>che cosa dice la legge?</em> Ma: chi la usa, contro chi, e per quale scopo?
+      </blockquote>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="lp-cd">
+      <div class="lp-cd-card lp-cd-card--cu">
+        <h2>Quando la legge custodisce</h2>
+        <ul>
+          <li>protegge la vita</li>
+          <li>difende chi è fragile</li>
+          <li>educa alla responsabilità</li>
+          <li>ricorda che non siamo padroni di tutto</li>
+          <li>crea giustizia</li>
+          <li>limita la violenza</li>
+          <li>aiuta la coscienza a crescere</li>
+        </ul>
+        <p class="lp-chiude">
+          In questo caso la legge non schiaccia. Accompagna. Non spegne la libertà. La orienta.
+        </p>
+      </div>
+      <div class="lp-cd-card lp-cd-card--do">
+        <h2>Quando la legge domina</h2>
+        <ul>
+          <li>viene imposta con la paura</li>
+          <li>zittisce la coscienza</li>
+          <li>serve a controllare il corpo</li>
+          <li>divide puri e impuri</li>
+          <li>giustifica privilegi</li>
+          <li>protegge chi comanda</li>
+          <li>punisce chi fa domande</li>
+          <li>trasforma Dio in minaccia</li>
+        </ul>
+        <p class="lp-chiude">
+          In questo caso la legge non custodisce più. Comanda. E quando il sacro viene usato per comandare, è molto
+          difficile opporsi — perché chi contesta sembra opporsi a Dio.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <h2 class="lp-section-title">Tre segnali di pericolo</h2>
+    <div class="lp-segnali">
+      <div class="lp-segnale">
+        <span class="lp-n" aria-hidden="true">
+          1
+        </span>
+        <div>
+          <h3>Non puoi fare domande</h3>
+          <p>Quando una legge è presentata come indiscutibile, la coscienza si spegne.</p>
+        </div>
+      </div>
+      <div class="lp-segnale">
+        <span class="lp-n" aria-hidden="true">
+          2
+        </span>
+        <div>
+          <h3>Vale più l&#39;ordine della persona</h3>
+          <p>Quando la regola conta più della dignità di qualcuno, qualcosa non funziona.</p>
+        </div>
+      </div>
+      <div class="lp-segnale">
+        <span class="lp-n" aria-hidden="true">
+          3
+        </span>
+        <div>
+          <h3>Chi comanda dice di parlare sempre a nome di Dio</h3>
+          <p>Quando un potere umano si nasconde dietro Dio, la legge sacra può diventare dominio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <h2 class="lp-section-title">Tre casi brevi</h2>
+    <div class="lp-casi">
+      <div class="lp-caso">
+        <p class="lp-caso-label">Caso 1 — Stato</p>
+        <p>Uno Stato usa una legge religiosa per obbligare tutti, anche chi non crede o crede diversamente.</p>
+        <p class="lp-domanda">È custodia o dominio?</p>
+      </div>
+      <div class="lp-caso">
+        <p class="lp-caso-label">Caso 2 — Corpo</p>
+        <p>
+          Una comunità usa una regola religiosa per controllare il corpo, le scelte o la voce di alcune persone.
+        </p>
+        <p class="lp-domanda">È protezione o controllo?</p>
+      </div>
+      <div class="lp-caso">
+        <p class="lp-caso-label">Caso 3 — Minoranza</p>
+        <p>
+          Una maggioranza religiosa decide ciò che è normale e fa sentire sbagliato chi appartiene a una minoranza.
+        </p>
+        <p class="lp-domanda">È identità o esclusione?</p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell" id="blocco1">
+    <div class="lp-blocco">
+      <h2>Legge o dominio?</h2>
+      <p class="lp-prompt">Scegli un caso e prova a leggerlo.</p>
+      <div class="lp-chip-wrap" role="group" aria-label="Casi">
+        <button class="lp-chip" aria-pressed="false">
+          Una legge religiosa entra nello Stato.
+        </button>
+        <button class="lp-chip" aria-pressed="false">
+          Una regola religiosa controlla il corpo.
+        </button>
+        <button class="lp-chip" aria-pressed="false">
+          Una maggioranza religiosa decide per tutti.
+        </button>
+        <button class="lp-chip" aria-pressed="false">
+          Una guida religiosa vieta ogni domanda.
+        </button>
+        <button class="lp-chip" aria-pressed="false">
+          Una tradizione protegge chi è fragile.
+        </button>
+        <button class="lp-chip" aria-pressed="false">
+          Una comunità usa una regola per escludere.
+        </button>
+        <button class="lp-chip" aria-pressed="false">
+          Altro.
+        </button>
+      </div>
+      <p class="lp-sub-label">Secondo me questo caso è...</p>
+      <div class="lp-val-wrap" role="group" aria-label="Valutazione">
+        <button class="lp-val" data-val="custodia">
+          custodia
+        </button>
+        <button class="lp-val" data-val="dominio">
+          dominio
+        </button>
+        <button class="lp-val" data-val="dipende">
+          dipende
+        </button>
+      </div>
+      <label class="lp-label" for="perche1">
+        Perché?
+      </label>
+      <textarea id="perche1" class="lp-textarea" maxlength="180" placeholder="Scrivi qui..." rows="3"></textarea>
+      <p class="lp-counter" id="cnt1">
+        0 / 180
+      </p>
+      <button class="lp-btn" id="btn1">
+        Mostra la mia lettura
+      </button>
+      <div class="lp-out" id="out1" hidden>
+        <p id="out1-text"></p>
+      </div>
+      <p class="lp-privacy">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <h2 class="lp-section-title">Domande finali</h2>
+    <div class="lp-domande">
+      <p class="lp-df">Una legge sacra può essere giusta se non lascia libertà?</p>
+      <p class="lp-df">Chi decide il vero significato di una legge religiosa?</p>
+      <p class="lp-df">Quando obbedire diventa pericoloso?</p>
+      <p class="lp-df">Quando disobbedire diventa necessario?</p>
+      <p class="lp-df">Una legge che umilia può venire da Dio?</p>
+      <p class="lp-df">Che differenza c&#39;è tra guidare e dominare?</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="path-grid">
+      <a class="path-card" href="/dio-coscienza-liberta/legge-sacra/">
+        <h3>Legge sacra</h3>
+        <p class="lp-nav-desc">Il rapporto tra regola, obbedienza e interpretazione.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/coscienza/">
+        <h3>Coscienza</h3>
+        <p class="lp-nav-desc">Dove nasce una scelta e come cresce la responsabilità.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/gesu-legge-sacra/">
+        <h3>Gesù e la legge sacra</h3>
+        <p class="lp-nav-desc">Come Gesù obbedisce, interpreta e compie la legge.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/">
+        <h3>← Dio, coscienza e libertà</h3>
+        <p class="lp-nav-desc">Torna all’inizio della sezione.</p>
+      </a>
+    </div>
+  </section>
+  <script is:inline type="module">
+    const l = document.getElementById("blocco1");
+    let c = "";
+    l?.querySelectorAll(".lp-chip").forEach((e) => {
+      e.addEventListener("click", () => {
+        (l.querySelectorAll(".lp-chip").forEach((t) => {
+          (t.setAttribute("aria-pressed", "false"), t.classList.remove("lp-chip--on"));
+        }),
+          e.setAttribute("aria-pressed", "true"),
+          e.classList.add("lp-chip--on"));
+      });
+    });
+    l?.querySelectorAll(".lp-val").forEach((e) => {
+      e.addEventListener("click", () => {
+        (l.querySelectorAll(".lp-val").forEach((t) => t.classList.remove("lp-val--on")),
+          e.classList.add("lp-val--on"),
+          (c = e.dataset.val ?? ""));
+      });
+    });
+    const o = document.getElementById("perche1"),
+      s = document.getElementById("cnt1");
+    o?.addEventListener("input", () => {
+      s && (s.textContent = o.value.length + " / 180");
+    });
+    document.getElementById("btn1")?.addEventListener("click", () => {
+      const e = l?.querySelector(".lp-chip--on"),
+        t = o?.value.trim() ?? "";
+      if (!e || !c || !t) return;
+      const n = document.getElementById("out1"),
+        r = document.getElementById("out1-text");
+      n && r && ((r.textContent = `Questo caso per me è ${c}, perché ${t}`), n.removeAttribute("hidden"));
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .lp-intro {
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .lp-intro p {
+    color: var(--cream);
+    margin: 0;
+    font-size: 1.05rem;
+  }
+  .lp-quote {
+    border-left: 3px solid var(--accent);
+    padding: 1rem 1.5rem;
+    font-style: italic;
+    color: var(--muted);
+    background: var(--bg-soft);
+    border-radius: 0 4px 4px 0;
+    margin: 0;
+  }
+  .lp-quote em {
+    color: var(--cream);
+    font-style: normal;
+  }
+  .lp-cd {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  @media (max-width: 660px) {
+    .lp-cd {
+      grid-template-columns: 1fr;
+    }
+  }
+  .lp-cd-card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .lp-cd-card h2 {
+    font-size: 1.2rem;
+    margin: 0;
+  }
+  .lp-cd-card ul {
+    padding-left: 1.2rem;
+    color: var(--cream);
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin: 0;
+  }
+  .lp-cd-card--cu {
+    border-top: 3px solid #5a9e5a;
+  }
+  .lp-cd-card--cu h2 {
+    color: #5a9e5a;
+  }
+  .lp-cd-card--do {
+    border-top: 3px solid #c05252;
+  }
+  .lp-cd-card--do h2 {
+    color: #c05252;
+  }
+  .lp-chiude {
+    font-style: italic;
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.92rem;
+  }
+  .lp-section-title {
+    font-size: 1.4rem;
+    color: var(--accent);
+    margin: 0 0 1.25rem;
+  }
+  .lp-segnali {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .lp-segnale {
+    display: flex;
+    gap: 1.1rem;
+    align-items: flex-start;
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 1.25rem 1.5rem;
+  }
+  .lp-n {
+    flex-shrink: 0;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #171412;
+    font-weight: 900;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .lp-segnale h3 {
+    color: var(--cream);
+    font-size: 1rem;
+    margin: 0 0 0.4rem;
+  }
+  .lp-segnale p {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: 0;
+  }
+  .lp-casi {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.1rem;
+  }
+  .lp-caso {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .lp-caso-label {
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 0;
+  }
+  .lp-caso p {
+    color: var(--cream);
+    font-size: 0.93rem;
+    margin: 0;
+  }
+  .lp-domanda {
+    color: var(--accent);
+    font-style: italic;
+    border-top: 1px solid var(--line);
+    padding-top: 0.75rem;
+    margin-top: 0.2rem !important;
+  }
+  .lp-blocco {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 2rem;
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .lp-blocco h2 {
+    color: var(--accent);
+    margin: 0;
+    font-size: 1.3rem;
+  }
+  .lp-prompt {
+    color: var(--muted);
+    margin: 0;
+  }
+  .lp-chip-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .lp-chip {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 2rem;
+    color: var(--cream);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    padding: 0.4rem 1rem;
+    transition:
+      border-color 0.15s,
+      color 0.15s,
+      background 0.15s;
+  }
+  .lp-chip:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .lp-chip--on {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #171412;
+    font-weight: 600;
+  }
+  .lp-sub-label {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0.2rem 0 0;
+  }
+  .lp-val-wrap {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+  .lp-val {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--cream);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.5rem 1.25rem;
+    transition:
+      border-color 0.15s,
+      background 0.15s,
+      color 0.15s;
+  }
+  .lp-val:hover {
+    border-color: var(--accent);
+  }
+  .lp-val[data-val="custodia"].lp-val--on {
+    background: #5a9e5a;
+    border-color: #5a9e5a;
+    color: #fff;
+  }
+  .lp-val[data-val="dominio"].lp-val--on {
+    background: #c05252;
+    border-color: #c05252;
+    color: #fff;
+  }
+  .lp-val[data-val="dipende"].lp-val--on {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #171412;
+  }
+  .lp-label {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .lp-textarea {
+    width: 100%;
+    background: #17141299;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+    resize: vertical;
+    box-sizing: border-box;
+  }
+  .lp-counter {
+    font-size: 0.75rem;
+    color: var(--muted);
+    text-align: right;
+    margin: -0.4rem 0 0;
+  }
+  .lp-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 4px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 700;
+    padding: 0.65rem 1.5rem;
+    align-self: flex-start;
+  }
+  .lp-btn:hover {
+    opacity: 0.88;
+  }
+  .lp-out {
+    background: #17141299;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+  }
+  .lp-out p {
+    color: var(--cream);
+    font-style: italic;
+    margin: 0;
+  }
+  .lp-privacy {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  .lp-domande {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  .lp-df {
+    color: var(--cream);
+    font-size: 1rem;
+    border-left: 2px solid var(--accent);
+    padding: 0.65rem 1rem;
+    background: var(--bg-soft);
+    margin: 0;
+  }
+  .lp-nav-desc {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0.4rem 0 0;
+  }
+</style>

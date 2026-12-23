@@ -1,14 +1,1156 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Abe: dividere e unire";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Abe: dividere e unire | DIO. UNA DOMANDA";
+const description =
+  "Unire non significa cancellare le differenze. Significa provare a farle sedere allo stesso tavolo.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Religioni" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description}>
+  <section class="hero lesson-intro">
+    <div class="hero-inner">
+      <div class="hero-icone" aria-hidden="true">
+        <span>🍽</span>
+        <span>🌉</span>
+        <span>🧱</span>
+        <span>🫙</span> <span>🤝</span>
+        <span>↔</span>
+        <span>🍞</span>
+        <span>🪴</span>
+      </div>
+      <p class="eyebrow">Religioni — Film</p>
+      <h1>Abe: dividere e unire</h1>
+      <p class="hero-sub">Quando una tavola prova a tenere insieme due mondi</p>
+      <div class="hero-frasi">
+        <p class="hero-frase1">
+          Unire non significa cancellare le differenze.
+          <br />
+          Significa provare a farle sedere allo stesso tavolo.
+        </p>
+        <p class="hero-frase2">Abe cucina perché non riesce a scegliere da che parte stare.</p>
+      </div>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="intro-grid">
+      <div class="intro-testo">
+        <p>
+          Abe è un ragazzo che vive <strong>in mezzo</strong>.
+        </p>
+        <p>
+          In mezzo a due famiglie. In mezzo a due memorie. In mezzo a due culture. In mezzo a due modi diversi di
+          guardare la religione, la storia, il cibo, l'identità.
+        </p>
+        <p>Vorrebbe appartenere a tutti. Ma spesso sente di non andare bene per nessuno.</p>
+        <p>
+          Allora prova a fare qualcosa di semplice e difficilissimo: <strong>cucinare</strong>.
+        </p>
+        <p>
+          Non cucina solo per fame. Cucina per cercare un ponte. Cucina per far sedere alla stessa tavola persone
+          che non riescono più ad ascoltarsi.
+        </p>
+      </div>
+      <div class="film-info">
+        <p class="film-label">Il film</p>
+        <p class="film-titolo">Abe</p>
+        <p class="film-anno">2019 — Fernando Grostein Andrade</p>
+        <p class="film-desc">
+          Un dodicenne di Brooklyn, figlio di una madre israelo-americana e di un padre palestinese-americano,
+          cerca la propria identità attraverso la cucina fusion. Il cibo come linguaggio di pace in una famiglia
+          divisa da religione e politica.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <div class="sezione-narrativa">
+        <h2>Un ragazzo tra due mondi</h2>
+        <p>Abe non è diviso perché non sa chi è.</p>
+        <p>È diviso perché gli adulti attorno a lui sembrano chiedergli di scegliere.</p>
+        <div class="domande-adulti">
+          <span>Da che parte stai?</span> <span>A chi appartieni?</span> <span>Quale storia è la tua?</span>{" "}
+          <span>Quale religione conta di più?</span> <span>Quale famiglia devi seguire?</span>
+        </div>
+        <p>
+          Ma una persona non è sempre una sola cosa. Si può essere fatti di più radici, più lingue, più memorie,
+          più tavole, più ferite, più desideri.
+        </p>
+        <div class="domanda-grande">Posso essere me stesso senza tradire qualcuno?</div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="frase-apertura">
+      <p class="fa-cit">"Le religioni non fanno che dividerci."</p>
+      <p class="fa-commento">
+        Una frase provocatoria. Forse detta per stanchezza, per rabbia, perché chi la dice ha visto troppe
+        discussioni. La pagina parte da qui:
+      </p>
+      <p class="fa-domanda">Le religioni dividono o uniscono?</p>
+      <p class="fa-risposta">
+        La risposta non è semplice. A volte dividono. A volte uniscono. A volte fanno entrambe le cose. Dipende da
+        come vengono vissute.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="du-grid">
+      <article class="du-card du-card--divide">
+        <h2 class="du-titolo">Che cosa divide?</h2>
+        <p class="du-intro">Le religioni possono dividere quando diventano:</p>
+        <ul class="du-lista">
+          <li>guerra, politica, territorio</li>
+          <li>lingua che esclude</li>
+          <li>simbolo usato contro qualcuno</li>
+          <li>rito vissuto come superiorità</li>
+          <li>testo sacro usato come arma</li>
+          <li>tradizione chiusa</li>
+          <li>giudizio, stereotipo, paura dell'altro</li>
+          <li>idea di essere gli unici giusti</li>
+        </ul>
+        <p class="du-nota">
+          A volte non divide la religione in sé. Divide il modo in cui gli esseri umani la usano.
+        </p>
+        <p class="du-domanda">Quando una religione diventa muro?</p>
+      </article>
+      <article class="du-card du-card--unisce">
+        <h2 class="du-titolo">Che cosa unisce?</h2>
+        <p class="du-intro">Le religioni possono unire quando diventano:</p>
+        <ul class="du-lista">
+          <li>cibo condiviso, festa, famiglia</li>
+          <li>pace, amore, comunità</li>
+          <li>ascolto, rispetto, comprensione</li>
+          <li>aiuto a chi è in difficoltà</li>
+          <li>ricerca di senso</li>
+          <li>desiderio di bene</li>
+          <li>capacità di stare davanti al mistero</li>
+        </ul>
+        <p class="du-nota">
+          Nel film, il cibo è uno dei linguaggi più forti. Abe non riesce a fermare le discussioni. Però prova a
+          preparare una tavola.
+        </p>
+        <p class="du-domanda">Una tavola può diventare un inizio di dialogo?</p>
+      </article>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <div class="sezione-narrativa">
+        <h2>La cucina come tentativo</h2>
+        <p>
+          Abe prova a unire attraverso la cucina. Mescola ingredienti. Avvicina sapori. Cerca ricette capaci di
+          parlare a più storie. Prova a costruire un piatto che non cancelli nessuno.
+        </p>
+        <p>Ma il cibo non è magico. Non basta cucinare insieme per risolvere un conflitto.</p>
+        <p>
+          Perché dietro un piatto ci sono: memorie, regole, divieti, ferite, appartenenze, storie familiari,
+          identità religiose, paure.
+        </p>
+        <div class="domanda-grande">
+          Il problema non è solo "cosa mangiamo?" — ma chi siamo quando ci sediamo a questa tavola.
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="sezione-narrativa">
+      <h2>Dialogo non significa miscuglio</h2>
+      <p>Abe prova una cucina "fusion". Ma il dialogo non è semplicemente mescolare tutto.</p>
+      <p>
+        Dialogare non significa dire: <em>"tanto è tutto uguale."</em>
+      </p>
+      <p>Non è tutto uguale. Ogni religione ha parole, riti, memorie, regole e ferite proprie.</p>
+      <p>
+        Il dialogo vero non cancella le differenze. Le riconosce. Le ascolta. Le lascia parlare. Poi prova a
+        chiedere:
+      </p>
+      <div class="domanda-grande">Possiamo restare diversi senza farci guerra?</div>
+      <p class="domanda-bordo">Quando un incontro rispetta davvero le differenze?</p>
+    </div>
+  </section>
+  <section class="section band" id="lab">
+    <div class="shell">
+      <p class="label-kicker">Laboratorio: dividere / unire</p>
+      <div class="lab-colonne">
+        <!-- Colonna divide -->
+        <div class="lab-col">
+          <p class="lab-col-titolo lab-col--div">Cosa divide?</p>
+          <p class="lab-col-hint">Scegli quello che ti convince</p>
+          <div class="chip-multi" id="chips-divide" role="group" aria-label="Cosa divide">
+            <button class="chip-m" data-val="guerra" type="button" aria-pressed="false">
+              guerra
+            </button>
+            <button class="chip-m" data-val="politica" type="button" aria-pressed="false">
+              politica
+            </button>
+            <button class="chip-m" data-val="territorio" type="button" aria-pressed="false">
+              territorio
+            </button>
+            <button class="chip-m" data-val="lingua" type="button" aria-pressed="false">
+              lingua
+            </button>
+            <button class="chip-m" data-val="preghiere" type="button" aria-pressed="false">
+              preghiere
+            </button>
+            <button class="chip-m" data-val="riti" type="button" aria-pressed="false">
+              riti
+            </button>
+            <button class="chip-m" data-val="simboli" type="button" aria-pressed="false">
+              simboli
+            </button>
+            <button class="chip-m" data-val="testi sacri" type="button" aria-pressed="false">
+              testi sacri
+            </button>
+            <button class="chip-m" data-val="feste" type="button" aria-pressed="false">
+              feste
+            </button>
+            <button class="chip-m" data-val="tradizioni" type="button" aria-pressed="false">
+              tradizioni
+            </button>
+            <button class="chip-m" data-val="giudizi" type="button" aria-pressed="false">
+              giudizi
+            </button>
+            <button class="chip-m" data-val="stereotipi" type="button" aria-pressed="false">
+              stereotipi
+            </button>
+            <button class="chip-m" data-val="non rispetto" type="button" aria-pressed="false">
+              non rispetto
+            </button>
+            <button class="chip-m" data-val="pensare di avere l'unica verità" type="button" aria-pressed="false">
+              pensare di avere l&#39;unica verità
+            </button>
+            <button class="chip-m" data-val="paura dell'altro" type="button" aria-pressed="false">
+              paura dell&#39;altro
+            </button>
+            <button class="chip-m" data-val="altro" type="button" aria-pressed="false">
+              altro
+            </button>
+          </div>
+        </div>
+        <!-- Colonna unisce -->
+        <div class="lab-col">
+          <p class="lab-col-titolo lab-col--uni">Cosa unisce?</p>
+          <p class="lab-col-hint">Scegli quello che ti convince</p>
+          <div class="chip-multi" id="chips-unisce" role="group" aria-label="Cosa unisce">
+            <button class="chip-m" data-val="cibo" type="button" aria-pressed="false">
+              cibo
+            </button>
+            <button class="chip-m" data-val="festa" type="button" aria-pressed="false">
+              festa
+            </button>
+            <button class="chip-m" data-val="famiglia" type="button" aria-pressed="false">
+              famiglia
+            </button>
+            <button class="chip-m" data-val="pace" type="button" aria-pressed="false">
+              pace
+            </button>
+            <button class="chip-m" data-val="amore" type="button" aria-pressed="false">
+              amore
+            </button>
+            <button class="chip-m" data-val="comunità" type="button" aria-pressed="false">
+              comunità
+            </button>
+            <button class="chip-m" data-val="ascolto" type="button" aria-pressed="false">
+              ascolto
+            </button>
+            <button class="chip-m" data-val="rispetto" type="button" aria-pressed="false">
+              rispetto
+            </button>
+            <button class="chip-m" data-val="comprensione" type="button" aria-pressed="false">
+              comprensione
+            </button>
+            <button class="chip-m" data-val="dialogo" type="button" aria-pressed="false">
+              dialogo
+            </button>
+            <button class="chip-m" data-val="aiutare chi è in difficoltà" type="button" aria-pressed="false">
+              aiutare chi è in difficoltà
+            </button>
+            <button class="chip-m" data-val="credere in qualcosa" type="button" aria-pressed="false">
+              credere in qualcosa
+            </button>
+            <button class="chip-m" data-val="desiderio di Dio" type="button" aria-pressed="false">
+              desiderio di Dio
+            </button>
+            <button class="chip-m" data-val="desiderio di bene" type="button" aria-pressed="false">
+              desiderio di bene
+            </button>
+            <button class="chip-m" data-val="altro" type="button" aria-pressed="false">
+              altro
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Posizione finale -->
+      <div class="lab-forza">
+        <p class="lab-forza-prompt">Secondo me oggi le religioni hanno più forza per…</p>
+        <div class="scelte-wrap" id="chips-forza" role="group" aria-label="Forza prevalente">
+          <button class="scelta-btn" data-val="dividere" type="button" aria-pressed="false">
+            dividere
+          </button>
+          <button class="scelta-btn" data-val="unire" type="button" aria-pressed="false">
+            unire
+          </button>
+          <button class="scelta-btn" data-val="dipende da come vengono vissute" type="button" aria-pressed="false">
+            dipende da come vengono vissute
+          </button>
+        </div>
+        <label for="lab-perche" class="perche-label">
+          Perché?
+        </label>
+        <input id="lab-perche" type="text" maxlength="160" placeholder="in poche parole…" autocomplete="off" />
+      </div>
+      <button id="lab-btn" type="button">
+        Mostra la mia lettura
+      </button>
+      <div id="lab-output" class="lab-output" hidden aria-live="polite">
+        <div class="lab-card">
+          <div class="lab-row">
+            <span class="lab-row-key lab-row-key--div">Divide</span>{" "}
+            <span id="out-divide" class="lab-row-val"></span>
+          </div>
+          <div class="lab-row">
+            <span class="lab-row-key lab-row-key--uni">Unisce</span>{" "}
+            <span id="out-unisce" class="lab-row-val"></span>
+          </div>
+          <div class="lab-row">
+            <span class="lab-row-key">Prevale</span> <span id="out-forza" class="lab-row-val"></span>
+          </div>
+          <p id="out-perche" class="lab-perche-out"></p>
+        </div>
+      </div>
+      <p class="privacy-note">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell" id="traccia">
+    <p class="label-kicker">Lascia una traccia</p>
+    <p class="interact-prompt">Scegli una frase e completala</p>
+    <div class="scelte-wrap" id="scelte-traccia" role="group" aria-label="Scegli una frase">
+      <button
+        class="scelta-btn"
+        data-scelta="Secondo me le religioni dividono quando…"
+        type="button"
+        aria-pressed="false"
+      >
+        Secondo me le religioni dividono quando…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Secondo me le religioni uniscono quando…"
+        type="button"
+        aria-pressed="false"
+      >
+        Secondo me le religioni uniscono quando…
+      </button>
+      <button class="scelta-btn" data-scelta="A tavola si può dialogare se…" type="button" aria-pressed="false">
+        A tavola si può dialogare se…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Una differenza religiosa diventa un muro quando…"
+        type="button"
+        aria-pressed="false"
+      >
+        Una differenza religiosa diventa un muro quando…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Una differenza religiosa diventa un ponte quando…"
+        type="button"
+        aria-pressed="false"
+      >
+        Una differenza religiosa diventa un ponte quando…
+      </button>
+      <button class="scelta-btn" data-scelta="Per me Abe prova a unire perché…" type="button" aria-pressed="false">
+        Per me Abe prova a unire perché…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Il problema non è la religione, ma…"
+        type="button"
+        aria-pressed="false"
+      >
+        Il problema non è la religione, ma…
+      </button>
+      <button class="scelta-btn" data-scelta="Il dialogo comincia quando…" type="button" aria-pressed="false">
+        Il dialogo comincia quando…
+      </button>
+      <button class="scelta-btn" data-scelta="altro" type="button" aria-pressed="false">
+        altro
+      </button>
+    </div>
+    <div id="traccia-form" class="interact-form" hidden>
+      <p class="scelta-corrente">
+        Hai scelto: <strong id="traccia-label"></strong>
+      </p>
+      <label for="traccia-testo" class="perche-label">
+        Completa la frase
+      </label>
+      <input id="traccia-testo" type="text" maxlength="180" placeholder="in poche parole…" autocomplete="off" />
+      <button id="traccia-btn" type="button">
+        Mostra la mia traccia
+      </button>
+    </div>
+    <div id="traccia-output" class="traccia-output" hidden aria-live="polite">
+      <p id="traccia-risultato"></p>
+    </div>
+    <p class="privacy-note">
+      Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+    </p>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Domande finali</p>
+      <div class="df-grid">
+        <div class="df-card">Abe vuole unire la sua famiglia o salvare se stesso?</div>
+        <div class="df-card">Il cibo può guarire un conflitto?</div>
+        <div class="df-card">
+          Che cosa succede quando gli adulti consegnano ai ragazzi divisioni più grandi di loro?
+        </div>
+        <div class="df-card">È possibile appartenere a più mondi senza sentirsi sbagliati?</div>
+        <div class="df-card">Quando una religione diventa casa?</div>
+        <div class="df-card">Quando una religione diventa muro?</div>
+        <div class="df-card">
+          Che cosa dovrebbe succedere perché persone diverse possano sedersi davvero allo stesso tavolo?
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/religioni/cibo/">
+        <h3>Cibo</h3>
+        <p>Per capire perché il cibo può essere memoria, appartenenza, confine e ponte.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/preghiera/">
+        <h3>Preghiera</h3>
+        <p>Per capire come le religioni danno forma a parole, silenzi, domande.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/riti/">
+        <h3>Riti</h3>
+        <p>Per capire come i gesti costruiscono identità e comunità.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/religioni/">
+      ← Torna a Religioni
+    </a>
+  </section>
+  <script is:inline type="module">
+    function f(t) {
+      document
+        .getElementById(t)
+        ?.querySelectorAll(".chip-m")
+        .forEach((c) => {
+          c.addEventListener("click", () => {
+            const a = c.getAttribute("aria-pressed") === "true";
+            (c.setAttribute("aria-pressed", a ? "false" : "true"), c.classList.toggle("chip-m--on", !a));
+          });
+        });
+    }
+    f("chips-divide");
+    f("chips-unisce");
+    const u = document.getElementById("chips-forza");
+    let y = "";
+    u?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (u.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (y = t.dataset.val || ""));
+      });
+    });
+    document.getElementById("lab-btn")?.addEventListener("click", () => {
+      const t = [...(document.getElementById("chips-divide")?.querySelectorAll(".chip-m--on") ?? [])]
+          .map((o) => o.dataset.val)
+          .filter(Boolean),
+        e = [...(document.getElementById("chips-unisce")?.querySelectorAll(".chip-m--on") ?? [])]
+          .map((o) => o.dataset.val)
+          .filter(Boolean),
+        c = document.getElementById("lab-perche")?.value.trim(),
+        a = document.getElementById("out-divide"),
+        l = document.getElementById("out-unisce"),
+        r = document.getElementById("out-forza"),
+        i = document.getElementById("out-perche"),
+        d = document.getElementById("lab-output");
+      (a && (a.textContent = t.length ? t.join(", ") : "—"),
+        l && (l.textContent = e.length ? e.join(", ") : "—"),
+        r && (r.textContent = y || "—"),
+        i && (i.textContent = c ? `Perché: ${c}` : ""),
+        (d.hidden = !1),
+        d.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    const m = document.getElementById("scelte-traccia"),
+      h = document.getElementById("traccia-form"),
+      E = document.getElementById("traccia-label"),
+      g = document.getElementById("traccia-testo"),
+      v = document.getElementById("traccia-btn"),
+      s = document.getElementById("traccia-output"),
+      p = document.getElementById("traccia-risultato");
+    let n = "";
+    m?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (m.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (n = t.dataset.scelta || ""),
+          E && (E.textContent = n),
+          (h.hidden = !1),
+          (s.hidden = !0),
+          h.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    v?.addEventListener("click", () => {
+      if (!n) return;
+      const t = g?.value.trim(),
+        e = n === "altro" ? t || "…" : t ? `${n} ${t}` : n;
+      (p && (p.textContent = e), (s.hidden = !1), s.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    g?.addEventListener("keydown", (t) => {
+      t.key === "Enter" && v?.click();
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+  }
+  .hero-inner {
+    max-width: 720px;
+  }
+  .hero-icone {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 2.5rem;
+    font-size: clamp(1.1rem, 3vw, 1.6rem);
+    opacity: 0.18;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 7vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.05;
+    margin: 0 0 0.75rem;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 2.5vw, 1.3rem);
+    line-height: 1.45;
+    margin: 0 0 1.75rem;
+  }
+  .hero-frasi {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .hero-frase1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.9rem, 2.2vw, 1.1rem);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    border-radius: 8px;
+    padding: 0.85rem 1.25rem;
+  }
+  .hero-frase2 {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(0.85rem, 2vw, 1rem);
+    font-style: italic;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .band {
+    background: #f6eddb06;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1.75rem;
+  }
+  .intro-grid {
+    display: grid;
+    grid-template-columns: 1fr minmax(220px, 280px);
+    gap: 3rem;
+    align-items: start;
+  }
+  .intro-testo {
+    display: grid;
+    gap: 0.9rem;
+  }
+  .intro-testo p {
+    color: var(--muted);
+    font-size: 0.96rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .intro-testo strong {
+    color: var(--cream);
+    font-weight: 600;
+  }
+  .film-info {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.4rem;
+    display: grid;
+    gap: 0.4rem;
+  }
+  .film-label {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin: 0;
+  }
+  .film-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .film-anno {
+    color: var(--muted);
+    font-size: 0.8rem;
+    margin: 0 0 0.5rem;
+  }
+  .film-desc {
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .sezione-narrativa {
+    max-width: 640px;
+    display: grid;
+    gap: 1rem;
+  }
+  .sezione-narrativa h2 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+    font-weight: 500;
+    margin: 0;
+  }
+  .sezione-narrativa p {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .sezione-narrativa em {
+    color: var(--cream);
+    font-style: italic;
+  }
+  .domande-adulti {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .domande-adulti span {
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    font-size: 0.84rem;
+    padding: 0.3rem 0.8rem;
+  }
+  .domanda-grande {
+    border-left: 3px solid var(--accent);
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.4vw, 1.2rem);
+    font-style: italic;
+    line-height: 1.55;
+    padding: 0.6rem 0 0.6rem 1rem;
+    margin: 0.5rem 0;
+  }
+  .domanda-bordo {
+    color: var(--accent);
+    font-size: 0.88rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .frase-apertura {
+    max-width: 620px;
+    display: grid;
+    gap: 1rem;
+  }
+  .fa-cit {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    font-style: italic;
+    margin: 0;
+    border-left: 3px solid var(--accent);
+    padding-left: 1rem;
+  }
+  .fa-commento {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .fa-domanda {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    margin: 0;
+  }
+  .fa-risposta {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .du-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+  .du-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.75rem;
+    display: grid;
+    gap: 0.9rem;
+  }
+  .du-card--divide {
+    border-top: 3px solid #a33;
+  }
+  .du-card--unisce {
+    border-top: 3px solid var(--accent);
+  }
+  .du-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .du-intro {
+    color: var(--muted);
+    font-size: 0.88rem;
+    margin: 0;
+  }
+  .du-lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.35rem;
+  }
+  .du-lista li {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.5;
+    padding-left: 0.85rem;
+    position: relative;
+  }
+  .du-lista li:before {
+    content: "–";
+    position: absolute;
+    left: 0;
+    color: var(--line);
+  }
+  .du-nota {
+    color: var(--muted);
+    font-size: 0.84rem;
+    font-style: italic;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .du-domanda {
+    color: var(--accent);
+    font-size: 0.84rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .lab-colonne {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .lab-col {
+    display: grid;
+    gap: 0.6rem;
+    align-content: start;
+  }
+  .lab-col-titolo {
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin: 0;
+  }
+  .lab-col--div {
+    color: #c55;
+  }
+  .lab-col--uni {
+    color: var(--accent);
+  }
+  .lab-col-hint {
+    color: var(--muted);
+    font-size: 0.78rem;
+    margin: 0;
+  }
+  .chip-multi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .chip-m {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    padding: 0.3rem 0.75rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+  }
+  .chip-m:hover {
+    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+    color: var(--cream);
+  }
+  .chip-m--on {
+    background: #f6eddb14;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .lab-forza {
+    margin-bottom: 1.5rem;
+    display: grid;
+    gap: 0.85rem;
+  }
+  .lab-forza-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 2.2vw, 1.15rem);
+    margin: 0;
+  }
+  .scelte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .scelta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    padding: 0.38rem 0.9rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+    text-align: left;
+  }
+  .scelta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .scelta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  #lab-perche {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.6rem 1rem;
+    width: 100%;
+    max-width: 440px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #lab-perche:focus {
+    border-color: var(--accent);
+  }
+  #lab-perche::placeholder {
+    color: var(--muted);
+    opacity: 0.45;
+  }
+  #lab-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.8rem 1.4rem;
+    margin: 1.25rem 0;
+    transition: opacity 0.2s;
+  }
+  #lab-btn:hover {
+    opacity: 0.85;
+  }
+  .lab-output[hidden] {
+    display: none;
+  }
+  .lab-output {
+    animation: fadeUp 0.35s ease;
+    margin-bottom: 1.25rem;
+  }
+  .lab-card {
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: grid;
+    gap: 0.75rem;
+    max-width: 560px;
+  }
+  .lab-row {
+    display: grid;
+    grid-template-columns: 6rem 1fr;
+    gap: 0.5rem;
+    align-items: start;
+    font-size: 0.87rem;
+  }
+  .lab-row-key {
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding-top: 0.1rem;
+  }
+  .lab-row-key--div {
+    color: #c55;
+  }
+  .lab-row-key--uni {
+    color: var(--accent);
+  }
+  .lab-row-key:not(.lab-row-key--div):not(.lab-row-key--uni) {
+    color: var(--muted);
+  }
+  .lab-row-val {
+    color: var(--cream);
+    line-height: 1.5;
+  }
+  .lab-perche-out {
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.4vw, 1.3rem);
+    margin: 0 0 1.25rem;
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-corrente {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-corrente strong {
+    color: var(--cream);
+  }
+  #traccia-testo {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    padding: 0.65rem 1rem;
+    width: 100%;
+    max-width: 460px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #traccia-testo:focus {
+    border-color: var(--accent);
+  }
+  #traccia-testo::placeholder {
+    color: var(--muted);
+    opacity: 0.45;
+  }
+  #traccia-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #traccia-btn:hover {
+    opacity: 0.85;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 2.3vw, 1.2rem);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .df-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.75rem;
+  }
+  .df-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-style: italic;
+    line-height: 1.6;
+    padding: 0.9rem;
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 0.45rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    .intro-grid,
+    .du-grid,
+    .lab-colonne {
+      grid-template-columns: 1fr;
+    }
+    #lab-perche,
+    #traccia-testo {
+      max-width: 100%;
+    }
+    #traccia-btn {
+      width: 100%;
+      justify-self: stretch;
+      text-align: center;
+    }
+  }
+</style>

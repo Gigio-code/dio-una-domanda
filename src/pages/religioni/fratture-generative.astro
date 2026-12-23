@@ -1,14 +1,1300 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Fratture generative";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Fratture generative | DIO. UNA DOMANDA";
+const description = "Non tutte le rotture distruggono. Alcune aprono una strada.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Religioni" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description}>
+  <section class="hero lesson-intro">
+    <div class="hero-inner">
+      <div class="hero-icone" aria-hidden="true">
+        <span>⚡</span>
+        <span>🌿</span>
+        <span>🔓</span>
+        <span>🌉</span> <span>🧱</span>
+        <span>🔄</span>
+        <span>✨</span>
+        <span>🌱</span>
+      </div>
+      <p class="eyebrow">Religioni</p>
+      <h1>Fratture generative</h1>
+      <p class="hero-sub">Quando una crisi apre una strada</p>
+      <div class="hero-frasi">
+        <p class="hero-frase1">Non tutte le rotture distruggono. Alcune aprono una strada.</p>
+        <p class="hero-frase2">Una frattura diventa generativa quando da una crisi nasce una nuova possibilità.</p>
+      </div>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="intro-due">
+      <div class="intro-col">
+        <p class="intro-incipit">Una frattura non è sempre solo una ferita.</p>
+        <div class="intro-voci">
+          <span>A volte è una rottura.</span> <span>A volte è una separazione.</span>{" "}
+          <span>A volte è un conflitto.</span> <span>A volte è una protesta.</span>{" "}
+          <span>A volte è un dolore.</span>
+        </div>
+        <p class="intro-ma">Ma a volte una frattura apre una strada.</p>
+        <div class="intro-voci intro-voci--chiaro">
+          <span>Qualcuno dice: così non funziona più.</span>{" "}
+          <span>Qualcuno chiede: perché solo pochi possono decidere?</span>{" "}
+          <span>Qualcuno protesta: questo rito è diventato vuoto.</span>{" "}
+          <span>Qualcuno cerca: un modo più vero di credere.</span>
+        </div>
+      </div>
+      <div class="intro-col">
+        <div class="intro-card-gen">
+          <p class="icg-label">Frattura generativa</p>
+          <p class="icg-def">
+            Una crisi che produce qualcosa di nuovo. Non solo divisione — anche domanda, riforma, nuova comunità,
+            nuovo linguaggio, nuovo modo di vivere la fede.
+          </p>
+          <p class="icg-domanda">Quando una rottura può far nascere qualcosa di buono?</p>
+        </div>
+        <div class="intro-crisi-card">
+          <p class="icc-label">Una religione può entrare in crisi quando…</p>
+          <ul class="icc-lista">
+            <li>i capi sembrano lontani</li>
+            <li>i testi sacri sono nelle mani di pochi</li>
+            <li>i riti diventano meccanici</li>
+            <li>si lega troppo al potere</li>
+            <li>non risponde all'ingiustizia</li>
+          </ul>
+          <p class="icc-nota">
+            La crisi non è sempre la fine. A volte è il momento in cui una domanda torna viva.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Dieci fattori di frattura</p>
+      <div class="fattori-grid">
+        <article class="fattore-card">
+          <span class="fattore-n" aria-hidden="true">
+            1
+          </span>
+          <h3 class="fattore-titolo">Leader religiosi distanti</h3>
+          <p class="fattore-testo">Quando chi guida una comunità sembra lontano dalla vita reale delle persone.</p>
+          <p class="fattore-domanda">Chi guida ascolta davvero?</p>
+        </article>
+        <article class="fattore-card">
+          <span class="fattore-n" aria-hidden="true">
+            2
+          </span>
+          <h3 class="fattore-titolo">Accesso limitato ai testi</h3>
+          <p class="fattore-testo">Quando solo pochi possono leggere, spiegare o interpretare i testi sacri.</p>
+          <p class="fattore-domanda">Chi ha il diritto di interpretare?</p>
+        </article>
+        <article class="fattore-card">
+          <span class="fattore-n" aria-hidden="true">
+            3
+          </span>
+          <h3 class="fattore-titolo">Riti vuoti</h3>
+          <p class="fattore-testo">Quando un gesto continua, ma nessuno ne capisce più il senso.</p>
+          <p class="fattore-domanda">Un rito senza significato resta rito?</p>
+        </article>
+        <article class="fattore-card">
+          <span class="fattore-n" aria-hidden="true">
+            4
+          </span>
+          <h3 class="fattore-titolo">Gerarchie rigide</h3>
+          <p class="fattore-testo">
+            Quando nascita, casta, classe, genere o ruolo decidono il valore di una persona.
+          </p>
+          <p class="fattore-domanda">Una religione può accettare che qualcuno valga meno?</p>
+        </article>
+        <article class="fattore-card">
+          <span class="fattore-n" aria-hidden="true">
+            5
+          </span>
+          <h3 class="fattore-titolo">Dottrina rigida</h3>
+          <p class="fattore-testo">
+            Quando una sola interpretazione diventa obbligatoria e non lascia spazio a domande.
+          </p>
+          <p class="fattore-domanda">La verità ha paura delle domande?</p>
+        </article>
+        <article class="fattore-card">
+          <span class="fattore-n" aria-hidden="true">
+            6
+          </span>
+          <h3 class="fattore-titolo">Potere ed economia</h3>
+          <p class="fattore-testo">
+            Quando la religione si lega troppo a ricchezza, politica, privilegi o controllo.
+          </p>
+          <p class="fattore-domanda">Quando il sacro diventa potere?</p>
+        </article>
+        <article class="fattore-card">
+          <span class="fattore-n" aria-hidden="true">
+            7
+          </span>
+          <h3 class="fattore-titolo">Conflitto con cultura e scienza</h3>
+          <p class="fattore-testo">
+            Quando una religione non sa dialogare con cambiamenti, conoscenza, scienza, cultura.
+          </p>
+          <p class="fattore-domanda">Cambiare significa tradire?</p>
+        </article>
+        <article class="fattore-card">
+          <span class="fattore-n" aria-hidden="true">
+            8
+          </span>
+          <h3 class="fattore-titolo">Esclusività chiusa</h3>
+          <p class="fattore-testo">Quando una fede diventa muro contro tutte le altre.</p>
+          <p class="fattore-domanda">Avere un&#39;identità significa escludere?</p>
+        </article>
+        <article class="fattore-card">
+          <span class="fattore-n" aria-hidden="true">
+            9
+          </span>
+          <h3 class="fattore-titolo">Educazione dogmatica</h3>
+          <p class="fattore-testo">Quando si insegna solo a ripetere, non a capire.</p>
+          <p class="fattore-domanda">Si può credere senza pensare?</p>
+        </article>
+        <article class="fattore-card">
+          <span class="fattore-n" aria-hidden="true">
+            10
+          </span>
+          <h3 class="fattore-titolo">Ingiustizia sociale</h3>
+          <p class="fattore-testo">Quando una religione non vede i poveri, gli oppressi, gli esclusi.</p>
+          <p class="fattore-domanda">Una fede che non vede l&#39;ingiustizia è ancora viva?</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Piccola timeline di fratture</p>
+    <p class="tl-intro">
+      Sette momenti in cui una crisi ha aperto una strada nuova. Non una lista di conflitti — una mappa di domande.
+    </p>
+    <div class="tl-lista">
+      <article class="tl-item">
+        <div class="tl-linea" aria-hidden="true">
+          <span class="tl-punto"></span> <span class="tl-segmento"></span>
+        </div>
+        <div class="tl-corpo">
+          <div class="tl-header">
+            <span class="tl-icone" aria-hidden="true">
+              ✡✝
+            </span>{" "}
+            <strong class="tl-trad">Cristianesimo e giudaismo</strong>
+          </div>
+          <p class="tl-testo">
+            Il cristianesimo nasce dentro il mondo ebraico. Non come religione separata, ma come via nuova centrata
+            sulla figura di Gesù. La frattura diventa progressivamente una nuova identità religiosa.
+          </p>
+          <p class="tl-domanda">Quando una nuova interpretazione diventa una nuova strada?</p>
+        </div>
+      </article>
+      <article class="tl-item">
+        <div class="tl-linea" aria-hidden="true">
+          <span class="tl-punto"></span> <span class="tl-segmento"></span>
+        </div>
+        <div class="tl-corpo">
+          <div class="tl-header">
+            <span class="tl-icone" aria-hidden="true">
+              🌸☸
+            </span>{" "}
+            <strong class="tl-trad">Buddhismo e induismo</strong>
+          </div>
+          <p class="tl-testo">
+            Il buddhismo nasce in India come risposta alla sofferenza. La frattura nasce da una domanda: come si
+            esce dalla sofferenza? Siddharta Gautama apre una via che prende le distanze da aspetti della
+            tradizione del suo tempo.
+          </p>
+          <p class="tl-domanda">Una religione può nascere da una domanda sul dolore?</p>
+        </div>
+      </article>
+      <article class="tl-item">
+        <div class="tl-linea" aria-hidden="true">
+          <span class="tl-punto"></span> <span class="tl-segmento"></span>
+        </div>
+        <div class="tl-corpo">
+          <div class="tl-header">
+            <span class="tl-icone" aria-hidden="true">
+              🌸🕉
+            </span>{" "}
+            <strong class="tl-trad">Giainismo e induismo</strong>
+          </div>
+          <p class="tl-testo">
+            Il giainismo nasce con una forte attenzione alla non violenza, alla liberazione, alla disciplina, al
+            rispetto radicale della vita. Una via severa di purificazione e responsabilità.
+          </p>
+          <p class="tl-domanda">Quando una scelta etica radicale genera una nuova identità?</p>
+        </div>
+      </article>
+      <article class="tl-item">
+        <div class="tl-linea" aria-hidden="true">
+          <span class="tl-punto"></span> <span class="tl-segmento"></span>
+        </div>
+        <div class="tl-corpo">
+          <div class="tl-header">
+            <span class="tl-icone" aria-hidden="true">
+              ☪✡✝
+            </span>{" "}
+            <strong class="tl-trad">Islam e tradizioni abramitiche</strong>
+          </div>
+          <p class="tl-testo">
+            L&#39;islam nasce nel VII secolo come annuncio, rivelazione, richiamo all&#39;unico Dio. La frattura è
+            anche una nuova sintesi religiosa, sociale e comunitaria rispetto a ebraismo e cristianesimo.
+          </p>
+          <p class="tl-domanda">Una nuova rivelazione può essere continuità e rottura insieme?</p>
+        </div>
+      </article>
+      <article class="tl-item">
+        <div class="tl-linea" aria-hidden="true">
+          <span class="tl-punto"></span> <span class="tl-segmento"></span>
+        </div>
+        <div class="tl-corpo">
+          <div class="tl-header">
+            <span class="tl-icone" aria-hidden="true">
+              🌸☪
+            </span>{" "}
+            <strong class="tl-trad">Sikhismo tra induismo e islam</strong>
+          </div>
+          <p class="tl-testo">
+            Guru Nanak apre una via centrata sull&#39;unico Dio, sulla devozione, sul servizio,
+            sull&#39;uguaglianza. La frattura diventa ponte tra mondi religiosi differenti.
+          </p>
+          <p class="tl-domanda">Una nuova religione può nascere dal desiderio di superare divisioni?</p>
+        </div>
+      </article>
+      <article class="tl-item">
+        <div class="tl-linea" aria-hidden="true">
+          <span class="tl-punto"></span> <span class="tl-segmento"></span>
+        </div>
+        <div class="tl-corpo">
+          <div class="tl-header">
+            <span class="tl-icone" aria-hidden="true">
+              ✝✝
+            </span>{" "}
+            <strong class="tl-trad">Protestantesimo e cattolicesimo</strong>
+          </div>
+          <p class="tl-testo">
+            La Riforma protestante nasce da una protesta contro aspetti teologici, morali, economici e
+            istituzionali della Chiesa del tempo. Lutero e altri riformatori chiedono un ritorno al Vangelo, alla
+            Scrittura, alla coscienza.
+          </p>
+          <p class="tl-domanda">Quando una protesta diventa riforma?</p>
+        </div>
+      </article>
+      <article class="tl-item">
+        <div class="tl-linea" aria-hidden="true">
+          <span class="tl-punto"></span>
+        </div>
+        <div class="tl-corpo">
+          <div class="tl-header">
+            <span class="tl-icone" aria-hidden="true">
+              ✝☦
+            </span>{" "}
+            <strong class="tl-trad">Oriente e Occidente cristiano</strong>
+          </div>
+          <p class="tl-testo">
+            La separazione tra Chiesa d&#39;Oriente e d&#39;Occidente non nasce da un solo episodio. Lingua,
+            cultura, autorità, liturgia, teologia e potere politico allargano progressivamente la distanza.
+          </p>
+          <p class="tl-domanda">Quando una distanza culturale diventa separazione religiosa?</p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <div class="fd-box">
+        <h2 class="fd-titolo">Frattura o distruzione?</h2>
+        <p class="fd-testo">
+          Non ogni frattura è generativa. Alcune lasciano solo violenza. Alcune producono odio. Alcune trasformano
+          la fede in identità armata.
+        </p>
+        <p class="fd-testo">
+          Una frattura diventa generativa solo se apre futuro — se rende più possibile la vita, se restituisce
+          parola, se ascolta chi era escluso, se genera comunità più vere, se permette di credere con più libertà.
+        </p>
+        <div class="fd-confronto">
+          <div class="fd-col fd-col--d">
+            <p class="fd-col-label">Distrugge quando…</p>
+            <ul>
+              <li>produce odio</li>
+              <li>chiude ancora di più</li>
+              <li>non libera nessuno</li>
+              <li>trasforma la fede in arma</li>
+            </ul>
+          </div>
+          <div class="fd-col fd-col--g">
+            <p class="fd-col-label">Genera quando…</p>
+            <ul>
+              <li>apre futuro</li>
+              <li>ascolta chi era escluso</li>
+              <li>permette di credere con libertà</li>
+              <li>crea comunità più vere</li>
+            </ul>
+          </div>
+        </div>
+        <p class="fd-domanda">Come riconoscere una frattura che genera e una frattura che distrugge?</p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="oggi-box">
+      <h2 class="oggi-titolo">Oggi: che cosa è in crisi?</h2>
+      <p class="oggi-intro">Anche oggi le religioni possono vivere fratture. Alcune persone chiedono:</p>
+      <div class="oggi-voci">
+        <span>più giustizia</span> <span>più libertà</span> <span>più ascolto delle donne</span>{" "}
+        <span>meno potere</span> <span>linguaggi nuovi</span> <span>riti più comprensibili</span>{" "}
+        <span>comunità meno giudicanti</span> <span>dialogo con scienza e cultura</span>{" "}
+        <span>rispetto del corpo e degli affetti</span>
+      </div>
+      <p class="oggi-domanda">
+        La domanda non è solo: che cosa si è rotto? Ma: <strong>che cosa può nascere da questa rottura?</strong>
+      </p>
+    </div>
+  </section>
+  <section class="section band" id="lab">
+    <div class="shell">
+      <p class="label-kicker">Laboratorio: scegli un fattore di frattura</p>
+      <p class="interact-prompt">Quale fattore può mettere in crisi una religione oggi?</p>
+      <div class="scelte-wrap" id="chips-fattore" role="group" aria-label="Scegli un fattore">
+        <button class="scelta-btn" data-val="leader religiosi distanti" type="button" aria-pressed="false">
+          leader religiosi distanti
+        </button>
+        <button class="scelta-btn" data-val="accesso limitato ai testi" type="button" aria-pressed="false">
+          accesso limitato ai testi
+        </button>
+        <button class="scelta-btn" data-val="riti vuoti" type="button" aria-pressed="false">
+          riti vuoti
+        </button>
+        <button class="scelta-btn" data-val="gerarchie rigide" type="button" aria-pressed="false">
+          gerarchie rigide
+        </button>
+        <button class="scelta-btn" data-val="dottrina rigida" type="button" aria-pressed="false">
+          dottrina rigida
+        </button>
+        <button class="scelta-btn" data-val="potere ed economia" type="button" aria-pressed="false">
+          potere ed economia
+        </button>
+        <button class="scelta-btn" data-val="conflitto con cultura e scienza" type="button" aria-pressed="false">
+          conflitto con cultura e scienza
+        </button>
+        <button class="scelta-btn" data-val="esclusività chiusa" type="button" aria-pressed="false">
+          esclusività chiusa
+        </button>
+        <button class="scelta-btn" data-val="educazione dogmatica" type="button" aria-pressed="false">
+          educazione dogmatica
+        </button>
+        <button class="scelta-btn" data-val="ingiustizia sociale" type="button" aria-pressed="false">
+          ingiustizia sociale
+        </button>
+        <button class="scelta-btn" data-val="altro" type="button" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <div id="lab-form" class="interact-form" hidden>
+        <p class="scelta-corrente">
+          Hai scelto: <strong id="lab-fattore-label"></strong>
+        </p>
+        <label for="lab-crisi" class="perche-label">
+          Perché crea crisi?
+        </label>
+        <input id="lab-crisi" type="text" maxlength="180" placeholder="in poche parole…" autocomplete="off" />
+        <label for="lab-novita" class="perche-label">
+          Che cosa potrebbe nascere di nuovo?
+        </label>
+        <input id="lab-novita" type="text" maxlength="180" placeholder="una possibilità…" autocomplete="off" />
+        <p class="lab-val-prompt">Questa frattura secondo me…</p>
+        <div class="val-scelte" id="chips-val" role="group" aria-label="Valutazione">
+          <button class="val-btn" data-val="può generare" type="button" aria-pressed="false">
+            può generare
+          </button>
+          <button class="val-btn" data-val="può distruggere" type="button" aria-pressed="false">
+            può distruggere
+          </button>
+          <button class="val-btn" data-val="dipende da come viene vissuta" type="button" aria-pressed="false">
+            dipende da come viene vissuta
+          </button>
+        </div>
+        <button id="lab-btn" type="button">
+          Mostra la mia lettura
+        </button>
+      </div>
+      <div id="lab-output" class="lab-output" hidden aria-live="polite">
+        <div class="lab-card">
+          <p class="lc-fattore" id="out-fattore"></p>
+          <div class="lc-row">
+            <span class="lc-key">Crea crisi perché</span>
+            <span id="out-crisi" class="lc-val"></span>
+          </div>
+          <div class="lc-row">
+            <span class="lc-key">Potrebbe nascere</span>
+            <span id="out-novita" class="lc-val"></span>
+          </div>
+          <div class="lc-row">
+            <span class="lc-key">Secondo me</span>
+            <span id="out-val" class="lc-val lc-val--acc"></span>
+          </div>
+        </div>
+      </div>
+      <p class="privacy-note">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell" id="traccia">
+    <p class="label-kicker">Lascia una traccia</p>
+    <p class="interact-prompt">Completa una frase</p>
+    <div class="scelte-wrap" id="scelte-traccia" role="group" aria-label="Scegli una frase">
+      <button
+        class="scelta-btn"
+        data-scelta="Una religione entra in crisi quando…"
+        type="button"
+        aria-pressed="false"
+      >
+        Una religione entra in crisi quando…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Una frattura diventa generativa quando…"
+        type="button"
+        aria-pressed="false"
+      >
+        Una frattura diventa generativa quando…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Oggi una cosa da rivedere nelle religioni è…"
+        type="button"
+        aria-pressed="false"
+      >
+        Oggi una cosa da rivedere nelle religioni è…
+      </button>
+      <button class="scelta-btn" data-scelta="Una riforma nasce quando…" type="button" aria-pressed="false">
+        Una riforma nasce quando…
+      </button>
+      <button class="scelta-btn" data-scelta="Un rito diventa vuoto quando…" type="button" aria-pressed="false">
+        Un rito diventa vuoto quando…
+      </button>
+      <button class="scelta-btn" data-scelta="Una comunità si rinnova quando…" type="button" aria-pressed="false">
+        Una comunità si rinnova quando…
+      </button>
+      <button class="scelta-btn" data-scelta="Una tradizione resta viva se…" type="button" aria-pressed="false">
+        Una tradizione resta viva se…
+      </button>
+      <button class="scelta-btn" data-scelta="Una rottura distrugge quando…" type="button" aria-pressed="false">
+        Una rottura distrugge quando…
+      </button>
+      <button class="scelta-btn" data-scelta="altro" type="button" aria-pressed="false">
+        altro
+      </button>
+    </div>
+    <div id="traccia-form" class="interact-form" hidden>
+      <p class="scelta-corrente">
+        Hai scelto: <strong id="traccia-label"></strong>
+      </p>
+      <label for="traccia-testo" class="perche-label">
+        Completa la frase
+      </label>
+      <input id="traccia-testo" type="text" maxlength="180" placeholder="in poche parole…" autocomplete="off" />
+      <button id="traccia-btn" type="button">
+        Mostra la mia traccia
+      </button>
+    </div>
+    <div id="traccia-output" class="traccia-output" hidden aria-live="polite">
+      <p id="traccia-risultato"></p>
+    </div>
+    <p class="privacy-note">
+      Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+    </p>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Domande finali</p>
+      <div class="df-grid">
+        <div class="df-card">Una religione può cambiare senza perdere se stessa?</div>
+        <div class="df-card">Chi decide se una frattura è tradimento o riforma?</div>
+        <div class="df-card">Che cosa rende viva una tradizione?</div>
+        <div class="df-card">Quando una crisi va ascoltata?</div>
+        <div class="df-card">Quando una protesta è solo rabbia?</div>
+        <div class="df-card">Quando invece diventa profezia?</div>
+        <div class="df-card">Che cosa, oggi, potrebbe generare una religione più umana?</div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/religioni/liberta-religiosa-pluralismo/">
+        <h3>Libertà religiosa e pluralismo</h3>
+        <p>Quando una differenza diventa ponte o muro.</p>
+      </a>{" "}
+      <a class="nav-card" href="/dio-coscienza-liberta/legge-sacra/">
+        <h3>Legge sacra</h3>
+        <p>Che cosa succede quando una tradizione riceve regole da Dio o dal sacro.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/religioni/">
+      ← Torna a Religioni
+    </a>
+  </section>
+  <script is:inline type="module">
+    const r = document.getElementById("chips-fattore"),
+      i = document.getElementById("lab-form"),
+      d = document.getElementById("lab-fattore-label"),
+      g = document.getElementById("lab-crisi"),
+      p = document.getElementById("lab-novita"),
+      n = document.getElementById("chips-val"),
+      L = document.getElementById("lab-btn"),
+      l = document.getElementById("lab-output"),
+      u = document.getElementById("out-fattore"),
+      m = document.getElementById("out-crisi"),
+      b = document.getElementById("out-novita"),
+      E = document.getElementById("out-val");
+    let c = "",
+      s = "";
+    r?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (r.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (c = t.dataset.val || ""),
+          d && (d.textContent = c),
+          (s = ""),
+          n?.querySelectorAll(".val-btn").forEach((e) => {
+            (e.classList.remove("val-btn--on"), e.setAttribute("aria-pressed", "false"));
+          }),
+          (i.hidden = !1),
+          (l.hidden = !0),
+          i.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    n?.querySelectorAll(".val-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (n.querySelectorAll(".val-btn").forEach((e) => {
+          (e.classList.remove("val-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("val-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (s = t.dataset.val || ""));
+      });
+    });
+    L?.addEventListener("click", () => {
+      c &&
+        (u && (u.textContent = c),
+        m && (m.textContent = g?.value.trim() || "—"),
+        b && (b.textContent = p?.value.trim() || "—"),
+        E && (E.textContent = s || "—"),
+        (l.hidden = !1),
+        l.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    const f = document.getElementById("scelte-traccia"),
+      v = document.getElementById("traccia-form"),
+      y = document.getElementById("traccia-label"),
+      I = document.getElementById("traccia-testo"),
+      B = document.getElementById("traccia-btn"),
+      o = document.getElementById("traccia-output"),
+      h = document.getElementById("traccia-risultato");
+    let a = "";
+    f?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (f.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (a = t.dataset.scelta || ""),
+          y && (y.textContent = a),
+          (v.hidden = !1),
+          (o.hidden = !0),
+          v.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    B?.addEventListener("click", () => {
+      if (!a) return;
+      const t = I?.value.trim(),
+        e = a === "altro" ? t || "…" : t ? `${a} ${t}` : a;
+      (h && (h.textContent = e), (o.hidden = !1), o.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    I?.addEventListener("keydown", (t) => {
+      t.key === "Enter" && B?.click();
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+  }
+  .hero-inner {
+    max-width: 720px;
+  }
+  .hero-icone {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 2.5rem;
+    font-size: clamp(1.1rem, 3vw, 1.6rem);
+    opacity: 0.18;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 8vw, 5.5rem);
+    font-weight: 500;
+    line-height: 1;
+    margin: 0 0 0.75rem;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 2.5vw, 1.3rem);
+    line-height: 1.45;
+    margin: 0 0 1.75rem;
+  }
+  .hero-frasi {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .hero-frase1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.9rem, 2.2vw, 1.1rem);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    border-radius: 8px;
+    padding: 0.85rem 1.25rem;
+  }
+  .hero-frase2 {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(0.84rem, 2vw, 1rem);
+    font-style: italic;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .band {
+    background: #f6eddb06;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1.75rem;
+  }
+  .intro-due {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+  .intro-col {
+    display: grid;
+    gap: 1.1rem;
+  }
+  .intro-incipit {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    margin: 0;
+  }
+  .intro-ma {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.1rem);
+    font-style: italic;
+    margin: 0;
+  }
+  .intro-voci {
+    display: grid;
+    gap: 0.35rem;
+  }
+  .intro-voci span {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.5;
+    padding-left: 0.7rem;
+    border-left: 2px solid var(--line);
+  }
+  .intro-voci--chiaro span {
+    border-left-color: color-mix(in srgb, var(--accent) 30%, transparent);
+  }
+  .intro-card-gen {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    padding: 1.4rem;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .icg-label {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin: 0;
+  }
+  .icg-def {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .icg-domanda {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .intro-crisi-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.25rem;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .icc-label {
+    color: var(--cream);
+    font-size: 0.86rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .icc-lista {
+    margin: 0;
+    padding-left: 1.1rem;
+    display: grid;
+    gap: 0.25rem;
+  }
+  .icc-lista li {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.5;
+  }
+  .icc-nota {
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .fattori-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 0.9rem;
+  }
+  .fattore-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.25rem;
+    display: grid;
+    gap: 0.5rem;
+    transition: border-color 0.2s;
+  }
+  .fattore-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .fattore-n {
+    color: var(--accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+  }
+  .fattore-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .fattore-testo {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .fattore-domanda {
+    color: var(--accent);
+    font-size: 0.81rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .tl-intro {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: -1rem 0 2.5rem;
+    max-width: 520px;
+  }
+  .tl-lista {
+    display: grid;
+    gap: 0;
+  }
+  .tl-item {
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    gap: 0 1.25rem;
+  }
+  .tl-linea {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 4px;
+  }
+  .tl-punto {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+  .tl-segmento {
+    width: 2px;
+    flex: 1;
+    background: var(--line);
+    min-height: 24px;
+    margin: 4px 0;
+  }
+  .tl-corpo {
+    padding-bottom: 2rem;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .tl-header {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .tl-icone {
+    font-size: 0.9rem;
+    opacity: 0.7;
+  }
+  .tl-trad {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  .tl-testo {
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .tl-domanda {
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .fd-box {
+    max-width: 720px;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .fd-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+    font-weight: 500;
+    margin: 0;
+  }
+  .fd-testo {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .fd-confronto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .fd-col {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.2rem;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .fd-col--d {
+    border-top: 3px solid #a33;
+  }
+  .fd-col--g {
+    border-top: 3px solid var(--accent);
+  }
+  .fd-col-label {
+    color: var(--cream);
+    font-size: 0.88rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .fd-col ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    display: grid;
+    gap: 0.2rem;
+  }
+  .fd-col li {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.5;
+  }
+  .fd-domanda {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .oggi-box {
+    max-width: 640px;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .oggi-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    font-weight: 500;
+    margin: 0;
+  }
+  .oggi-intro {
+    color: var(--muted);
+    font-size: 0.93rem;
+    margin: 0;
+  }
+  .oggi-domanda {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .oggi-domanda strong {
+    color: var(--cream);
+  }
+  .oggi-voci {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .oggi-voci span {
+    border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+    border-radius: 99px;
+    color: var(--muted);
+    font-size: 0.84rem;
+    padding: 0.3rem 0.85rem;
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.4vw, 1.3rem);
+    margin: 0 0 1.25rem;
+  }
+  .scelte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+  }
+  .scelta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    padding: 0.38rem 0.9rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+    text-align: left;
+  }
+  .scelta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .scelta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-corrente {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-corrente strong {
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  .lab-val-prompt {
+    color: var(--cream);
+    font-size: 0.92rem;
+    margin: 0.25rem 0 0;
+  }
+  #lab-crisi,
+  #lab-novita,
+  #traccia-testo {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.65rem 1rem;
+    width: 100%;
+    max-width: 480px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #lab-crisi:focus,
+  #lab-novita:focus,
+  #traccia-testo:focus {
+    border-color: var(--accent);
+  }
+  #lab-crisi::placeholder,
+  #lab-novita::placeholder,
+  #traccia-testo::placeholder {
+    color: var(--muted);
+    opacity: 0.45;
+  }
+  .val-scelte {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+  .val-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    padding: 0.5rem 1rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+    text-align: center;
+  }
+  .val-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .val-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  #lab-btn,
+  #traccia-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #lab-btn:hover,
+  #traccia-btn:hover {
+    opacity: 0.85;
+  }
+  .lab-output[hidden] {
+    display: none;
+  }
+  .lab-output {
+    animation: fadeUp 0.35s ease;
+    margin-bottom: 1.25rem;
+  }
+  .lab-card {
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: grid;
+    gap: 0.75rem;
+    max-width: 560px;
+  }
+  .lc-fattore {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .lc-row {
+    display: grid;
+    grid-template-columns: 9rem 1fr;
+    gap: 0.5rem;
+    font-size: 0.87rem;
+    align-items: start;
+  }
+  .lc-key {
+    color: var(--muted);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding-top: 0.1rem;
+  }
+  .lc-val {
+    color: var(--cream);
+    line-height: 1.5;
+  }
+  .lc-val--acc {
+    color: var(--accent);
+    font-style: italic;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 2.3vw, 1.2rem);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .df-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.75rem;
+  }
+  .df-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-style: italic;
+    line-height: 1.6;
+    padding: 0.9rem;
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 0.45rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    .intro-due,
+    .fd-confronto {
+      grid-template-columns: 1fr;
+    }
+    #lab-crisi,
+    #lab-novita,
+    #traccia-testo {
+      max-width: 100%;
+    }
+    #lab-btn,
+    #traccia-btn {
+      width: 100%;
+      justify-self: stretch;
+      text-align: center;
+    }
+  }
+</style>

@@ -10,7 +10,7 @@ const entries = [
   {
     label: "Un dubbio",
     question: "Credere, dubitare, non sapere: quale di queste parole ti assomiglia oggi?",
-    href: "/filosofia",
+    href: "/la-domanda/credere-non-credere-cercare/",
   },
   {
     label: "Un gesto",

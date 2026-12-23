@@ -1,45 +1,396 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHero from "../components/PageHero.astro";
-import SubpageNav from "../components/SubpageNav.astro";
-import { years } from "../data/site";
+const title = "I cinque anni | DIO. UNA DOMANDA";
+const description = "Il viaggio IRC nei cinque anni: domande, temi e passaggi educativi dalla prima alla quinta.";
 ---
 
-<BaseLayout title="I cinque anni" description="La sequenza dei cinque anni del percorso DIO. UNA DOMANDA.">
-  <PageHero eyebrow="I cinque anni" title="Cinque soglie, non un programma da subire" intro="Ogni anno apre una domanda diversa: origine, gesti, libertà, coscienza, limite e futuro. Non tutto va detto subito: il percorso deve lasciare curiosità." />
-  <section class="section shell year-stack year-timeline">
-    {years.map((year) => (
-      <article class="year-card year-card--rich">
-        <div class="year-main">
-          <p class="year-number">{year.year}</p>
-          <h2>{year.title}</h2>
-          <p class="lead-small">{year.question}</p>
-          <div class="year-focus">
-            <p class="eyebrow">Domanda per te</p>
-            <h3>{year.forYou}</h3>
-          </div>
-          <div class="year-focus">
-            <p class="eyebrow">In classe</p>
-            <p>{year.inClass}</p>
-          </div>
-        </div>
-        <div class="year-lists">
-          <div><p class="eyebrow">Temi</p><ul>{year.themes.map((theme) => <li>{theme}</li>)}</ul></div>
-          <div><p class="eyebrow">Materiali forti</p><ul>{year.materials.map((material) => <li>{material}</li>)}</ul></div>
-          <div><p class="eyebrow">Attività</p><ul>{year.activities.map((activity) => <li>{activity}</li>)}</ul></div>
-          <details class="archive-details archive-details--year">
-            <summary>Apri archivio</summary>
-            <ul>{year.expandable.map((item) => <li>{item}</li>)}</ul>
-          </details>
-        </div>
-      </article>
-    ))}
+<BaseLayout {title} {description}>
+  <!-- ══ 1. HERO ══════════════════════════════════════════════════════════ -->
+  <PageHero>
+    <p class="eyebrow">I cinque anni</p>
+    <h1>Cinque soglie, non un programma da subire</h1>
+    <p class="lead">
+      Ogni anno apre una soglia diversa: origine, gesti, libertà, coscienza, frontiere e futuro. Nel liceo
+      quadriennale alcune soglie vengono anticipate, ma il cammino resta lo stesso.
+    </p>
+  </PageHero>
+
+  <!-- ══ 2. INTRODUZIONE ══════════════════════════════════════════════════ -->
+  <section class="section shell">
+    <p style="max-width:64ch;margin-inline:auto;text-align:center;font-size:1.05em;line-height:1.8;color:var(--cream)">
+      Questo percorso non è una lista di argomenti da attraversare in fila. È una domanda che cresce. All'inizio
+      riguarda Dio, il mito, il sacro e l'origine. Poi entra nei gesti, nel corpo, nel cibo, nella preghiera.
+      Diventa libertà, scelta, pluralismo. Si misura con legge, coscienza e responsabilità. Alla fine arriva sulle
+      frontiere: morte, destino, tecnologia, IA, nuovi sacri, futuro.
+    </p>
+    <p style="max-width:64ch;margin-inline:auto;text-align:center;margin-top:1rem;color:var(--muted);font-style:italic">
+      Ogni anno lascia una domanda più che una risposta.
+    </p>
   </section>
-  <SubpageNav pages={[
-    { href: "/i-cinque-anni/prima-origine/", title: "Prima: origine", kicker: "Anno 1" },
-    { href: "/i-cinque-anni/seconda-riti-corpo/", title: "Seconda: riti e corpo", kicker: "Anno 2" },
-    { href: "/i-cinque-anni/terza-liberta-scelta/", title: "Terza: libertà e scelta", kicker: "Anno 3" },
-    { href: "/i-cinque-anni/quarta-legge-frontiera/", title: "Quarta: legge e frontiera", kicker: "Anno 4" },
-    { href: "/i-cinque-anni/quinta-limite-futuro/", title: "Quinta: limite e futuro", kicker: "Anno 5" },
-  ]} />
+
+  <!-- ══ 3. CINQUE CARD ANNUALI ════════════════════════════════════════════ -->
+  <section class="section shell year-stack year-timeline">
+    <!-- 1ª -->
+    <article class="year-card year-card--rich">
+      <div class="year-main">
+        <p class="year-number">1ª</p>
+        <h2>Da dove nasce la domanda religiosa?</h2>
+        <p class="lead-small">Che cosa cerca l'essere umano quando inventa, nomina o immagina Dio?</p>
+        <div class="year-focus">
+          <p class="eyebrow">Domanda per te</p>
+          <h3>Dio è un volto, una parola, una storia, una paura?</h3>
+        </div>
+        <div class="year-focus">
+          <p class="eyebrow">In classe</p>
+          <p>
+            Partiamo da parole anonime, miti, immagini di Dio e racconti di origine. Non cerchiamo subito una
+            definizione. Proviamo a capire perché gli esseri umani sentono il bisogno di dare forma al sacro.
+          </p>
+        </div>
+        <a class="button year-entry" href="/i-cinque-anni/prima-origine/">
+          Entra in prima
+        </a>
+      </div>
+      <div class="year-lists">
+        <div>
+          <p class="eyebrow">Temi</p>
+          <ul>
+            <li>mito</li>
+            <li>
+              <a href="/mito-e-sacro/sacro-profano/">sacro e profano</a>
+            </li>
+            <li>
+              <a href="/la-domanda/immagini-di-dio/">immagini di Dio</a>
+            </li>
+            <li>
+              <a href="/mito-e-sacro/racconti-origine/">racconti di origine</a>
+            </li>
+            <li>libri sacri</li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Materiali e spunti</p>
+          <ul>
+            <li>
+              <a href="/la-domanda/dio-in-una-parola/">Dio in una parola</a>
+            </li>
+            <li>
+              <a href="/mito-e-sacro/racconti-origine/">Enuma Elish e Genesi</a>
+            </li>
+            <li>domande dei bambini su Dio</li>
+            <li>
+              <a href="/mito-e-sacro/religioni-nuovissime/">creare una religione</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Attività</p>
+          <ul>
+            <li>
+              <a href="/la-domanda/dio-in-una-parola/">scrivere una parola su Dio</a>
+            </li>
+            <li>
+              <a href="/mito-e-sacro/racconti-origine/">leggere un racconto di origine</a>
+            </li>
+            <li>distinguere mito e spiegazione</li>
+            <li>
+              <a href="/mito-e-sacro/religioni-nuovissime/">creare una religione immaginaria</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2ª -->
+    <article class="year-card year-card--rich">
+      <div class="year-main">
+        <p class="year-number">2ª</p>
+        <h2>Come la religione entra nei gesti?</h2>
+        <p class="lead-small">Una religione è solo un'idea o diventa corpo, cibo, rito, appartenenza?</p>
+        <div class="year-focus">
+          <p class="eyebrow">Domanda per te</p>
+          <h3>Quando una tua abitudine diventa quasi sacra?</h3>
+        </div>
+        <div class="year-focus">
+          <p class="eyebrow">In classe</p>
+          <p>
+            Osserviamo riti, preghiere, cibo, feste, corpo e appartenenze. La religione non resta solo nei
+            pensieri: prende forma nei gesti, nelle tavole, nei silenzi, nei passaggi della vita.
+          </p>
+        </div>
+        <a class="button year-entry" href="/i-cinque-anni/seconda-riti-corpo/">
+          Entra in seconda
+        </a>
+      </div>
+      <div class="year-lists">
+        <div>
+          <p class="eyebrow">Temi</p>
+          <ul>
+            <li>
+              <a href="/religioni/riti/">riti</a>
+            </li>
+            <li>
+              <a href="/religioni/preghiera/">preghiera</a>
+            </li>
+            <li>
+              <a href="/religioni/cibo/">cibo</a>
+            </li>
+            <li>
+              <a href="/religioni/corpo/">corpo</a>
+            </li>
+            <li>appartenenza</li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Materiali e spunti</p>
+          <ul>
+            <li>
+              <a href="/religioni/abe-dividere-unire/">Abe</a>
+            </li>
+            <li>Bangla</li>
+            <li>riti quotidiani</li>
+            <li>
+              <a href="/religioni/cibo/">cibo e religioni</a>
+            </li>
+            <li>
+              <a href="/religioni/riti/">creare un rito</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Attività</p>
+          <ul>
+            <li>osservare un gesto quotidiano come rito</li>
+            <li>
+              <a href="/religioni/riti/">costruire un rito di passaggio</a>
+            </li>
+            <li>confrontare cibo, digiuno e festa</li>
+            <li>chiedersi che cosa unisce e che cosa divide</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3ª -->
+    <article class="year-card year-card--rich">
+      <div class="year-main">
+        <p class="year-number">3ª</p>
+        <h2>Credere è libertà, scelta o appartenenza?</h2>
+        <p class="lead-small">Sono libero di credere, non credere, cambiare, restare, dialogare?</p>
+        <div class="year-focus">
+          <p class="eyebrow">Domanda per te</p>
+          <h3>Quando una religione diventa casa e quando diventa muro?</h3>
+        </div>
+        <div class="year-focus">
+          <p class="eyebrow">In classe</p>
+          <p>
+            Lavoriamo su libertà religiosa, pluralismo, identità, fratture generative, donne e religioni,
+            stereotipi, appartenenze, conflitti e possibilità di dialogo. La domanda non è solo "che cosa credi?",
+            ma: sei libero di cercare, restare, cambiare, criticare, dialogare?
+          </p>
+        </div>
+        <a class="button year-entry" href="/i-cinque-anni/terza-liberta-scelta/">
+          Entra in terza
+        </a>
+      </div>
+      <div class="year-lists">
+        <div>
+          <p class="eyebrow">Temi</p>
+          <ul>
+            <li>
+              <a href="/religioni/liberta-religiosa-pluralismo/">libertà religiosa</a>
+            </li>
+            <li>
+              <a href="/religioni/liberta-religiosa-pluralismo/">pluralismo</a>
+            </li>
+            <li>credere e non credere</li>
+            <li>
+              <a href="/religioni/fratture-generative/">fratture generative</a>
+            </li>
+            <li>
+              <a href="/religioni/donne-religioni/">donne e religioni</a>
+            </li>
+            <li>stereotipi e pregiudizi</li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Materiali e spunti</p>
+          <ul>
+            <li>Due sotto il burqa</li>
+            <li>figure religiosamente libere</li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Attività</p>
+          <ul>
+            <li>distinguere scelta, imposizione e appartenenza</li>
+            <li>leggere casi di libertà religiosa</li>
+            <li>riconoscere quando una differenza diventa ponte o muro</li>
+            <li>discutere stereotipi su donne, religioni e culture</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4ª -->
+    <article class="year-card year-card--rich">
+      <div class="year-main">
+        <p class="year-number">4ª</p>
+        <h2>Chi decide che cosa è giusto?</h2>
+        <p class="lead-small">Legge, coscienza, responsabilità</p>
+        <div class="year-focus">
+          <p class="eyebrow">Domanda per te</p>
+          <h3>Obbedire, interpretare o scegliere?</h3>
+        </div>
+        <div class="year-focus">
+          <p class="eyebrow">In classe</p>
+          <p>
+            Entriamo nel rapporto tra legge sacra, coscienza e responsabilità. Partiamo dalle leggi religiose, dai
+            casi morali, dallo sviluppo della coscienza, dal potere religioso e dalla domanda su come Gesù vive la
+            Legge: la rispetta, la interpreta, la compie, la libera.
+          </p>
+        </div>
+        <a class="button year-entry" href="/i-cinque-anni/quarta-legge-frontiera/">
+          Entra in quarta
+        </a>
+      </div>
+      <div class="year-lists">
+        <div>
+          <p class="eyebrow">Temi</p>
+          <ul>
+            <li>
+              <a href="/dio-coscienza-liberta/legge-sacra/">legge sacra</a>
+            </li>
+            <li>
+              <a href="/dio-coscienza-liberta/coscienza/">coscienza</a>
+            </li>
+            <li>
+              <a href="/dio-coscienza-liberta/sviluppo-morale/">sviluppo morale</a>
+            </li>
+            <li>
+              <a href="/dio-coscienza-liberta/legge-sacra-potere/">legge e potere</a>
+            </li>
+            <li>
+              <a href="/dio-coscienza-liberta/gesu-legge-sacra/">Gesù e la legge sacra</a>
+            </li>
+            <li>
+              <a href="/dio-coscienza-liberta/male-tentazione-perdono/">male, tentazione, perdono</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Materiali e spunti</p>
+          <ul>
+            <li>leggi sacre nelle religioni</li>
+            <li>casi morali</li>
+            <li>
+              <a href="/dio-coscienza-liberta/coscienza/">immagini della coscienza</a>
+            </li>
+            <li>
+              <a href="/dio-coscienza-liberta/gesu-legge-sacra/">Beatitudini</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Attività</p>
+          <ul>
+            <li>valutare una legge sacra</li>
+            <li>rispondere a un caso morale</li>
+            <li>descrivere la coscienza con un'immagine</li>
+            <li>distinguere custodia e dominio</li>
+            <li>riconoscere una tentazione morale</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- 5ª -->
+    <article class="year-card year-card--rich">
+      <div class="year-main">
+        <p class="year-number">5ª</p>
+        <h2>Che cosa resta del sacro oggi?</h2>
+        <p class="lead-small">Crisi, tecnologia, nuovi sacri, futuro</p>
+        <div class="year-focus">
+          <p class="eyebrow">Domanda per te</p>
+          <h3>Che cosa sto diventando davanti alla tecnologia, al limite e al futuro?</h3>
+        </div>
+        <div class="year-focus">
+          <p class="eyebrow">In classe</p>
+          <p>
+            La quinta chiude il percorso portando le domande sulle frontiere: morte, destino, crisi del sacro,
+            nichilismo, senso, umano, tecnologia, IA, dati, corpo perfetto, potere, nuovi sacri. Qui non si tratta
+            di aggiungere altri temi, ma di raccogliere il cammino: che idea di uomo, di Dio, di libertà e di
+            futuro resta dopo cinque anni?
+          </p>
+        </div>
+        <a class="button year-entry" href="/i-cinque-anni/quinta-limite-futuro/">
+          Entra in quinta
+        </a>
+      </div>
+      <div class="year-lists">
+        <div>
+          <p class="eyebrow">Temi</p>
+          <ul>
+            <li>
+              <a href="/nuovi-sacri/crisi-degli-dei-morte-destino/">morte e destino</a>
+            </li>
+            <li>crisi del sacro</li>
+            <li>la morte di Dio</li>
+            <li>l’assurdo</li>
+            <li>la fede e il dubbio</li>
+            <li>
+              <a href="/nuovi-sacri/">nuovi sacri</a>
+            </li>
+            <li>IA e tecnologia</li>
+            <li>corpo, dati, potere, futuro</li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Materiali e spunti</p>
+          <ul>
+            <li>
+              <a href="/nuovi-sacri/crisi-degli-dei-morte-destino/">KAOS</a>
+            </li>
+            <li>Nietzsche: Dio è morto?</li>
+            <li>Camus</li>
+            <li>Halík</li>
+            <li>
+              <a href="/nuovi-sacri/homo-deus-datismo/">Homo Deus</a>
+            </li>
+            <li>
+              <a href="/nuovi-sacri/palantir-protezione-anticristo/">Palantir</a>
+            </li>
+            <li>
+              <a href="/nuovi-sacri/corpo-perfetto-uglies/">Uglies</a> / Pretty &amp; Perfetti
+            </li>
+            <li>
+              <a href="/nuovi-sacri/ia-relazione/">IA e religione</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow">Attività</p>
+          <ul>
+            <li>confrontare morte, destino e libertà</li>
+            <li>leggere la crisi di Dio come domanda sul senso</li>
+            <li>discutere i nuovi sacri contemporanei</li>
+            <li>analizzare promesse tecnologiche e IA</li>
+            <li>scrivere una domanda finale che resta</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ══ 4. NOTA LQ ════════════════════════════════════════════════════════ -->
+  <section class="section shell">
+    <p style="font-size:0.82em;color:var(--muted);max-width:68ch;margin-inline:auto;text-align:center;opacity:0.85;">
+      <em>
+        Nota: nei percorsi quadriennali LQ alcuni nuclei vengono anticipati. Questa pagina descrive la progressione
+        ordinaria del quinquennio; nel LQ la 2ª, la 3ª e la 4ª condensano e anticipano parte dei passaggi
+        successivi.
+      </em>
+    </p>
+  </section>
 </BaseLayout>

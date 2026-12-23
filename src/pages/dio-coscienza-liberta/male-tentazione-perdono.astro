@@ -1,14 +1,514 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHero from "../../components/PageHero.astro";
-
-const title = "Male, tentazione, perdono";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Male, tentazione, perdono | DIO. UNA DOMANDA";
+const description = "Il male comincia quando smetto di vedere l'altro.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Dio, coscienza e libertà" title={title} intro={description} />
+<BaseLayout {title} {description} careNote>
+  <PageHero>
+    <p class="eyebrow">Dio, coscienza e libertà</p>
+    <h1>Male, tentazione, perdono</h1>
+    <p class="lead">Il male comincia quando smetto di vedere l&#39;altro.</p>
+  </PageHero>
   <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+    <div class="mtp-card">
+      <h2>Il male</h2>
+      <p>Il male non è sempre un mostro.</p>
+      <ul class="mtp-lista">
+        <li>A volte è una parola detta per ferire.</li>
+        <li>A volte è il silenzio quando qualcuno viene escluso.</li>
+        <li>A volte è una bugia comoda.</li>
+        <li>A volte è usare una persona.</li>
+        <li>A volte è girarsi dall'altra parte.</li>
+      </ul>
+      <p>Non sempre nasce dall'odio.</p>
+      <ul class="mtp-lista mtp-lista--muted">
+        <li>A volte nasce dalla paura.</li>
+        <li>Dalla fretta.</li>
+        <li>Dall'invidia.</li>
+        <li>Dal bisogno di essere accettati.</li>
+        <li>Dal desiderio di vincere.</li>
+      </ul>
+      <blockquote class="mtp-q">
+        Il perdono non cancella la macchia: prova a trasformarla in responsabilità.
+      </blockquote>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="mtp-card mtp-card--dark">
+      <h2>La tentazione</h2>
+      <p>La tentazione è una scorciatoia. Ti dice:</p>
+      <div class="mtp-voci">
+        <p class="mtp-voce">&quot;Non è così grave.&quot;</p>
+        <p class="mtp-voce">&quot;Lo fanno tutti.&quot;</p>
+        <p class="mtp-voce">&quot;Non se ne accorgerà nessuno.&quot;</p>
+        <p class="mtp-voce">&quot;Questa volta puoi.&quot;</p>
+        <p class="mtp-voce">&quot;Pensa prima a te.&quot;</p>
+        <p class="mtp-voce">&quot;Puoi sempre sistemare dopo.&quot;</p>
+      </div>
+      <p>La tentazione non ti obbliga. Ti convince.</p>
+      <p class="mtp-chiude">Non ti toglie la libertà. La piega.</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="mtp-card">
+      <h2>Il perdono</h2>
+      <p>Il perdono non è una gomma.</p>
+      <p>Non cancella tutto. Non rende il male una cosa buona. Non obbliga la vittima a far finta di niente.</p>
+      <p>Il perdono comincia quando qualcuno riconosce:</p>
+      <ul class="mtp-lista">
+        <li>ho ferito;</li>
+        <li>ho sbagliato;</li>
+        <li>non ho visto l'altro;</li>
+        <li>devo provare a riparare.</li>
+      </ul>
+      <p class="mtp-chiude">
+        Il perdono non è dimenticare. È provare a non lasciare che il male abbia l'ultima parola.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <h2 class="mtp-section-title">Tre sguardi</h2>
+    <div class="mtp-sguardi">
+      <div class="mtp-sguardo" style="--sc: var(--accent)">
+        <h3>Peccato</h3>
+        <p>
+          In molte religioni il peccato è una rottura. Con Dio. Con gli altri. Con sé stessi. Con il bene
+          possibile.
+        </p>
+      </div>
+      <div class="mtp-sguardo" style="--sc: #7878b0">
+        <h3>Ignoranza</h3>
+        <p>
+          In alcune tradizioni, il male nasce dal non vedere. Non vedere le conseguenze. Non vedere il dolore che
+          produco. Non vedere il legame tra me e gli altri.
+        </p>
+      </div>
+      <div class="mtp-sguardo" style="--sc: #5a9e5a">
+        <h3>Indifferenza</h3>
+        <p>
+          In una prospettiva laica, il male può essere non prendere posizione. Vedere una ferita e passare oltre.
+          Sapere e non fare nulla.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell" id="blocco1">
+    <div class="mtp-blocco">
+      <h2>Carta tentazione</h2>
+      <p class="mtp-prompt">Scegli una tentazione da leggere.</p>
+      <div class="mtp-carte-wrap" role="group" aria-label="Carte tentazione">
+        <button class="mtp-carta" aria-pressed="false">
+          Vince chi non si fa scrupoli
+        </button>
+        <button class="mtp-carta" aria-pressed="false">
+          Se nessuno vede, non conta
+        </button>
+        <button class="mtp-carta" aria-pressed="false">
+          Meglio tacere che perdere il gruppo
+        </button>
+        <button class="mtp-carta" aria-pressed="false">
+          Prima io, poi gli altri
+        </button>
+        <button class="mtp-carta" aria-pressed="false">
+          Tanto non cambia niente
+        </button>
+        <button class="mtp-carta" aria-pressed="false">
+          Se lo merita
+        </button>
+        <button class="mtp-carta" aria-pressed="false">
+          Basta sembrare giusti
+        </button>
+        <button class="mtp-carta" aria-pressed="false">
+          Chiedere scusa è da deboli
+        </button>
+        <button class="mtp-carta" aria-pressed="false">
+          Altro
+        </button>
+      </div>
+      <p class="mtp-sublabel">Questa tentazione promette...</p>
+      <div class="mtp-chip-wrap" role="group" aria-label="Cosa promette">
+        <button class="mtp-chip" aria-pressed="false">
+          successo
+        </button>
+        <button class="mtp-chip" aria-pressed="false">
+          protezione
+        </button>
+        <button class="mtp-chip" aria-pressed="false">
+          approvazione
+        </button>
+        <button class="mtp-chip" aria-pressed="false">
+          vantaggio
+        </button>
+        <button class="mtp-chip" aria-pressed="false">
+          vendetta
+        </button>
+        <button class="mtp-chip" aria-pressed="false">
+          tranquillità
+        </button>
+        <button class="mtp-chip" aria-pressed="false">
+          potere
+        </button>
+        <button class="mtp-chip" aria-pressed="false">
+          fuga dalla colpa
+        </button>
+        <button class="mtp-chip" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <label class="mtp-label" for="nasconde1">
+        Che cosa nasconde?
+      </label>
+      <textarea
+        id="nasconde1"
+        class="mtp-textarea"
+        maxlength="180"
+        placeholder="Scrivi qui..."
+        rows="3"
+      ></textarea>
+      <p class="mtp-counter" id="cnt1">
+        0 / 180
+      </p>
+      <button class="mtp-btn" id="btn1">
+        Mostra la mia carta
+      </button>
+      <div class="mtp-out" id="out1" hidden>
+        <p id="out1-text"></p>
+      </div>
+      <p class="mtp-privacy">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <h2 class="mtp-section-title">Domande finali</h2>
+    <div class="mtp-domande">
+      <p class="mtp-df">Il male è più una scelta o una cecità?</p>
+      <p class="mtp-df">La tentazione ti spinge o ti convince?</p>
+      <p class="mtp-df">Si può chiedere perdono senza cambiare?</p>
+      <p class="mtp-df">Si può perdonare senza dimenticare?</p>
+      <p class="mtp-df">Che differenza c&#39;è tra colpa e responsabilità?</p>
+      <p class="mtp-df">Che cosa significa riparare?</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="path-grid">
+      <a class="path-card" href="/dio-coscienza-liberta/coscienza/">
+        <h3>Coscienza</h3>
+        <p class="mtp-nav-desc">Dove nasce una scelta e come cresce la responsabilità.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/sviluppo-morale/">
+        <h3>Sviluppo morale</h3>
+        <p class="mtp-nav-desc">Come cambia il modo di capire il bene e il male.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/gesu-legge-sacra/">
+        <h3>Gesù e la legge sacra</h3>
+        <p class="mtp-nav-desc">Compiere, non abolire.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/">
+        <h3>← Dio, coscienza e libertà</h3>
+        <p class="mtp-nav-desc">Torna all’inizio della sezione.</p>
+      </a>
+    </div>
+  </section>
+  <script is:inline type="module">
+    document.querySelectorAll("#blocco1 .mtp-carta").forEach((t) => {
+      t.addEventListener("click", () => {
+        (document.querySelectorAll("#blocco1 .mtp-carta").forEach((e) => {
+          (e.setAttribute("aria-pressed", "false"), e.classList.remove("mtp-carta--on"));
+        }),
+          t.setAttribute("aria-pressed", "true"),
+          t.classList.add("mtp-carta--on"));
+      });
+    });
+    document.querySelectorAll("#blocco1 .mtp-chip").forEach((t) => {
+      t.addEventListener("click", () => {
+        (document.querySelectorAll("#blocco1 .mtp-chip").forEach((e) => {
+          (e.setAttribute("aria-pressed", "false"), e.classList.remove("mtp-chip--on"));
+        }),
+          t.setAttribute("aria-pressed", "true"),
+          t.classList.add("mtp-chip--on"));
+      });
+    });
+    const c = document.getElementById("nasconde1");
+    c?.addEventListener("input", () => {
+      const t = document.getElementById("cnt1");
+      t && c && (t.textContent = c.value.length + " / 180");
+    });
+    document.getElementById("btn1")?.addEventListener("click", () => {
+      const t = document.querySelector("#blocco1 .mtp-carta--on"),
+        e = document.querySelector("#blocco1 .mtp-chip--on"),
+        o = c?.value.trim() ?? "";
+      if (!t || !e || !o) return;
+      const n = document.getElementById("out1"),
+        r = document.getElementById("out1-text");
+      n &&
+        r &&
+        ((r.textContent = `La mia carta tentazione è: ${t.textContent?.trim()}. Promette ${e.textContent?.trim()}, ma nasconde ${o}.`),
+        n.removeAttribute("hidden"));
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .mtp-card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 2rem;
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .mtp-card h2 {
+    color: var(--accent);
+    margin: 0;
+    font-size: 1.35rem;
+  }
+  .mtp-card p {
+    color: var(--cream);
+    margin: 0;
+  }
+  .mtp-card--dark {
+    background: #171412d9;
+    border-color: #c4a88240;
+  }
+  .mtp-lista {
+    padding-left: 1.2rem;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .mtp-lista li {
+    color: var(--cream);
+  }
+  .mtp-lista--muted li {
+    color: var(--muted);
+    font-style: italic;
+  }
+  .mtp-q {
+    border-left: 3px solid var(--accent);
+    padding: 0.85rem 1.25rem;
+    font-style: italic;
+    color: var(--muted);
+    background: #c4a8820d;
+    border-radius: 0 4px 4px 0;
+    margin: 0;
+  }
+  .mtp-chiude {
+    font-style: italic;
+    color: var(--muted);
+  }
+  .mtp-voci {
+    background: #17141299;
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  .mtp-voce {
+    color: var(--muted);
+    font-style: italic;
+    margin: 0;
+    font-size: 0.95rem;
+  }
+  .mtp-section-title {
+    font-size: 1.4rem;
+    color: var(--accent);
+    margin: 0 0 1.25rem;
+  }
+  .mtp-sguardi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .mtp-sguardo {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--sc, var(--accent));
+    border-radius: 4px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .mtp-sguardo h3 {
+    color: var(--sc, var(--accent));
+    margin: 0;
+    font-size: 0.9rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .mtp-sguardo p {
+    color: var(--cream);
+    margin: 0;
+    font-size: 0.93rem;
+  }
+  .mtp-blocco {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 2rem;
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .mtp-blocco h2 {
+    color: var(--accent);
+    margin: 0;
+    font-size: 1.3rem;
+  }
+  .mtp-prompt,
+  .mtp-sublabel {
+    color: var(--muted);
+    margin: 0;
+  }
+  .mtp-sublabel {
+    font-size: 0.9rem;
+    margin-top: 0.25rem;
+  }
+  .mtp-carte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  .mtp-carta {
+    background: #171412b3;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--cream);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    padding: 0.55rem 1.1rem;
+    text-align: left;
+    font-style: italic;
+    transition:
+      border-color 0.15s,
+      color 0.15s,
+      background 0.15s;
+  }
+  .mtp-carta:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .mtp-carta--on {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #171412;
+    font-weight: 600;
+    font-style: normal;
+  }
+  .mtp-chip-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .mtp-chip {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 2rem;
+    color: var(--cream);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    padding: 0.35rem 0.9rem;
+    transition:
+      border-color 0.15s,
+      color 0.15s,
+      background 0.15s;
+  }
+  .mtp-chip:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .mtp-chip--on {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #171412;
+    font-weight: 600;
+  }
+  .mtp-label {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .mtp-textarea {
+    width: 100%;
+    background: #17141299;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+    resize: vertical;
+    box-sizing: border-box;
+  }
+  .mtp-counter {
+    font-size: 0.75rem;
+    color: var(--muted);
+    text-align: right;
+    margin: -0.4rem 0 0;
+  }
+  .mtp-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 4px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 700;
+    padding: 0.65rem 1.5rem;
+    align-self: flex-start;
+  }
+  .mtp-btn:hover {
+    opacity: 0.88;
+  }
+  .mtp-out {
+    background: #17141299;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+  }
+  .mtp-out p {
+    color: var(--cream);
+    font-style: italic;
+    margin: 0;
+  }
+  .mtp-privacy {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  .mtp-domande {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  .mtp-df {
+    color: var(--cream);
+    font-size: 1rem;
+    border-left: 2px solid var(--accent);
+    padding: 0.65rem 1rem;
+    background: var(--bg-soft);
+    margin: 0;
+  }
+  .mtp-nav-desc {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0.4rem 0 0;
+  }
+</style>

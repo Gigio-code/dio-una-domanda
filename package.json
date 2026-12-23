@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview"
+    "build": "astro build && node scripts/verify.mjs",
+    "preview": "astro preview",
+    "test": "node scripts/verify.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^5.0.7",

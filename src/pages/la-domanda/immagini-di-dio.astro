@@ -1,14 +1,707 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Immagini di Dio";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Immagini di Dio | DIO. UNA DOMANDA";
+const description = "Non pensiamo Dio solo con le idee. Lo pensiamo anche con immagini.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="La domanda di Dio" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description}>
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-symbols" aria-hidden="true">
+        <span class="hs hs-lg">LUCE</span> <span class="hs hs-sm">GIUDICE</span>{" "}
+        <span class="hs hs-xl">PADRE</span> <span class="hs hs-sm">SILENZIO</span>{" "}
+        <span class="hs hs-md">ASSENZA</span> <span class="hs hs-sm">DOMANDA</span>
+      </div>
+      <p class="eyebrow">La domanda</p>
+      <h1>Immagini di Dio</h1>
+      <p class="hero-sub">
+        Non pensiamo Dio solo con le idee.
+        <br />
+        Lo pensiamo anche con immagini.
+      </p>
+      <p class="hero-lead">
+        A volte diciamo "Dio", ma dentro la testa non c'è una definizione.
+        <br />
+        C'è un volto, una luce, un giudice, un padre, una forza, un silenzio.
+      </p>
+    </div>
   </section>
+  <section class="section shell">
+    <p class="label-kicker">Quando gli studenti immaginano Dio</p>
+    <div class="intro-card">
+      <p>
+        Se io fossi Dio / Dea…
+        <br />
+        <br />
+        Quando uno studente immagina Dio, spesso non inventa solo una divinità.
+        <br />
+        Fa uscire un desiderio: ordine, giustizia, pace, libertà, cura, ascolto.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Cinque immagini emerse</p>
+    <div class="cards5">
+      <article class="card5">
+        <span class="card5-simbolo" aria-hidden="true">
+          ◈
+        </span>
+        <div class="card5-body">
+          <h2>Il Dio dell&#39;ordine</h2>
+          <blockquote>"Basta guerre e violenza. Casa, lavoro e cibo per tutti."</blockquote>
+          <p class="card5-domanda">Un Dio che mette ordine ti rassicura o ti fa paura?</p>
+        </div>
+      </article>
+      <article class="card5 card5--alt">
+        <span class="card5-simbolo" aria-hidden="true">
+          ⚖
+        </span>
+        <div class="card5-body">
+          <h2>Il Dio giudice</h2>
+          <blockquote>"I cattivi rifletteranno in eterno sui loro errori. I buoni vivranno, beati."</blockquote>
+          <p class="card5-domanda">Quando immagini Dio come giudice, pensi più alla giustizia o alla paura?</p>
+        </div>
+      </article>
+      <article class="card5">
+        <span class="card5-simbolo" aria-hidden="true">
+          ◎
+        </span>
+        <div class="card5-body">
+          <h2>Il Dio che capisce</h2>
+          <blockquote>"Cercherei di capire cosa non va e in caso cambierei le regole."</blockquote>
+          <p class="card5-domanda">Un Dio che capisce tutto di te ti farebbe sentire libero o troppo visto?</p>
+        </div>
+      </article>
+      <article class="card5 card5--alt">
+        <span class="card5-simbolo" aria-hidden="true">
+          △
+        </span>
+        <div class="card5-body">
+          <h2>Il Dio vicino</h2>
+          <blockquote>"Verrei sulla terra ad aiutare le persone bisognose."</blockquote>
+          <p class="card5-domanda">Se Dio venisse a scuola per un giorno, cosa noterebbe per primo?</p>
+        </div>
+      </article>
+      <article class="card5">
+        <span class="card5-simbolo" aria-hidden="true">
+          ◇
+        </span>
+        <div class="card5-body">
+          <h2>Il Dio che lascia liberi</h2>
+          <blockquote>
+            "Ognuno sarebbe libero di fare ciò che vuole finché la sua libertà non interferisce con quella degli
+            altri."
+          </blockquote>
+          <p class="card5-domanda">Un Dio che non interviene sempre è assente o rispettoso?</p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="section teologia-band">
+    <div class="shell">
+      <p class="label-kicker">Anche la teologia cambia immagine</p>
+      <div class="teologia-pills">
+        <span class="teo-pill">Dio onnipotente</span>
+        <span class="teo-pill">Dio debole</span>
+        <span class="teo-pill">Dio che soffre</span>
+        <span class="teo-pill">Dio che si dona</span>
+        <span class="teo-pill">Dio che sorprende</span>
+        <span class="teo-pill">Dio post-teista</span>
+      </div>
+      <p class="teologia-nota">
+        Forse il problema non è avere un'immagine di Dio.
+        <br />È pensare che la nostra immagine sia l'unica possibile.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Scegli la tua immagine</p>
+    <div class="galleria" id="galleria" role="group" aria-label="Galleria di immagini simboliche di Dio">
+      <button class="gal-card" data-titolo="Luce" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          ✦
+        </span>{" "}
+        <strong class="gal-titolo">Luce</strong> <span class="gal-frase">illumina, scalda, orienta</span>
+      </button>
+      <button class="gal-card" data-titolo="Giudice" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          ⚖
+        </span>{" "}
+        <strong class="gal-titolo">Giudice</strong> <span class="gal-frase">decide, pesa, separa</span>
+      </button>
+      <button class="gal-card" data-titolo="Padre" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          ○
+        </span>{" "}
+        <strong class="gal-titolo">Padre</strong> <span class="gal-frase">protegge, guida, attende</span>
+      </button>
+      <button class="gal-card" data-titolo="Madre" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          ◎
+        </span>{" "}
+        <strong class="gal-titolo">Madre</strong> <span class="gal-frase">accoglie, nutre, resta</span>
+      </button>
+      <button class="gal-card" data-titolo="Amico" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          △
+        </span>{" "}
+        <strong class="gal-titolo">Amico</strong> <span class="gal-frase">ascolta, capisce, non giudica</span>
+      </button>
+      <button class="gal-card" data-titolo="Forza" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          ◆
+        </span>{" "}
+        <strong class="gal-titolo">Forza</strong> <span class="gal-frase">sostiene, muove, trasforma</span>
+      </button>
+      <button class="gal-card" data-titolo="Silenzio" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          —
+        </span>{" "}
+        <strong class="gal-titolo">Silenzio</strong> <span class="gal-frase">non parla, ma è presente</span>
+      </button>
+      <button class="gal-card" data-titolo="Assenza" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          ·
+        </span>{" "}
+        <strong class="gal-titolo">Assenza</strong>{" "}
+        <span class="gal-frase">non si vede, ma lascia una domanda</span>
+      </button>
+      <button class="gal-card" data-titolo="Creatore" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          ⊕
+        </span>{" "}
+        <strong class="gal-titolo">Creatore</strong> <span class="gal-frase">dà inizio, ordina, desidera</span>
+      </button>
+      <button class="gal-card" data-titolo="Controllo" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          □
+        </span>{" "}
+        <strong class="gal-titolo">Controllo</strong> <span class="gal-frase">osserva, valuta, interviene</span>
+      </button>
+      <button class="gal-card" data-titolo="Libertà" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          ◇
+        </span>{" "}
+        <strong class="gal-titolo">Libertà</strong> <span class="gal-frase">apre, non vincola, si ritira</span>
+      </button>
+      <button class="gal-card" data-titolo="Domanda" type="button" aria-pressed="false">
+        <span class="gal-simbolo" aria-hidden="true">
+          ?
+        </span>{" "}
+        <strong class="gal-titolo">Domanda</strong> <span class="gal-frase">non chiude, apre</span>
+      </button>
+    </div>
+  </section>
+  <section class="section shell" id="traccia">
+    <p class="label-kicker">Lascia una traccia</p>
+    <p class="interact-prompt">Per me Dio assomiglia a…</p>
+    <p class="interact-hint" id="scelta-hint">
+      Scegli prima un'immagine dalla galleria qui sopra.
+    </p>
+    <div class="interact-form" id="interact-form" hidden>
+      <p class="scelta-scelta">
+        Hai scelto: <strong id="scelta-label"></strong>
+      </p>
+      <label for="perche-input" class="perche-label">
+        Perché?
+      </label>
+      <input
+        id="perche-input"
+        type="text"
+        maxlength="140"
+        placeholder="in poche parole…"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button id="traccia-btn" type="button">
+        Mostra la mia traccia
+      </button>
+    </div>
+    <div id="traccia-output" class="traccia-output" hidden aria-live="polite">
+      <p id="traccia-testo"></p>
+    </div>
+    <p class="privacy-note">
+      Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+    </p>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Dopo aver scelto</p>
+    <div class="domande-grid">
+      <div class="domanda-card">Mi rassicura o mi inquieta?</div>
+      <div class="domanda-card">Mi fa sentire libero o controllato?</div>
+      <div class="domanda-card">Mi avvicina o mi allontana?</div>
+      <div class="domanda-card">Viene da me o l&#39;ho ricevuta?</div>
+      <div class="domanda-card">È un&#39;immagine da tenere o da superare?</div>
+    </div>
+    <p class="chiusura">
+      Non devi avere l'immagine giusta.
+      <br />
+      Devi solo accorgerti di quella che porti.
+    </p>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/la-domanda/dio-in-una-parola/">
+        <p class="eyebrow">Esperienza</p>
+        <h3>Dio in una parola</h3>
+        <p>Torna alla parola da cui sei partito.</p>
+      </a>{" "}
+      <a class="nav-card" href="/la-domanda/credere-non-credere-cercare/">
+        <p class="eyebrow">Dialogo</p>
+        <h3>Credere, non credere, cercare</h3>
+        <p>Dopo parole e immagini, resta una posizione: credo, non credo, dubito, cerco.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/la-domanda/">
+      ← Torna a La domanda
+    </a>
+  </section>
+  <script is:inline type="module">
+    const a = document.getElementById("galleria"),
+      o = document.getElementById("interact-form"),
+      d = document.getElementById("scelta-hint"),
+      l = document.getElementById("scelta-label"),
+      r = document.getElementById("perche-input"),
+      i = document.getElementById("traccia-btn"),
+      c = document.getElementById("traccia-output"),
+      s = document.getElementById("traccia-testo");
+    let t = "";
+    a?.querySelectorAll(".gal-card").forEach((e) => {
+      e.addEventListener("click", () => {
+        (a.querySelectorAll(".gal-card").forEach((n) => {
+          (n.classList.remove("gal-card--selected"), n.setAttribute("aria-pressed", "false"));
+        }),
+          e.classList.add("gal-card--selected"),
+          e.setAttribute("aria-pressed", "true"),
+          (t = e.dataset.titolo || ""),
+          l && (l.textContent = t),
+          (o.hidden = !1),
+          (d.hidden = !0),
+          (c.hidden = !0),
+          o.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    i?.addEventListener("click", () => {
+      if (!t) return;
+      const e = r?.value.trim(),
+        n = e ? `Per me Dio assomiglia a ${t}, perché ${e}.` : `Per me Dio assomiglia a ${t}.`;
+      (s && (s.textContent = n), (c.hidden = !1), c.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    r?.addEventListener("keydown", (e) => {
+      e.key === "Enter" && i?.click();
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero-inner {
+    max-width: 700px;
+  }
+  .hero-symbols {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1.5rem;
+    margin-bottom: 3rem;
+    opacity: 0.13;
+  }
+  .hs {
+    color: var(--cream);
+    font-family: var(--font-display);
+    letter-spacing: 0.06em;
+    line-height: 1;
+  }
+  .hs-sm {
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+  }
+  .hs-md {
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+  }
+  .hs-lg {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+  }
+  .hs-xl {
+    font-size: clamp(2.4rem, 7vw, 4rem);
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 7vw, 4.2rem);
+    font-weight: 500;
+    line-height: 1.05;
+    margin: 0 0 1rem;
+  }
+  .hero-sub {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    line-height: 1.45;
+    margin: 0 0 1.25rem;
+    opacity: 0.85;
+  }
+  .hero-lead {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 2rem;
+  }
+  .intro-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    max-width: 640px;
+    padding: 2rem;
+  }
+  .intro-card p {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .cards5 {
+    display: grid;
+    gap: 1.25rem;
+  }
+  .card5 {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 1.5rem;
+    padding: 1.75rem;
+    align-items: start;
+    transition: border-color 0.2s;
+  }
+  .card5:hover {
+    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+  }
+  .card5--alt {
+    background: #f6eddb06;
+  }
+  .card5-simbolo {
+    color: var(--accent);
+    font-size: 2rem;
+    line-height: 1;
+    opacity: 0.7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0.25rem;
+  }
+  .card5-body {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .card5-body h2 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .card5-body blockquote {
+    border-left: 2px solid var(--accent);
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-style: italic;
+    line-height: 1.6;
+    margin: 0;
+    padding-left: 1rem;
+    opacity: 0.9;
+  }
+  .card5-domanda {
+    color: var(--accent);
+    font-size: 0.88rem;
+    font-style: italic;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .teologia-band {
+    background: #f6eddb06;
+  }
+  .teologia-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .teo-pill {
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--cream);
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    padding: 0.35rem 0.85rem;
+  }
+  .teologia-nota {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    line-height: 1.65;
+    margin: 0;
+    max-width: 560px;
+  }
+  .galleria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 0.85rem;
+  }
+  .gal-card {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    color: inherit;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 1.1rem;
+    text-align: left;
+    transition:
+      border-color 0.2s,
+      background 0.2s;
+  }
+  .gal-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+  }
+  .gal-card--selected {
+    border-color: var(--accent);
+    background: #f6eddb0f;
+  }
+  .gal-simbolo {
+    color: var(--accent);
+    font-size: 1.6rem;
+    line-height: 1;
+    opacity: 0.75;
+  }
+  .gal-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    display: block;
+  }
+  .gal-frase {
+    color: var(--muted);
+    font-size: 0.78rem;
+    line-height: 1.4;
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 3.5vw, 1.9rem);
+    margin: 0 0 0.75rem;
+  }
+  .interact-hint {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin: 0 0 1rem;
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-scelta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-scelta strong {
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  #perche-input {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    padding: 0.7rem 1rem;
+    width: 100%;
+    max-width: 440px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #perche-input:focus {
+    border-color: var(--accent);
+  }
+  #perche-input::placeholder {
+    color: var(--muted);
+    opacity: 0.5;
+  }
+  #traccia-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #traccia-btn:hover {
+    opacity: 0.85;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 1rem 0;
+    padding: 1.5rem;
+    animation: fadeUp 0.35s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.35rem);
+    line-height: 1.55;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .domande-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 2rem;
+  }
+  .domanda-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.6;
+    padding: 1rem;
+  }
+  .chiusura {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-style: italic;
+    line-height: 1.55;
+    text-align: center;
+    margin: 0;
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card .eyebrow {
+    margin-bottom: 0.5rem;
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 0 0 0.5rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    .card5 {
+      grid-template-columns: 1fr;
+    }
+    .card5-simbolo {
+      font-size: 1.5rem;
+    }
+    .galleria {
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    }
+  }
+</style>

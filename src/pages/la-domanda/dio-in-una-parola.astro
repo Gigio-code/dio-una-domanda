@@ -1,14 +1,537 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Dio in una parola";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Dio in una parola | DIO. UNA DOMANDA";
+const description = "Una parola sola. Ma non è mai solo una parola.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="La domanda di Dio" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description}>
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-words" aria-hidden="true">
+        <span class="hw hw-xl">LUCE</span> <span class="hw hw-sm">AMORE</span>{" "}
+        <span class="hw hw-lg">INVENZIONE</span> <span class="hw hw-sm">PADRE</span>{" "}
+        <span class="hw hw-md">RISPOSTA</span> <span class="hw hw-sm">CONFIDENTE</span>
+      </div>
+      <p class="eyebrow">La domanda</p>
+      <h1>
+        Una parola sola.
+        <br />
+        Ma non è mai solo una parola.
+      </h1>
+      <p class="hero-lead">
+        Se ti chiedono "Dio, in una parola?", sembra facile.
+        <br />
+        Poi ti fermi. Perché una parola sola ti costringe a scegliere.
+      </p>
+    </div>
   </section>
+  <section class="section shell">
+    <p class="label-kicker">Parole arrivate dalle classi</p>
+    <div class="groups-grid">
+      <article class="group-card">
+        <h2 class="group-title">Parole di luce</h2>
+        <div class="pills">
+          <span class="pill">LUCE</span>
+          <span class="pill">SOLE</span>
+          <span class="pill">VITA</span>
+          <span class="pill">PRESENTE</span>
+        </div>
+        <p class="group-text">
+          Qui Dio non sembra un&#39;idea lontana. Sembra qualcosa che illumina, scalda, fa respirare, resta vicino.
+        </p>
+        <p class="group-q">Per te Dio è più luce o più buio?</p>
+      </article>
+      <article class="group-card">
+        <h2 class="group-title">Parole di fiducia</h2>
+        <div class="pills">
+          <span class="pill">SPERANZA</span>
+          <span class="pill">FEDE</span>
+          <span class="pill">FEDELE</span>
+          <span class="pill">RIFERIMENTO</span>
+          <span class="pill">SALVEZZA</span>
+        </div>
+        <p class="group-text">Dio come punto fermo. Come qualcosa a cui tornare quando il resto traballa.</p>
+        <p class="group-q">Hai mai cercato un punto fermo?</p>
+      </article>
+      <article class="group-card">
+        <h2 class="group-title">Parole di relazione</h2>
+        <div class="pills">
+          <span class="pill">AMORE</span>
+          <span class="pill">PADRE</span>
+          <span class="pill">LEGAME</span>
+          <span class="pill">CONFIDENTE / AMICO</span>
+          <span class="pill">PROTETTORE</span>
+          <span class="pill">PERDONO</span>
+        </div>
+        <p class="group-text">
+          Queste parole dicono un Dio che non sta lontano. Sta vicino, ascolta, abbraccia, perdona.
+        </p>
+        <p class="group-q">Un Dio che ti conosce davvero ti fa sentire libero o sorvegliato?</p>
+      </article>
+      <article class="group-card">
+        <h2 class="group-title">Parole di religione</h2>
+        <div class="pills">
+          <span class="pill">CHIESA</span>
+          <span class="pill">MARIA</span>
+          <span class="pill">SANTO</span>
+          <span class="pill">SIGNORE</span>
+          <span class="pill">MIO SIGNORE YESHUA</span>
+        </div>
+        <p class="group-text">
+          Alcune parole vengono da una tradizione. Non sono inventate: sono ricevute. E vanno comunque fatte
+          proprie.
+        </p>
+        <p class="group-q">Una parola ricevuta può diventare davvero tua?</p>
+      </article>
+      <article class="group-card">
+        <h2 class="group-title">Parole di potenza</h2>
+        <div class="pills">
+          <span class="pill">CREATORE</span>
+          <span class="pill">ONNIPOTENTE</span>
+          <span class="pill">ONNIPOTENZA</span>
+          <span class="pill">ONNIPOTENTE CREATORE</span>
+          <span class="pill">IMPERATORE ASSOLUTO</span>
+          <span class="pill">MIRACOLI</span>
+        </div>
+        <p class="group-text">
+          Un Dio grande, assoluto, capace di tutto. Che sia rassicurante o inquietante dipende da quello che stai
+          attraversando.
+        </p>
+        <p class="group-q">Un Dio onnipotente ti consola o ti spaventa?</p>
+      </article>
+      <article class="group-card">
+        <h2 class="group-title">Parole di dubbio</h2>
+        <div class="pills">
+          <span class="pill">INVENZIONE</span>
+        </div>
+        <p class="group-text">
+          Una parola sola, ma scomoda. E forse la più onesta. Perché il dubbio non è l&#39;opposto della ricerca:
+          spesso è il suo inizio.
+        </p>
+        <p class="group-q">E se fosse un&#39;invenzione, cosa cambierebbe per te?</p>
+      </article>
+    </div>
+  </section>
+  <section class="section reflection-band">
+    <div class="shell reflection-inner">
+      <p class="label-kicker">Una parola parla anche di te</p>
+      <p class="reflection-lead">
+        La prima parola su Dio non parla solo di Dio.
+        <br />
+        Parla anche di quello che desideri, temi, cerchi, rifiuti, speri.
+      </p>
+      <ul class="q-list">
+        <li>Che cosa desidero?</li>
+        <li>Che cosa temo?</li>
+        <li>Che cosa mi manca?</li>
+        <li>Che cosa spero?</li>
+        <li>Che cosa non riesco più a credere?</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Lascia una traccia</p>
+    <p class="interact-sub">La mia parola su Dio è…</p>
+    <div class="interact-box">
+      <input
+        id="word-input"
+        type="text"
+        maxlength="30"
+        placeholder="scrivi qui"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button id="word-btn" type="button">
+        Mostra la mia parola
+      </button>
+    </div>
+    <div id="word-display" class="word-display" aria-live="polite" hidden>
+      <span id="word-out"></span>
+      <p class="word-caption">Questa è la tua parola di partenza.</p>
+    </div>
+    <p class="privacy-note">
+      Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+    </p>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Dopo aver scelto</p>
+    <div class="polar-grid">
+      <div class="polar-card">La mia parola è più vicina alla fiducia o al dubbio?</div>
+      <div class="polar-card">Alla paura o al desiderio?</div>
+      <div class="polar-card">A un Dio vicino o lontano?</div>
+      <div class="polar-card">A una presenza o a un&#39;assenza?</div>
+      <div class="polar-card">A una religione ricevuta o a una ricerca personale?</div>
+    </div>
+    <p class="polar-close">Non devi rispondere bene. Devi solo cominciare a guardare.</p>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/la-domanda/immagini-di-dio/">
+        <p class="eyebrow">Galleria</p>
+        <h3>Immagini di Dio</h3>
+        <p>Dopo una parola, arriva un'immagine.</p>
+      </a>{" "}
+      <a class="nav-card" href="/la-domanda/credere-non-credere-cercare/">
+        <p class="eyebrow">Dialogo</p>
+        <h3>Credere, non credere, cercare</h3>
+        <p>Dopo una parola, può aprirsi una posizione: credo, non credo, dubito, cerco.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/la-domanda/">
+      ← Torna a La domanda
+    </a>
+  </section>
+  <script is:inline type="module">
+    const o = document.getElementById("word-input"),
+      d = document.getElementById("word-btn"),
+      e = document.getElementById("word-display"),
+      n = document.getElementById("word-out");
+    d?.addEventListener("click", () => {
+      const t = o?.value.trim();
+      t &&
+        (n && (n.textContent = t.toUpperCase()),
+        e && ((e.hidden = !1), e.scrollIntoView({ behavior: "smooth", block: "nearest" })));
+    });
+    o?.addEventListener("keydown", (t) => {
+      t.key === "Enter" && d?.click();
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero-inner {
+    max-width: 700px;
+    position: relative;
+  }
+  .hero-words {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 3rem;
+    opacity: 0.15;
+  }
+  .hw {
+    color: var(--cream);
+    font-family: var(--font-display);
+    letter-spacing: 0.06em;
+    line-height: 1;
+  }
+  .hw-sm {
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+  }
+  .hw-md {
+    font-size: clamp(1.3rem, 3.5vw, 1.9rem);
+  }
+  .hw-lg {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+  }
+  .hw-xl {
+    font-size: clamp(2.4rem, 7vw, 4rem);
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 6vw, 3.8rem);
+    font-weight: 500;
+    line-height: 1.1;
+    margin: 0 0 1.5rem;
+  }
+  .hero-lead {
+    color: var(--muted);
+    font-size: 1.1rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 2rem;
+  }
+  .groups-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.2rem;
+  }
+  .group-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    transition: border-color 0.2s;
+  }
+  .group-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+  }
+  .group-title {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .pill {
+    background: #f6eddb0d;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--cream);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 0.28rem 0.7rem;
+  }
+  .group-text {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.65;
+    margin: 0;
+    flex: 1;
+  }
+  .group-q {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 0.88rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--line);
+  }
+  .reflection-band {
+    background: #f6eddb06;
+  }
+  .reflection-inner {
+    max-width: 640px;
+    text-align: center;
+  }
+  .reflection-lead {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 3vw, 1.45rem);
+    line-height: 1.55;
+    margin: 0 0 2rem;
+  }
+  .q-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.75rem;
+    text-align: left;
+  }
+  .q-list li {
+    color: var(--muted);
+    font-size: 0.98rem;
+    line-height: 1.5;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+  .interact-sub {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    margin: 0 0 1.5rem;
+  }
+  .interact-box {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  #word-input {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    padding: 0.7rem 1rem;
+    width: 260px;
+    max-width: 100%;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #word-input:focus {
+    border-color: var(--accent);
+  }
+  #word-input::placeholder {
+    color: var(--muted);
+    opacity: 0.6;
+  }
+  #word-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    transition: opacity 0.2s;
+  }
+  #word-btn:hover {
+    opacity: 0.85;
+  }
+  .word-display {
+    margin: 1.5rem 0;
+    text-align: center;
+    animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .word-display[hidden] {
+    display: none;
+  }
+  #word-out {
+    display: block;
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 10vw, 5rem);
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    line-height: 1;
+    margin-bottom: 0.75rem;
+  }
+  .word-caption {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  @keyframes popIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.85) translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+  .polar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 2rem;
+  }
+  .polar-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.6;
+    padding: 1rem;
+  }
+  .polar-close {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-style: italic;
+    text-align: center;
+    margin: 0;
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card .eyebrow {
+    margin-bottom: 0.5rem;
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 0 0 0.5rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    .interact-box {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    #word-input {
+      width: 100%;
+    }
+    #word-btn {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+</style>

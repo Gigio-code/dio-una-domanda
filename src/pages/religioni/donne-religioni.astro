@@ -1,14 +1,1082 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Donne e religioni";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Donne e religioni | DIO. UNA DOMANDA";
+const description = "Una religione si capisce anche da come guarda, ascolta e lascia parlare le donne.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Religioni" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description}>
+  <section class="hero lesson-intro">
+    <div class="hero-inner">
+      <div class="hero-icone" aria-hidden="true">
+        <span>📖</span>
+        <span>🗣</span>
+        <span>🚪</span>
+        <span>✍</span> <span>👁</span>
+        <span>🌿</span>
+        <span>🔓</span>
+        <span>💡</span>
+      </div>
+      <p class="eyebrow">Religioni</p>
+      <h1>Donne e religioni</h1>
+      <p class="hero-sub">Chi ascolta davvero la loro voce?</p>
+      <div class="hero-frasi">
+        <p class="hero-frase1">
+          Una religione si capisce anche da come guarda, ascolta e lascia parlare le donne.
+        </p>
+        <p class="hero-frase2">
+          Non basta chiedere che posto hanno le donne: bisogna chiedere chi dà loro parola.
+        </p>
+      </div>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="intro-grid">
+      <div class="intro-col">
+        <p class="intro-incipit">Parlare di donne e religioni non è semplice.</p>
+        <p class="intro-perche">Perché dentro le religioni le donne hanno fatto moltissimo:</p>
+        <div class="intro-voci">
+          <span>Hanno pregato.</span> <span>Hanno educato.</span> <span>Hanno custodito la memoria.</span>{" "}
+          <span>Hanno fondato comunità.</span> <span>Hanno scritto.</span> <span>Hanno resistito.</span>{" "}
+          <span>Hanno riformato.</span> <span>Hanno aperto strade.</span>
+        </div>
+      </div>
+      <div class="intro-col">
+        <p class="intro-ma">Ma spesso sono state poco ascoltate.</p>
+        <div class="intro-voci intro-voci--muted">
+          <span>A volte nominate.</span> <span>A volte idealizzate.</span> <span>A volte controllate.</span>{" "}
+          <span>A volte escluse dai luoghi di decisione.</span>{" "}
+          <span>A volte ridotte al corpo, alla maternità, al pudore.</span>
+        </div>
+        <div class="intro-domanda-box">
+          <p>
+            La domanda non è: <em>le religioni fanno bene o male alle donne?</em>
+          </p>
+          <p>Bisogna chiedere: quale religione? quale cultura? quale donna concreta?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <div class="cancellate-box">
+        <h2 class="cb-titolo">Donne visibili e donne cancellate</h2>
+        <p class="cb-testo">
+          In molte tradizioni religiose ci sono donne fondamentali. Eppure, quando si racconta la storia delle
+          religioni, spesso compaiono soprattutto uomini: fondatori, profeti, riformatori, teologi, maestri,
+          leader, interpreti.
+        </p>
+        <p class="cb-testo">
+          Le donne ci sono, ma a volte restano sullo sfondo. Questo è già un problema. Perché chi non viene
+          raccontato sembra meno importante.
+        </p>
+        <p class="cb-domanda">Quante donne conosci nella storia delle religioni?</p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="cc-grid">
+      <article class="cc-card cc-card--c">
+        <h2 class="cc-titolo">Quando la religione custodisce</h2>
+        <p class="cc-intro">Una religione può custodire una donna quando:</p>
+        <ul class="cc-lista">
+          <li>riconosce la sua dignità</li>
+          <li>ascolta la sua voce</li>
+          <li>protegge il suo corpo dalla violenza</li>
+          <li>difende la sua libertà</li>
+          <li>le permette di pensare</li>
+          <li>le permette di scegliere</li>
+          <li>le permette di studiare</li>
+          <li>le permette di servire e guidare</li>
+          <li>le permette di non essere solo ruolo, corpo, madre, moglie, figlia</li>
+        </ul>
+        <p class="cc-nota">Una tradizione religiosa può diventare casa. Ma solo se non diventa gabbia.</p>
+        <p class="cc-domanda">Quando una tradizione aiuta una donna a stare più in piedi?</p>
+      </article>
+      <article class="cc-card cc-card--x">
+        <h2 class="cc-titolo">Quando la religione controlla</h2>
+        <p class="cc-intro">Una religione può anche controllare quando:</p>
+        <ul class="cc-lista">
+          <li>decide al posto della coscienza</li>
+          <li>usa Dio per imporre silenzio</li>
+          <li>trasforma il corpo femminile in problema</li>
+          <li>giudica più le donne degli uomini</li>
+          <li>confonde pudore e paura</li>
+          <li>confonde cura e possesso</li>
+          <li>usa la famiglia per togliere libertà</li>
+          <li>non permette di interpretare, guidare, insegnare, scegliere</li>
+        </ul>
+        <p class="cc-nota">
+          Il problema non è solo il simbolo. È chi decide il significato del simbolo. Un velo, un abito, una regola
+          possono essere scelta — ma possono anche diventare imposizione.
+        </p>
+        <p class="cc-domanda">La stessa pratica può essere libertà per una e controllo per un'altra?</p>
+      </article>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Stereotipi da smontare</p>
+      <p class="st-intro">Quando parliamo di donne e religioni rischiamo frasi troppo semplici. Eccone alcune:</p>
+      <div class="st-lista">
+        <div class="st-item">
+          <span class="st-frase">&quot;Le donne religiose sono tutte sottomesse.&quot;</span>{" "}
+          <span class="st-tag">Troppo semplice.</span>
+        </div>
+        <div class="st-item">
+          <span class="st-frase">&quot;Le donne occidentali sono tutte libere.&quot;</span>{" "}
+          <span class="st-tag">Troppo semplice.</span>
+        </div>
+        <div class="st-item">
+          <span class="st-frase">&quot;Le donne velate non scelgono mai.&quot;</span>{" "}
+          <span class="st-tag">Troppo semplice.</span>
+        </div>
+        <div class="st-item">
+          <span class="st-frase">&quot;Le donne senza velo sono sempre più libere.&quot;</span>{" "}
+          <span class="st-tag">Troppo semplice.</span>
+        </div>
+        <div class="st-item">
+          <span class="st-frase">&quot;Le religioni sono tutte uguali.&quot;</span>{" "}
+          <span class="st-tag">Troppo semplice.</span>
+        </div>
+        <div class="st-item">
+          <span class="st-frase">&quot;Una donna credente non può essere critica.&quot;</span>{" "}
+          <span class="st-tag">Troppo semplice.</span>
+        </div>
+        <div class="st-item">
+          <span class="st-frase">&quot;Una donna libera deve per forza uscire dalla religione.&quot;</span>{" "}
+          <span class="st-tag">Troppo semplice.</span>
+        </div>
+      </div>
+      <p class="st-chiusura">
+        Ci sono donne che trovano forza nella loro fede. Donne che soffrono dentro la loro tradizione. Donne che
+        cambiano la religione dall'interno. Donne che se ne vanno. Donne che restano e resistono.
+      </p>
+      <p class="st-domanda">Quando uno stereotipo impedisce di vedere una persona reale?</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Figure di donne libere</p>
+    <p class="fig-intro">Non un elenco di biografie. Alcune porte aperte — una domanda per ciascuna.</p>
+    <div class="fig-grid">
+      <article class="fig-card">
+        <strong class="fig-nome">Hildegard von Bingen</strong>
+        <p class="fig-desc">Monaca, mistica, compositrice, scrittrice. Voce autorevole del Medioevo cristiano.</p>
+        <p class="fig-domanda">
+          Una donna può parlare di Dio con autorità anche quando il suo tempo non se lo aspetta?
+        </p>
+      </article>
+      <article class="fig-card">
+        <strong class="fig-nome">Teresa d&#39;Avila</strong>
+        <p class="fig-desc">
+          Mistica e riformatrice. Ha cercato una vita spirituale più autentica e più libera dentro la Chiesa.
+        </p>
+        <p class="fig-domanda">Quando una donna riforma dall&#39;interno, è obbediente o ribelle?</p>
+      </article>
+      <article class="fig-card">
+        <strong class="fig-nome">Rabi&#39;a al-Basri</strong>
+        <p class="fig-desc">
+          Grande figura della mistica sufi. Ha espresso un amore per Dio non basato sulla paura o sul premio.
+        </p>
+        <p class="fig-domanda">Si può credere per amore, non per paura?</p>
+      </article>
+      <article class="fig-card">
+        <strong class="fig-nome">Aisha bint Abu Bakr</strong>
+        <p class="fig-desc">
+          Figura importante nella memoria islamica, trasmettitrice di tradizioni e voce autorevole delle prime
+          comunità musulmane.
+        </p>
+        <p class="fig-domanda">Chi ha il diritto di trasmettere una tradizione?</p>
+      </article>
+      <article class="fig-card">
+        <strong class="fig-nome">Gargi Vachaknavi</strong>
+        <p class="fig-desc">
+          Figura femminile della tradizione vedica, ricordata per il pensiero e il confronto filosofico.
+        </p>
+        <p class="fig-domanda">Una donna può essere riconosciuta come cercatrice di verità?</p>
+      </article>
+      <article class="fig-card">
+        <strong class="fig-nome">Fatima al-Fihri</strong>
+        <p class="fig-desc">Donna musulmana legata alla fondazione di un grande centro di studio e cultura.</p>
+        <p class="fig-domanda">Educare può essere un gesto religioso?</p>
+      </article>
+      <article class="fig-card">
+        <strong class="fig-nome">Savitribai Phule</strong>
+        <p class="fig-desc">
+          Educatrice e riformatrice indiana, impegnata contro discriminazioni di genere e caste.
+        </p>
+        <p class="fig-domanda">Quando l&#39;istruzione diventa liberazione?</p>
+      </article>
+      <article class="fig-card">
+        <strong class="fig-nome">Sojourner Truth</strong>
+        <p class="fig-desc">Donna credente, abolizionista, voce forte contro schiavitù e ingiustizia.</p>
+        <p class="fig-domanda">La fede può diventare lotta per la dignità?</p>
+      </article>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <div class="cf-box">
+        <p class="label-kicker">Caso-frontiera: libertà, corpo, famiglia</p>
+        <p class="cf-incipit">Immagina una ragazza.</p>
+        <p class="cf-testo">
+          La famiglia le chiede di vivere una pratica religiosa. Forse un abito. Forse un rito. Forse una regola.
+          Forse un limite. Forse una scelta affettiva.
+        </p>
+        <p class="cf-testo">
+          Lei non sa se quella pratica è davvero sua. Potrebbe essere una scelta amata. Potrebbe essere una
+          pressione. Potrebbe essere una paura.
+        </p>
+        <p class="cf-testo">Da fuori è facile giudicare. Da vicino è più difficile. Bisogna chiedere:</p>
+        <div class="cf-domande-int">
+          <span>Ha parola?</span> <span>Può dire no?</span> <span>Può dire sì?</span>{" "}
+          <span>Può cambiare idea?</span> <span>Viene ascoltata?</span> <span>È protetta o controllata?</span>{" "}
+          <span>È libera o deve fingere?</span>
+        </div>
+        <p class="cf-domanda-finale">
+          La libertà religiosa vale anche per le donne dentro la loro famiglia e comunità?
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell" id="lab">
+    <p class="label-kicker">Laboratorio: domanda critica</p>
+    <p class="interact-prompt">Scegli la domanda che ti sembra più importante</p>
+    <p class="lab-nota">Non devi dare subito la risposta. Devi imparare a formulare bene la domanda.</p>
+    <div class="scelte-wrap" id="chips-domanda" role="group" aria-label="Scegli una domanda">
+      <button
+        class="scelta-btn"
+        data-val="Chi parla a nome delle donne in questa religione?"
+        type="button"
+        aria-pressed="false"
+      >
+        Chi parla a nome delle donne in questa religione?
+      </button>
+      <button
+        class="scelta-btn"
+        data-val="Le donne possono interpretare i testi?"
+        type="button"
+        aria-pressed="false"
+      >
+        Le donne possono interpretare i testi?
+      </button>
+      <button class="scelta-btn" data-val="Le donne possono guidare?" type="button" aria-pressed="false">
+        Le donne possono guidare?
+      </button>
+      <button class="scelta-btn" data-val="Le donne possono scegliere?" type="button" aria-pressed="false">
+        Le donne possono scegliere?
+      </button>
+      <button class="scelta-btn" data-val="Le donne possono dire no?" type="button" aria-pressed="false">
+        Le donne possono dire no?
+      </button>
+      <button
+        class="scelta-btn"
+        data-val="Il corpo femminile è custodito o controllato?"
+        type="button"
+        aria-pressed="false"
+      >
+        Il corpo femminile è custodito o controllato?
+      </button>
+      <button
+        class="scelta-btn"
+        data-val="Una regola vale allo stesso modo per uomini e donne?"
+        type="button"
+        aria-pressed="false"
+      >
+        Una regola vale allo stesso modo per uomini e donne?
+      </button>
+      <button class="scelta-btn" data-val="La tradizione protegge o zittisce?" type="button" aria-pressed="false">
+        La tradizione protegge o zittisce?
+      </button>
+      <button
+        class="scelta-btn"
+        data-val="Una donna credente può essere critica?"
+        type="button"
+        aria-pressed="false"
+      >
+        Una donna credente può essere critica?
+      </button>
+      <button
+        class="scelta-btn"
+        data-val="Una donna può cambiare la propria religione dall'interno?"
+        type="button"
+        aria-pressed="false"
+      >
+        Una donna può cambiare la propria religione dall&#39;interno?
+      </button>
+      <button class="scelta-btn" data-val="altro" type="button" aria-pressed="false">
+        altro
+      </button>
+    </div>
+    <div id="lab-form" class="interact-form" hidden>
+      <p class="scelta-corrente">
+        Hai scelto: <strong id="lab-domanda-label"></strong>
+      </p>
+      <label for="lab-perche" class="perche-label">
+        Perché questa domanda conta?
+      </label>
+      <input id="lab-perche" type="text" maxlength="180" placeholder="in poche parole…" autocomplete="off" />
+      <button id="lab-btn" type="button">
+        Mostra la mia domanda
+      </button>
+    </div>
+    <div id="lab-output" class="traccia-output" hidden aria-live="polite">
+      <p id="lab-risultato"></p>
+    </div>
+    <p class="privacy-note">
+      Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+    </p>
+  </section>
+  <section class="section band" id="traccia">
+    <div class="shell">
+      <p class="label-kicker">Lascia una traccia</p>
+      <p class="interact-prompt">Completa una frase</p>
+      <div class="scelte-wrap" id="scelte-traccia" role="group" aria-label="Scegli una frase">
+        <button
+          class="scelta-btn"
+          data-scelta="Una religione ascolta le donne quando…"
+          type="button"
+          aria-pressed="false"
+        >
+          Una religione ascolta le donne quando…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Una religione controlla le donne quando…"
+          type="button"
+          aria-pressed="false"
+        >
+          Una religione controlla le donne quando…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Una donna credente è libera quando…"
+          type="button"
+          aria-pressed="false"
+        >
+          Una donna credente è libera quando…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Uno stereotipo sulle donne religiose è…"
+          type="button"
+          aria-pressed="false"
+        >
+          Uno stereotipo sulle donne religiose è…
+        </button>
+        <button class="scelta-btn" data-scelta="La domanda che vorrei fare è…" type="button" aria-pressed="false">
+          La domanda che vorrei fare è…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Il corpo femminile diventa un problema quando…"
+          type="button"
+          aria-pressed="false"
+        >
+          Il corpo femminile diventa un problema quando…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Una tradizione resta viva se ascolta…"
+          type="button"
+          aria-pressed="false"
+        >
+          Una tradizione resta viva se ascolta…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Una donna può cambiare una religione quando…"
+          type="button"
+          aria-pressed="false"
+        >
+          Una donna può cambiare una religione quando…
+        </button>
+        <button class="scelta-btn" data-scelta="altro" type="button" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <div id="traccia-form" class="interact-form" hidden>
+        <p class="scelta-corrente">
+          Hai scelto: <strong id="traccia-label"></strong>
+        </p>
+        <label for="traccia-testo" class="perche-label">
+          Completa la frase
+        </label>
+        <input id="traccia-testo" type="text" maxlength="180" placeholder="in poche parole…" autocomplete="off" />
+        <button id="traccia-btn" type="button">
+          Mostra la mia traccia
+        </button>
+      </div>
+      <div id="traccia-output" class="traccia-output" hidden aria-live="polite">
+        <p id="traccia-risultato"></p>
+      </div>
+      <p class="privacy-note">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Domande finali</p>
+    <div class="df-grid">
+      <div class="df-card">Le religioni parlano delle donne o lasciano parlare le donne?</div>
+      <div class="df-card">Che differenza c&#39;è tra proteggere e controllare?</div>
+      <div class="df-card">Una tradizione può cambiare ascoltando le donne?</div>
+      <div class="df-card">Una donna può essere libera dentro una religione?</div>
+      <div class="df-card">Chi decide che cosa significa «pudore»?</div>
+      <div class="df-card">Chi decide che cosa significa «obbedienza»?</div>
+      <div class="df-card">Chi decide che cosa significa «vocazione»?</div>
+      <div class="df-card">Una religione che non ascolta le donne può dirsi davvero viva?</div>
+    </div>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/religioni/liberta-religiosa-pluralismo/">
+        <h3>Libertà religiosa e pluralismo</h3>
+        <p>Quando credere, non credere, restare o cambiare diventa libertà reale.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/corpo/">
+        <h3>Corpo</h3>
+        <p>Come il corpo diventa identità, limite, appartenenza, controllo o libertà.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/fratture-generative/">
+        <h3>Fratture generative</h3>
+        <p>Quando una crisi può generare una riforma.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/religioni/">
+      ← Torna a Religioni
+    </a>
+  </section>
+  <script is:inline type="module">
+    const l = document.getElementById("chips-domanda"),
+      s = document.getElementById("lab-form"),
+      r = document.getElementById("lab-domanda-label"),
+      E = document.getElementById("lab-perche"),
+      h = document.getElementById("lab-btn"),
+      n = document.getElementById("lab-output"),
+      d = document.getElementById("lab-risultato");
+    let c = "";
+    l?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (l.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (c = t.dataset.val || ""),
+          r && (r.textContent = c),
+          (s.hidden = !1),
+          (n.hidden = !0),
+          s.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    h?.addEventListener("click", () => {
+      if (!c) return;
+      const t = E?.value.trim(),
+        e = t ? `Scelgo questa domanda: ${c} Conta perché ${t}.` : `Scelgo questa domanda: ${c}`;
+      (d && (d.textContent = e), (n.hidden = !1), n.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    E?.addEventListener("keydown", (t) => {
+      t.key === "Enter" && h?.click();
+    });
+    const i = document.getElementById("scelte-traccia"),
+      m = document.getElementById("traccia-form"),
+      u = document.getElementById("traccia-label"),
+      y = document.getElementById("traccia-testo"),
+      f = document.getElementById("traccia-btn"),
+      o = document.getElementById("traccia-output"),
+      b = document.getElementById("traccia-risultato");
+    let a = "";
+    i?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (i.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (a = t.dataset.scelta || ""),
+          u && (u.textContent = a),
+          (m.hidden = !1),
+          (o.hidden = !0),
+          m.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    f?.addEventListener("click", () => {
+      if (!a) return;
+      const t = y?.value.trim(),
+        e = a === "altro" ? t || "…" : t ? `${a} ${t}` : a;
+      (b && (b.textContent = e), (o.hidden = !1), o.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    y?.addEventListener("keydown", (t) => {
+      t.key === "Enter" && f?.click();
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+  }
+  .hero-inner {
+    max-width: 720px;
+  }
+  .hero-icone {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 2.5rem;
+    font-size: clamp(1.1rem, 3vw, 1.6rem);
+    opacity: 0.18;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 8vw, 5.5rem);
+    font-weight: 500;
+    line-height: 1;
+    margin: 0 0 0.75rem;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 2.5vw, 1.3rem);
+    line-height: 1.45;
+    margin: 0 0 1.75rem;
+  }
+  .hero-frasi {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .hero-frase1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.88rem, 2.1vw, 1.08rem);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    border-radius: 8px;
+    padding: 0.85rem 1.25rem;
+  }
+  .hero-frase2 {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(0.84rem, 2vw, 1rem);
+    font-style: italic;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .band {
+    background: #f6eddb06;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1.75rem;
+  }
+  .intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+  }
+  .intro-col {
+    display: grid;
+    gap: 1rem;
+  }
+  .intro-incipit {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    margin: 0;
+  }
+  .intro-perche {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .intro-ma {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.3vw, 1.1rem);
+    font-style: italic;
+    margin: 0;
+  }
+  .intro-voci {
+    display: grid;
+    gap: 0.3rem;
+  }
+  .intro-voci span {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.45;
+    padding-left: 0.65rem;
+    border-left: 2px solid var(--line);
+  }
+  .intro-voci--muted span {
+    border-left-color: #a333334d;
+  }
+  .intro-domanda-box {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 1rem 1.1rem;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .intro-domanda-box p {
+    color: var(--muted);
+    font-size: 0.87rem;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .intro-domanda-box em {
+    color: var(--cream);
+  }
+  .cancellate-box {
+    max-width: 640px;
+    display: grid;
+    gap: 1rem;
+  }
+  .cb-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+    font-weight: 500;
+    margin: 0;
+  }
+  .cb-testo {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .cb-domanda {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .cc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+  .cc-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.75rem;
+    display: grid;
+    gap: 0.9rem;
+  }
+  .cc-card--c {
+    border-top: 3px solid var(--accent);
+  }
+  .cc-card--x {
+    border-top: 3px solid #a33;
+  }
+  .cc-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .cc-intro {
+    color: var(--muted);
+    font-size: 0.88rem;
+    margin: 0;
+  }
+  .cc-lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.3rem;
+  }
+  .cc-lista li {
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    padding-left: 0.85rem;
+    position: relative;
+  }
+  .cc-lista li:before {
+    content: "–";
+    position: absolute;
+    left: 0;
+    color: var(--line);
+  }
+  .cc-nota {
+    color: var(--muted);
+    font-size: 0.84rem;
+    font-style: italic;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .cc-domanda {
+    color: var(--accent);
+    font-size: 0.84rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .st-intro {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: -1rem 0 1.5rem;
+  }
+  .st-lista {
+    display: grid;
+    gap: 0.6rem;
+    margin-bottom: 1.5rem;
+  }
+  .st-item {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .st-frase {
+    color: var(--muted);
+    font-style: italic;
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+  .st-tag {
+    border: 1px solid rgba(163, 51, 51, 0.4);
+    border-radius: 99px;
+    color: #c55;
+    font-size: 0.72rem;
+    padding: 0.15rem 0.6rem;
+    white-space: nowrap;
+  }
+  .st-chiusura {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin: 0 0 0.75rem;
+    max-width: 580px;
+  }
+  .st-domanda {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .fig-intro {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: -1rem 0 2rem;
+  }
+  .fig-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+  }
+  .fig-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.3rem;
+    display: grid;
+    gap: 0.5rem;
+    transition: border-color 0.2s;
+  }
+  .fig-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .fig-nome {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  .fig-desc {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .fig-domanda {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .cf-box {
+    max-width: 640px;
+    display: grid;
+    gap: 1.1rem;
+  }
+  .cf-incipit {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 2.8vw, 1.4rem);
+    margin: 0;
+  }
+  .cf-testo {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .cf-domande-int {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .cf-domande-int span {
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    font-size: 0.84rem;
+    padding: 0.3rem 0.85rem;
+  }
+  .cf-domanda-finale {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.4vw, 1.3rem);
+    margin: 0 0 0.5rem;
+  }
+  .lab-nota {
+    color: var(--muted);
+    font-size: 0.88rem;
+    font-style: italic;
+    margin: 0 0 1.5rem;
+  }
+  .scelte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+  }
+  .scelta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.83rem;
+    padding: 0.38rem 0.9rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+    text-align: left;
+  }
+  .scelta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .scelta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-corrente {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-corrente strong {
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  #lab-perche,
+  #traccia-testo {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.65rem 1rem;
+    width: 100%;
+    max-width: 480px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #lab-perche:focus,
+  #traccia-testo:focus {
+    border-color: var(--accent);
+  }
+  #lab-perche::placeholder,
+  #traccia-testo::placeholder {
+    color: var(--muted);
+    opacity: 0.45;
+  }
+  #lab-btn,
+  #traccia-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #lab-btn:hover,
+  #traccia-btn:hover {
+    opacity: 0.85;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 2.3vw, 1.2rem);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .df-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.75rem;
+  }
+  .df-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-style: italic;
+    line-height: 1.6;
+    padding: 0.9rem;
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 0.45rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    .intro-grid,
+    .cc-grid {
+      grid-template-columns: 1fr;
+    }
+    #lab-perche,
+    #traccia-testo {
+      max-width: 100%;
+    }
+    #lab-btn,
+    #traccia-btn {
+      width: 100%;
+      justify-self: stretch;
+      text-align: center;
+    }
+  }
+</style>

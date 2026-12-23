@@ -1,14 +1,790 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Preghiera";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Preghiera | DIO. UNA DOMANDA";
+const description = "Pregare è dare forma a una domanda, a un grazie, a un silenzio.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Religioni" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description} careNote>
+  <section class="hero lesson-intro">
+    <div class="hero-inner">
+      <div class="hero-icone" aria-hidden="true">
+        <span>🤲</span>
+        <span>🕯</span>
+        <span>💧</span>
+        <span>📖</span> <span>🤫</span>
+        <span>💡</span>
+        <span>🌤</span>
+        <span>📓</span>
+      </div>
+      <p class="eyebrow">Religioni</p>
+      <h1>Preghiera</h1>
+      <p class="hero-sub">Parole, silenzi, domande</p>
+      <div class="hero-frasi">
+        <p class="hero-frase1">Pregare è dare forma a una domanda, a un grazie, a un silenzio.</p>
+        <p class="hero-frase2">Non tutte le preghiere chiedono qualcosa. Alcune ascoltano.</p>
+      </div>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="intro-box">
+      <div class="intro-lista">
+        <p class="intro-incipit">Pregare non significa solo recitare una formula.</p>
+        <div class="intro-voci">
+          <span>A volte è parlare.</span> <span>A volte è tacere.</span> <span>A volte è chiedere.</span>{" "}
+          <span>A volte è ringraziare.</span> <span>A volte è gridare.</span> <span>A volte è stare fermi.</span>{" "}
+          <span>A volte è respirare.</span> <span>A volte è ascoltare.</span>
+        </div>
+      </div>
+      <p class="intro-chiusura">
+        La preghiera dice qualcosa di molto umano: abbiamo bisogno di rivolgerci a qualcuno, o almeno di non
+        restare chiusi dentro noi stessi.
+      </p>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <div class="sezioni-grid">
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            🙏
+          </span>
+          <h2 class="sez-titolo">Non è solo chiedere</h2>
+          <p class="sez-testo">
+            Spesso pensiamo alla preghiera come richiesta. Ma può essere lode, gratitudine, memoria, pentimento,
+            fiducia, protesta, una domanda senza risposta, un modo per mettere ordine dentro.
+          </p>
+          <p class="sez-domanda">
+            Quando chiedi aiuto, cerchi solo una soluzione o anche qualcuno che ti ascolti?
+          </p>
+        </article>
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            🤲
+          </span>
+          <h2 class="sez-titolo">Pregare con il corpo</h2>
+          <p class="sez-testo">
+            Il corpo partecipa: mani aperte, occhi chiusi, ginocchia piegate, corpo orientato, respiro lento,
+            silenzio, cammino, canto. Nell&#39;islam il corpo si orienta e si prostra. Nel buddhismo siede e
+            respira. Nell&#39;induismo offre, accende, canta.
+          </p>
+          <p class="sez-domanda">Che cosa cambia quando non prega solo la mente, ma anche il corpo?</p>
+        </article>
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            📖
+          </span>
+          <h2 class="sez-titolo">Pregare con le parole</h2>
+          <p class="sez-testo">
+            Molte religioni custodiscono parole antiche — ricevute, imparate da piccoli, dette insieme. Parole che
+            non appartengono solo a chi le pronuncia. In molte tradizioni non servono a informare Dio, ma a
+            trasformare chi le dice.
+          </p>
+          <p class="sez-domanda">Una parola ripetuta può restare viva?</p>
+        </article>
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            🤫
+          </span>
+          <h2 class="sez-titolo">Pregare nel silenzio</h2>
+          <p class="sez-testo">
+            Non sempre la preghiera ha bisogno di molte parole. Nel buddhismo la meditazione è stare, respirare,
+            rientrare in sé. In altre tradizioni il silenzio è ascolto, attesa, rispetto, presenza. Il silenzio non
+            è vuoto.
+          </p>
+          <p class="sez-domanda">Il silenzio ti calma o ti mette a disagio?</p>
+        </article>
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            ↔
+          </span>
+          <h2 class="sez-titolo">La preghiera può unire o dividere?</h2>
+          <p class="sez-testo">
+            Unisce quando persone diverse stanno insieme in silenzio, quando una comunità canta, quando una parola
+            comune fa sentire meno soli. Divide quando diventa segno di superiorità, quando chi prega giudica chi
+            non prega o viceversa.
+          </p>
+          <p class="sez-domanda">
+            La preghiera unisce perché dice le stesse parole o perché apre lo stesso desiderio?
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Preghiere nelle religioni</p>
+    <p class="trad-intro">
+      Non un confronto. Cinque modi diversi di dare forma a parola, silenzio, corpo e desiderio.
+    </p>
+    <div class="trad-grid">
+      <article class="trad-card">
+        <div class="trad-header">
+          <span class="trad-icona" aria-hidden="true">
+            ✡
+          </span>{" "}
+          <strong class="trad-nome">Ebraismo</strong>
+        </div>
+        <p class="trad-testo">
+          La preghiera ebraica è ascolto, memoria, benedizione. Lo Shemà Israel comincia con un invito: “Ascolta,
+          Israele”. Lo Shabbat è accompagnato da benedizioni, vino, pane, luce, lettura della Torah.
+        </p>
+        <p class="trad-domanda">Che cosa significa cominciare una preghiera con “ascolta”?</p>
+      </article>
+      <article class="trad-card">
+        <div class="trad-header">
+          <span class="trad-icona" aria-hidden="true">
+            ☪
+          </span>{" "}
+          <strong class="trad-nome">Islam</strong>
+        </div>
+        <p class="trad-testo">
+          Nell&#39;islam la preghiera è uno dei cinque pilastri. Scandisce la giornata. Coinvolge tempo, corpo,
+          orientamento, purificazione, comunità. La preghiera del venerdì riunisce i fedeli in moschea.
+        </p>
+        <p class="trad-domanda">Che cosa cambia quando una giornata è segnata da momenti di preghiera?</p>
+      </article>
+      <article class="trad-card">
+        <div class="trad-header">
+          <span class="trad-icona" aria-hidden="true">
+            ✝
+          </span>{" "}
+          <strong class="trad-nome">Cristianesimo</strong>
+        </div>
+        <p class="trad-testo">
+          Nel cristianesimo la preghiera può essere personale, comunitaria, liturgica. La domenica è memoria della
+          risurrezione. Il Padre nostro è la preghiera insegnata da Gesù. La tradizione conosce anche le ore della
+          giornata: lodi, vespri, compieta.
+        </p>
+        <p class="trad-domanda">Una preghiera ricevuta da altri può diventare anche mia?</p>
+      </article>
+      <article class="trad-card">
+        <div class="trad-header">
+          <span class="trad-icona" aria-hidden="true">
+            🕉
+          </span>{" "}
+          <strong class="trad-nome">Induismo</strong>
+        </div>
+        <p class="trad-testo">
+          Il puja è un gesto di adorazione che si può compiere in casa, nel tempio, in luoghi sacri. Invocazioni,
+          offerte, canti, gesti, luce, profumi. La preghiera non è solo parola: è relazione attraverso tutti i
+          sensi.
+        </p>
+        <p class="trad-domanda">Che cosa cambia quando una preghiera passa anche da oggetti, luce e profumo?</p>
+      </article>
+      <article class="trad-card">
+        <div class="trad-header">
+          <span class="trad-icona" aria-hidden="true">
+            ☸
+          </span>{" "}
+          <strong class="trad-nome">Buddhismo</strong>
+        </div>
+        <p class="trad-testo">
+          Nel buddhismo non c&#39;è sempre preghiera nel senso di dialogo con un Dio personale. C&#39;è
+          meditazione, mantra, attenzione: il tentativo di liberare la mente dalla confusione, dal desiderio
+          disordinato, dalla paura.
+        </p>
+        <p class="trad-domanda">Anche respirare può diventare una pratica spirituale?</p>
+      </article>
+    </div>
+  </section>
+  <section class="section band" id="traccia">
+    <div class="shell">
+      <p class="label-kicker">Laboratorio: completa una frase</p>
+      <p class="lab-intro">
+        Non devi scrivere una preghiera religiosa. Puoi scrivere una domanda, un grazie, un silenzio, una
+        richiesta, una protesta, una parola che non sai a chi dire.
+      </p>
+      <p class="interact-prompt">Scegli una frase e completala</p>
+      <div class="scelte-wrap" id="scelte-traccia" role="group" aria-label="Scegli una frase">
+        <button
+          class="scelta-btn"
+          data-scelta="Se potessi chiedere qualcosa, chiederei…"
+          type="button"
+          aria-pressed="false"
+        >
+          Se potessi chiedere qualcosa, chiederei…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Se potessi dire grazie, direi grazie per…"
+          type="button"
+          aria-pressed="false"
+        >
+          Se potessi dire grazie, direi grazie per…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Se potessi affidare una paura, affiderei…"
+          type="button"
+          aria-pressed="false"
+        >
+          Se potessi affidare una paura, affiderei…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Se potessi restare in silenzio davanti a qualcosa, sceglierei…"
+          type="button"
+          aria-pressed="false"
+        >
+          Se potessi restare in silenzio davanti a qualcosa, sceglierei…
+        </button>
+        <button class="scelta-btn" data-scelta="Se Dio ascoltasse, gli direi…" type="button" aria-pressed="false">
+          Se Dio ascoltasse, gli direi…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Se nessuno ascoltasse, io avrei comunque bisogno di dire…"
+          type="button"
+          aria-pressed="false"
+        >
+          Se nessuno ascoltasse, io avrei comunque bisogno di dire…
+        </button>
+        <button
+          class="scelta-btn"
+          data-scelta="Una parola che vorrei ripetere oggi è…"
+          type="button"
+          aria-pressed="false"
+        >
+          Una parola che vorrei ripetere oggi è…
+        </button>
+        <button class="scelta-btn" data-scelta="Il mio silenzio oggi direbbe…" type="button" aria-pressed="false">
+          Il mio silenzio oggi direbbe…
+        </button>
+        <button class="scelta-btn" data-scelta="altro" type="button" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <div id="traccia-form" class="interact-form" hidden>
+        <p class="scelta-corrente">
+          Hai scelto: <strong id="traccia-label"></strong>
+        </p>
+        <label for="traccia-testo" class="perche-label">
+          Scrivi la tua traccia
+        </label>
+        <textarea
+          id="traccia-testo"
+          maxlength="180"
+          rows="3"
+          placeholder="in poche parole…"
+          spellcheck="false"
+        ></textarea>
+        <button id="traccia-btn" type="button">
+          Mostra la mia frase
+        </button>
+      </div>
+      <div id="traccia-output" class="traccia-output" hidden aria-live="polite">
+        <p id="traccia-risultato"></p>
+      </div>
+      <p class="privacy-note">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell" id="tipo">
+    <p class="label-kicker">Che tipo di preghiera è?</p>
+    <p class="interact-prompt">La frase che hai scritto assomiglia di più a…</p>
+    <div class="scelte-wrap" id="scelte-tipo" role="group" aria-label="Scegli il tipo">
+      <button class="scelta-btn" data-scelta="richiesta" type="button" aria-pressed="false">
+        richiesta
+      </button>
+      <button class="scelta-btn" data-scelta="grazie" type="button" aria-pressed="false">
+        grazie
+      </button>
+      <button class="scelta-btn" data-scelta="paura affidata" type="button" aria-pressed="false">
+        paura affidata
+      </button>
+      <button class="scelta-btn" data-scelta="silenzio" type="button" aria-pressed="false">
+        silenzio
+      </button>
+      <button class="scelta-btn" data-scelta="protesta" type="button" aria-pressed="false">
+        protesta
+      </button>
+      <button class="scelta-btn" data-scelta="lode" type="button" aria-pressed="false">
+        lode
+      </button>
+      <button class="scelta-btn" data-scelta="domanda" type="button" aria-pressed="false">
+        domanda
+      </button>
+      <button class="scelta-btn" data-scelta="memoria" type="button" aria-pressed="false">
+        memoria
+      </button>
+      <button class="scelta-btn" data-scelta="ascolto" type="button" aria-pressed="false">
+        ascolto
+      </button>
+      <button class="scelta-btn" data-scelta="non lo so" type="button" aria-pressed="false">
+        non lo so
+      </button>
+    </div>
+    <div id="tipo-output" class="traccia-output" hidden aria-live="polite">
+      <p id="tipo-risultato"></p>
+    </div>
+    <p class="privacy-note">
+      Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+    </p>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/religioni/riti/">
+        <h3>Riti</h3>
+        <p>La preghiera spesso diventa rito: parole, tempi, gesti, comunità.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/corpo/">
+        <h3>Corpo</h3>
+        <p>Pregare passa anche dal corpo: mani, respiro, postura, cammino, silenzio.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/cibo/">
+        <h3>Cibo</h3>
+        <p>A tavola la preghiera può diventare benedizione, ringraziamento, condivisione.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/religioni/">
+      ← Torna a Religioni
+    </a>
+  </section>
+
+  <script is:inline type="module">
+    const s = document.getElementById("scelte-traccia"),
+      o = document.getElementById("traccia-form"),
+      n = document.getElementById("traccia-label"),
+      u = document.getElementById("traccia-testo"),
+      m = document.getElementById("traccia-btn"),
+      a = document.getElementById("traccia-output"),
+      l = document.getElementById("traccia-risultato");
+    let c = "";
+    s?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (s.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (c = t.dataset.scelta || ""),
+          n && (n.textContent = c),
+          (o.hidden = !1),
+          (a.hidden = !0),
+          o.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    m?.addEventListener("click", () => {
+      if (!c) return;
+      const t = u?.value.trim(),
+        e = c === "altro" ? t || "…" : t ? `${c} ${t}` : c;
+      (l && (l.textContent = e), (a.hidden = !1), a.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    const r = document.getElementById("scelte-tipo"),
+      i = document.getElementById("tipo-output"),
+      d = document.getElementById("tipo-risultato");
+    r?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (r.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          d && (d.textContent = `La mia frase assomiglia a: ${t.dataset.scelta}.`),
+          (i.hidden = !1),
+          i.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+  }
+  .hero-inner {
+    max-width: 680px;
+  }
+  .hero-icone {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 2.5rem;
+    font-size: clamp(1.1rem, 3vw, 1.6rem);
+    opacity: 0.18;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 9vw, 6rem);
+    font-weight: 500;
+    line-height: 1;
+    margin: 0 0 0.75rem;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.8vw, 1.4rem);
+    line-height: 1.4;
+    margin: 0 0 1.75rem;
+  }
+  .hero-frasi {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .hero-frase1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.9rem, 2.2vw, 1.1rem);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    border-radius: 8px;
+    padding: 0.85rem 1.25rem;
+  }
+  .hero-frase2 {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(0.85rem, 2vw, 1rem);
+    font-style: italic;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .band {
+    background: #f6eddb06;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1.75rem;
+  }
+  .intro-box {
+    max-width: 640px;
+    display: grid;
+    gap: 1.75rem;
+  }
+  .intro-incipit {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    line-height: 1.5;
+    margin: 0;
+  }
+  .intro-voci {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 0.35rem 1rem;
+  }
+  .intro-voci span {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    border-left: 2px solid var(--line);
+    padding-left: 0.6rem;
+  }
+  .intro-chiusura {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .sezioni-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+  .sez-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    display: grid;
+    gap: 0.7rem;
+    transition: border-color 0.2s;
+  }
+  .sez-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .sez-icona {
+    font-size: 1.3rem;
+    line-height: 1;
+  }
+  .sez-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .sez-testo {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .sez-domanda {
+    color: var(--accent);
+    font-size: 0.83rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .trad-intro {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: -1rem 0 2rem;
+  }
+  .trad-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  .trad-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.4rem;
+    display: grid;
+    gap: 0.7rem;
+    transition: border-color 0.2s;
+  }
+  .trad-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .trad-header {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+  .trad-icona {
+    font-size: 1.3rem;
+    line-height: 1;
+  }
+  .trad-nome {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  .trad-testo {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .trad-domanda {
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .lab-intro {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin: -1rem 0 2rem;
+    max-width: 560px;
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.4vw, 1.3rem);
+    margin: 0 0 1.25rem;
+  }
+  .scelte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+  }
+  .scelta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    padding: 0.4rem 0.9rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+    text-align: left;
+  }
+  .scelta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .scelta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-corrente {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-corrente strong {
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  #traccia-testo {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
+    padding: 0.7rem 1rem;
+    resize: vertical;
+    width: 100%;
+    max-width: 480px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #traccia-testo:focus {
+    border-color: var(--accent);
+  }
+  #traccia-testo::placeholder {
+    color: var(--muted);
+    opacity: 0.45;
+  }
+  #traccia-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #traccia-btn:hover {
+    opacity: 0.85;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 2.4vw, 1.25rem);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 0.45rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    .intro-voci {
+      grid-template-columns: 1fr 1fr;
+    }
+    #traccia-testo {
+      max-width: 100%;
+    }
+    #traccia-btn {
+      width: 100%;
+      justify-self: stretch;
+      text-align: center;
+    }
+  }
+</style>

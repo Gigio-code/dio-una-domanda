@@ -1,14 +1,1183 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Cibo";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Cibo | DIO. UNA DOMANDA";
+const description = "A tavola non mangiamo solo cibo: mangiamo memoria, regole, festa e appartenenza.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Religioni" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description}>
+  <section class="hero lesson-intro">
+    <div class="hero-inner">
+      <div class="hero-icone" aria-hidden="true">
+        <span>🍞</span>
+        <span>💧</span>
+        <span>🍯</span>
+        <span>🌙</span> <span>🌸</span>
+        <span>🍚</span>
+        <span>🕯</span>
+        <span>🍽</span>
+      </div>
+      <p class="eyebrow">Religioni</p>
+      <h1>Cibo</h1>
+      <p class="hero-sub">La tavola dove le religioni si incontrano</p>
+      <div class="hero-frasi">
+        <p class="hero-frase1">
+          A tavola non mangiamo solo cibo:
+          <br />
+          mangiamo memoria, regole, festa e appartenenza.
+        </p>
+        <p class="hero-frase2">Il cibo può diventare un ponte, ma anche un confine.</p>
+      </div>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="sezioni-grid">
+      <article class="sez-card">
+        <span class="sez-icona" aria-hidden="true">
+          🍽
+        </span>
+        <h2 class="sez-titolo">Non è solo nutrimento</h2>
+        <p class="sez-testo">
+          Quando mangiamo, prendiamo qualcosa dal mondo e lo facciamo diventare parte di noi. Per questo il cibo
+          non è mai soltanto una cosa. È relazione — con la terra, con chi ha cucinato, con chi siede accanto a
+          noi, con chi ci ha insegnato un sapore, con chi non c&#39;è più ma resta in una ricetta.
+        </p>
+        <p class="sez-domanda">Quando un pasto smette di essere solo un pasto?</p>
+      </article>
+      <article class="sez-card">
+        <span class="sez-icona" aria-hidden="true">
+          🏠
+        </span>
+        <h2 class="sez-titolo">Il cibo racconta chi siamo</h2>
+        <p class="sez-testo">
+          Dimmi che cosa mangi, e forse capirò qualcosa di te. Da dove vieni. Che feste vivi. Che cosa ti fa
+          sentire a casa. Un profumo può riportare all&#39;infanzia. Un piatto può raccontare una nonna. Un pane
+          può raccontare un popolo. Un digiuno può raccontare una fede.
+        </p>
+        <p class="sez-domanda">Quale cibo, per te, sa di casa?</p>
+      </article>
+      <article class="sez-card">
+        <span class="sez-icona" aria-hidden="true">
+          🤝
+        </span>
+        <h2 class="sez-titolo">Cibo che unisce</h2>
+        <p class="sez-testo">
+          Quando si mangia insieme, non si sta solo nello stesso posto. Si condivide un tempo, un gesto, una cura,
+          una fame, una storia. Nel film Abe, il cibo diventa una domanda potente: può una tavola avvicinare
+          persone divise da religioni e culture diverse? Sedersi. Assaggiare. Ascoltare. Non giudicare subito.
+        </p>
+        <p class="sez-domanda">Con chi vorresti sederti a tavola per capirlo meglio?</p>
+      </article>
+      <article class="sez-card">
+        <span class="sez-icona" aria-hidden="true">
+          ↔
+        </span>
+        <h2 class="sez-titolo">Cibo che divide</h2>
+        <p class="sez-testo">
+          Il cibo può anche dividere. Non tutti mangiano tutto — per ragioni religiose, culturali, personali. A
+          volte le differenze generano rispetto. Altre volte generano imbarazzo o esclusione. Una mensa può
+          diventare un luogo difficile. Una battuta sul cibo può ferire più di quanto sembri.
+        </p>
+        <p class="sez-domanda">A tavola, quando una differenza diventa rispetto e quando diventa distanza?</p>
+      </article>
+      <article class="sez-card">
+        <span class="sez-icona" aria-hidden="true">
+          📋
+        </span>
+        <h2 class="sez-titolo">Regole alimentari</h2>
+        <p class="sez-testo">
+          Molte religioni hanno regole sul cibo. Non sono stranezze. Spesso nascono da domande profonde: che cosa
+          entra nel mio corpo? Come rispetto la vita? Come riconosco che il cibo è dono? Come appartengo a una
+          comunità? Le regole alimentari non vanno ridotte a elenco di divieti — vanno capite come linguaggio.
+        </p>
+        <p class="sez-domanda">Una regola sul cibo può rendere più liberi o solo più controllati?</p>
+      </article>
+      <article class="sez-card">
+        <span class="sez-icona" aria-hidden="true">
+          ⏳
+        </span>
+        <h2 class="sez-titolo">Digiuno</h2>
+        <p class="sez-testo">
+          Anche non mangiare può avere un significato. Il digiuno può essere attesa, preghiera, allenamento del
+          desiderio, memoria di chi ha fame, solidarietà, purificazione. Il corpo sente la mancanza. E proprio
+          quella mancanza apre una domanda: di che cosa vivo davvero?
+        </p>
+        <p class="sez-domanda">Rinunciare a qualcosa può aiutare a capire meglio ciò che conta?</p>
+      </article>
+      <article class="sez-card">
+        <span class="sez-icona" aria-hidden="true">
+          🎉
+        </span>
+        <h2 class="sez-titolo">Festa</h2>
+        <p class="sez-testo">
+          Le feste religiose spesso hanno un sapore. Pane, vino, miele, mela, datteri, riso, erbe amare, dolci. Il
+          cibo della festa dice: questo tempo è diverso. Serve a ricordare, ringraziare, fare comunità, raccontare
+          ai più piccoli da dove veniamo, tenere viva una storia.
+        </p>
+        <p class="sez-domanda">Quale festa ricordi attraverso un sapore?</p>
+      </article>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Piccole tavole religiose</p>
+      <p class="tavole-intro">Non un elenco di norme. Sei tavole simboliche — un cibo, un gesto, una domanda.</p>
+      <div class="tavole-grid">
+        <article class="tavola-card">
+          <div class="tavola-header">
+            <span class="tavola-icona" aria-hidden="true">
+              🍎
+            </span>{" "}
+            <strong class="tavola-trad">Ebraismo</strong>
+          </div>
+          <div class="tavola-cibi">
+            <span class="tavola-cibo">Pane azzimo</span>
+            <span class="tavola-cibo">Erbe amare</span>
+            <span class="tavola-cibo">Mela e miele</span>
+            <span class="tavola-cibo">Shabbat</span>
+          </div>
+          <p class="tavola-testo">
+            Durante Pesach il pane azzimo ricorda la fuga dall&#39;Egitto. Le erbe amare ricordano la schiavitù. A
+            Rosh Hashanah mela e miele esprimono il desiderio di un anno dolce. A Shabbat la tavola è benedizione e
+            riposo.
+          </p>
+          <p class="tavola-domanda">Come può un cibo conservare la memoria di un popolo?</p>
+        </article>
+        <article class="tavola-card">
+          <div class="tavola-header">
+            <span class="tavola-icona" aria-hidden="true">
+              🌙
+            </span>{" "}
+            <strong class="tavola-trad">Islam</strong>
+          </div>
+          <div class="tavola-cibi">
+            <span class="tavola-cibo">Ramadan</span>
+            <span class="tavola-cibo">Dattero</span>
+            <span class="tavola-cibo">Halal</span>
+            <span class="tavola-cibo">Haram</span>
+          </div>
+          <p class="tavola-testo">
+            Il Ramadan educa l&#39;attesa: dall&#39;alba al tramonto il digiuno, poi la sera il pasto condiviso
+            come ringraziamento. Il dattero interrompe il digiuno. Halal e Haram indicano ciò che è lecito e non —
+            non solo gusto, ma obbedienza, purificazione, rispetto.
+          </p>
+          <p class="tavola-domanda">Che cosa può insegnare il digiuno a chi vive sempre nell&#39;immediato?</p>
+        </article>
+        <article class="tavola-card">
+          <div class="tavola-header">
+            <span class="tavola-icona" aria-hidden="true">
+              🫓
+            </span>{" "}
+            <strong class="tavola-trad">Cristianesimo</strong>
+          </div>
+          <div class="tavola-cibi">
+            <span class="tavola-cibo">Pane e vino</span>
+            <span class="tavola-cibo">Eucaristia</span>
+            <span class="tavola-cibo">Uovo</span>
+            <span class="tavola-cibo">Agnello</span>
+          </div>
+          <p class="tavola-testo">
+            Pane e vino nell&#39;eucaristia non sono solo alimenti: diventano memoria, comunione, dono, presenza.
+            Ma nei Vangeli c&#39;è anche una libertà: non è il cibo in sé a rendere pura o impura una persona —
+            sono le parole, le azioni, il cuore.
+          </p>
+          <p class="tavola-domanda">Che cosa nutre davvero una persona?</p>
+        </article>
+        <article class="tavola-card">
+          <div class="tavola-header">
+            <span class="tavola-icona" aria-hidden="true">
+              🌸
+            </span>{" "}
+            <strong class="tavola-trad">Induismo</strong>
+          </div>
+          <div class="tavola-cibi">
+            <span class="tavola-cibo">Offerta vegetariana</span>
+            <span class="tavola-cibo">Prasad</span>
+            <span class="tavola-cibo">Riso</span>
+            <span class="tavola-cibo">Ghee</span>
+          </div>
+          <p class="tavola-testo">
+            Per molti induisti la scelta vegetariana nasce dal rispetto per la vita. Il cibo può essere offerto
+            alla divinità — prasad — poi condiviso. Non è più solo qualcosa da consumare: diventa relazione,
+            gratitudine, dono ricevuto e restituito.
+          </p>
+          <p class="tavola-domanda">Che cosa cambia quando un cibo viene offerto prima di essere mangiato?</p>
+        </article>
+        <article class="tavola-card">
+          <div class="tavola-header">
+            <span class="tavola-icona" aria-hidden="true">
+              🍚
+            </span>{" "}
+            <strong class="tavola-trad">Buddhismo</strong>
+          </div>
+          <div class="tavola-cibi">
+            <span class="tavola-cibo">Riso</span>
+            <span class="tavola-cibo">Pasto consapevole</span>
+            <span class="tavola-cibo">Attenzione</span>
+            <span class="tavola-cibo">Non sprecare</span>
+          </div>
+          <p class="tavola-testo">
+            Il cibo può diventare esercizio di attenzione. Mangiare lentamente. Preparare con cura. Non sprecare.
+            In alcune tradizioni monastiche il pasto è quasi meditazione: non conta solo che cosa si mangia, ma
+            come si mangia.
+          </p>
+          <p class="tavola-domanda">Si può mangiare in modo più consapevole?</p>
+        </article>
+        <article class="tavola-card">
+          <div class="tavola-header">
+            <span class="tavola-icona" aria-hidden="true">
+              🍲
+            </span>{" "}
+            <strong class="tavola-trad">Sikhismo</strong>
+          </div>
+          <div class="tavola-cibi">
+            <span class="tavola-cibo">Langar</span>
+            <span class="tavola-cibo">Cucina comunitaria</span>
+            <span class="tavola-cibo">Uguaglianza</span>
+            <span class="tavola-cibo">Gurdwara</span>
+          </div>
+          <p class="tavola-testo">
+            Nel langar, la cucina comunitaria dei gurdwara, tutti possono mangiare: ricchi e poveri, donne e
+            uomini, credenti e non, persone di origini diverse. Si mangia insieme, seduti allo stesso livello. Il
+            cibo diventa un messaggio: nessuno è superiore a un altro davanti alla tavola.
+          </p>
+          <p class="tavola-domanda">Che cosa succede quando tutti mangiano allo stesso tavolo?</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section shell" id="lab">
+    <p class="label-kicker">Laboratorio: crea il tuo piatto sacro</p>
+    <p class="lab-intro">
+      Non devi inventare una religione. Devi inventare un piatto che abbia un significato profondo —<br />
+      un piatto che non si mangia solo per fame, ma che racconta qualcosa: memoria, libertà, perdono, gratitudine,
+      comunità.
+    </p>
+    <div class="lab-form-grid">
+      <div class="lab-field">
+        <label for="lab-nome" class="lab-label">
+          Nome del piatto
+        </label>
+        <input
+          id="lab-nome"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. Il pane del ritorno, La zuppa del perdono…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-ingredienti" class="lab-label">
+          Ingredienti
+        </label>
+        <input
+          id="lab-ingredienti"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. grano, acqua, sale, memoria…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-colore" class="lab-label">
+          Colore dominante
+        </label>
+        <input
+          id="lab-colore"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. oro, rosso, bianco…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-profumo" class="lab-label">
+          Profumo
+        </label>
+        <input
+          id="lab-profumo"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. di pane caldo, di spezie, di terra…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-quando" class="lab-label">
+          Quando si mangia
+        </label>
+        <input
+          id="lab-quando"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. dopo una riconciliazione, la prima volta che…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-prepara" class="lab-label">
+          Chi lo prepara
+        </label>
+        <input
+          id="lab-prepara"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. tutti insieme, una persona specifica…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-mangia" class="lab-label">
+          Chi lo mangia
+        </label>
+        <input
+          id="lab-mangia"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. la comunità, la famiglia, chi vuole…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-ricorda" class="lab-label">
+          Che cosa ricorda
+        </label>
+        <input
+          id="lab-ricorda"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. una partenza, una liberazione, un inizio…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-unisce" class="lab-label">
+          Che cosa unisce
+        </label>
+        <input
+          id="lab-unisce"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. generazioni, culture, persone lontane…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-frase" class="lab-label">
+          Frase da dire prima di mangiarlo
+        </label>
+        <input
+          id="lab-frase"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. Grazie per ciò che abbiamo. / Questo è per chi manca."
+          autocomplete="off"
+        />
+      </div>
+    </div>
+    <button id="lab-btn" type="button">
+      Mostra il mio piatto sacro
+    </button>
+    <div id="lab-output" class="lab-output" hidden aria-live="polite">
+      <div class="lab-card">
+        <span class="lab-card-icona" aria-hidden="true">
+          🍽
+        </span>
+        <p class="lab-card-nome" id="out-nome"></p>
+        <div class="lab-card-body" id="out-body"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section band" id="traccia">
+    <div class="shell">
+      <p class="label-kicker">Lascia una traccia</p>
+      <p class="interact-prompt">A tavola il cibo può…</p>
+      <div class="scelte-wrap" id="scelte-traccia" role="group" aria-label="Scegli">
+        <button class="scelta-btn" data-scelta="unire una famiglia" type="button" aria-pressed="false">
+          unire una famiglia
+        </button>
+        <button class="scelta-btn" data-scelta="dividere le persone" type="button" aria-pressed="false">
+          dividere le persone
+        </button>
+        <button class="scelta-btn" data-scelta="ricordare una storia" type="button" aria-pressed="false">
+          ricordare una storia
+        </button>
+        <button class="scelta-btn" data-scelta="far sentire qualcuno escluso" type="button" aria-pressed="false">
+          far sentire qualcuno escluso
+        </button>
+        <button class="scelta-btn" data-scelta="creare festa" type="button" aria-pressed="false">
+          creare festa
+        </button>
+        <button class="scelta-btn" data-scelta="insegnare rispetto" type="button" aria-pressed="false">
+          insegnare rispetto
+        </button>
+        <button class="scelta-btn" data-scelta="far nascere una domanda" type="button" aria-pressed="false">
+          far nascere una domanda
+        </button>
+        <button class="scelta-btn" data-scelta="diventare preghiera" type="button" aria-pressed="false">
+          diventare preghiera
+        </button>
+        <button class="scelta-btn" data-scelta="diventare regola" type="button" aria-pressed="false">
+          diventare regola
+        </button>
+        <button class="scelta-btn" data-scelta="diventare dono" type="button" aria-pressed="false">
+          diventare dono
+        </button>
+        <button class="scelta-btn" data-scelta="creare comunità" type="button" aria-pressed="false">
+          creare comunità
+        </button>
+        <button class="scelta-btn" data-scelta="ricordare chi ha fame" type="button" aria-pressed="false">
+          ricordare chi ha fame
+        </button>
+        <button class="scelta-btn" data-scelta="altro" type="button" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <div id="traccia-form" class="interact-form" hidden>
+        <p class="scelta-corrente">
+          Hai scelto: <strong id="traccia-label"></strong>
+        </p>
+        <label for="traccia-perche" class="perche-label">
+          Perché?
+        </label>
+        <input
+          id="traccia-perche"
+          type="text"
+          maxlength="160"
+          placeholder="in poche parole…"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button id="traccia-btn" type="button">
+          Mostra la mia traccia
+        </button>
+      </div>
+      <div id="traccia-output" class="traccia-output" hidden aria-live="polite">
+        <p id="traccia-testo"></p>
+      </div>
+      <p class="privacy-note">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell" id="ponte">
+    <p class="label-kicker">Ponte o confine?</p>
+    <p class="interact-prompt">Davanti a una differenza alimentare religiosa, la prima cosa da fare è…</p>
+    <div class="scelte-wrap" id="scelte-ponte" role="group" aria-label="Scegli">
+      <button class="scelta-btn" data-scelta="chiedere con rispetto" type="button" aria-pressed="false">
+        chiedere con rispetto
+      </button>
+      <button class="scelta-btn" data-scelta="non prendere in giro" type="button" aria-pressed="false">
+        non prendere in giro
+      </button>
+      <button class="scelta-btn" data-scelta="informarmi" type="button" aria-pressed="false">
+        informarmi
+      </button>
+      <button class="scelta-btn" data-scelta="preparare un'alternativa" type="button" aria-pressed="false">
+        preparare un&#39;alternativa
+      </button>
+      <button class="scelta-btn" data-scelta="non forzare nessuno" type="button" aria-pressed="false">
+        non forzare nessuno
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="ascoltare la storia dietro la regola"
+        type="button"
+        aria-pressed="false"
+      >
+        ascoltare la storia dietro la regola
+      </button>
+      <button class="scelta-btn" data-scelta="non giudicare subito" type="button" aria-pressed="false">
+        non giudicare subito
+      </button>
+      <button class="scelta-btn" data-scelta="condividere ciò che è possibile" type="button" aria-pressed="false">
+        condividere ciò che è possibile
+      </button>
+      <button class="scelta-btn" data-scelta="altro" type="button" aria-pressed="false">
+        altro
+      </button>
+    </div>
+    <div id="ponte-form" class="interact-form" hidden>
+      <p class="scelta-corrente">
+        Hai scelto: <strong id="ponte-label"></strong>
+      </p>
+      <label for="ponte-perche" class="perche-label">
+        Perché?
+      </label>
+      <input
+        id="ponte-perche"
+        type="text"
+        maxlength="160"
+        placeholder="in poche parole…"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button id="ponte-btn" type="button">
+        Mostra la mia scelta
+      </button>
+    </div>
+    <div id="ponte-output" class="traccia-output" hidden aria-live="polite">
+      <p id="ponte-testo"></p>
+    </div>
+    <p class="privacy-note">
+      Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+    </p>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Dopo aver scelto</p>
+      <div class="df-grid">
+        <div class="df-card">Il cibo per me è solo gusto?</div>
+        <div class="df-card">Quale cibo mi fa sentire a casa?</div>
+        <div class="df-card">Ho mai giudicato qualcuno per quello che mangia?</div>
+        <div class="df-card">So rispettare una regola alimentare che non capisco?</div>
+        <div class="df-card">Che cosa dovrei chiedere prima di invitare qualcuno a mangiare?</div>
+        <div class="df-card">Che cosa non vorrei mai mancasse a una tavola?</div>
+      </div>
+      <p class="chiusura">
+        Forse la tavola diventa davvero umana
+        <br />
+        quando nessuno viene escluso.
+      </p>
+    </div>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/religioni/riti/">
+        <h3>Riti</h3>
+        <p>Il cibo spesso entra nei riti: feste, offerte, digiuni, benedizioni, pasti comunitari.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/corpo/">
+        <h3>Corpo</h3>
+        <p>Il cibo entra nel corpo: nutrimento, limite, desiderio, digiuno, rispetto.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/preghiera/">
+        <h3>Preghiera</h3>
+        <p>Il cibo può diventare ringraziamento, benedizione, silenzio, gratitudine.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/abe-dividere-unire/">
+        <h3>Abe: dividere e unire</h3>
+        <p>Un film per capire se il cibo può diventare ponte tra religioni e culture diverse.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/religioni/">
+      ← Torna a Religioni
+    </a>
+  </section>
+  <script is:inline type="module">
+    const B = document.getElementById("lab-btn"),
+      g = document.getElementById("lab-output"),
+      E = document.getElementById("out-nome"),
+      h = document.getElementById("out-body"),
+      k = {
+        nome: "Nome",
+        ingredienti: "Ingredienti",
+        colore: "Colore",
+        profumo: "Profumo",
+        quando: "Quando",
+        prepara: "Chi prepara",
+        mangia: "Chi mangia",
+        ricorda: "Ricorda",
+        unisce: "Unisce",
+        frase: "Frase rituale",
+      };
+    B?.addEventListener("click", () => {
+      const a = [
+          "nome",
+          "ingredienti",
+          "colore",
+          "profumo",
+          "quando",
+          "prepara",
+          "mangia",
+          "ricorda",
+          "unisce",
+          "frase",
+        ],
+        o = {};
+      (a.forEach((e) => {
+        const r = document.getElementById(`lab-${e}`);
+        o[e] = r?.value.trim() || "—";
+      }),
+        E && (E.textContent = o.nome !== "—" ? o.nome : "Il mio piatto sacro"));
+      const s = a
+        .filter((e) => e !== "nome")
+        .map(
+          (e) => `<div class="out-row"><span class="out-key">${k[e]}</span><span class="out-val">${o[e]}</span>
+</div>`,
+        )
+        .join("");
+      (h && (h.innerHTML = s), (g.hidden = !1), g.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    function y(a, o, s, e, r, I, v, i) {
+      const d = document.getElementById(a),
+        u = document.getElementById(o),
+        m = document.getElementById(s),
+        p = document.getElementById(e),
+        b = document.getElementById(r),
+        l = document.getElementById(I),
+        f = document.getElementById(v);
+      let n = "";
+      (d?.querySelectorAll(".scelta-btn").forEach((t) => {
+        t.addEventListener("click", () => {
+          (d.querySelectorAll(".scelta-btn").forEach((c) => {
+            (c.classList.remove("scelta-btn--on"), c.setAttribute("aria-pressed", "false"));
+          }),
+            t.classList.add("scelta-btn--on"),
+            t.setAttribute("aria-pressed", "true"),
+            (n = t.dataset.scelta || ""),
+            m && (m.textContent = n),
+            (u.hidden = !1),
+            (l.hidden = !0),
+            u.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+        });
+      }),
+        b?.addEventListener("click", () => {
+          if (!n) return;
+          const t = p?.value.trim(),
+            c = t ? `${i}${n}, perché ${t}.` : `${i}${n}.`;
+          (f && (f.textContent = c), (l.hidden = !1), l.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+        }),
+        p?.addEventListener("keydown", (t) => {
+          t.key === "Enter" && b?.click();
+        }));
+    }
+    y(
+      "scelte-traccia",
+      "traccia-form",
+      "traccia-label",
+      "traccia-perche",
+      "traccia-btn",
+      "traccia-output",
+      "traccia-testo",
+      "A tavola il cibo può ",
+    );
+    y(
+      "scelte-ponte",
+      "ponte-form",
+      "ponte-label",
+      "ponte-perche",
+      "ponte-btn",
+      "ponte-output",
+      "ponte-testo",
+      "Davanti a una differenza alimentare religiosa, scelgo di ",
+    );
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero-inner {
+    max-width: 720px;
+  }
+  .hero-icone {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 2.5rem;
+    font-size: clamp(1.2rem, 3.5vw, 1.75rem);
+    opacity: 0.2;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 9vw, 6rem);
+    font-weight: 500;
+    line-height: 1;
+    margin: 0 0 0.75rem;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.8vw, 1.45rem);
+    line-height: 1.4;
+    margin: 0 0 1.5rem;
+  }
+  .hero-frasi {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .hero-frase1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.9rem, 2.2vw, 1.1rem);
+    font-style: italic;
+    line-height: 1.6;
+    margin: 0;
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    border-radius: 8px;
+    padding: 0.85rem 1.25rem;
+  }
+  .hero-frase2 {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(0.85rem, 2vw, 1rem);
+    font-style: italic;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .band {
+    background: #f6eddb06;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 2rem;
+  }
+  .sezioni-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.1rem;
+  }
+  .sez-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    display: grid;
+    gap: 0.7rem;
+    transition: border-color 0.2s;
+  }
+  .sez-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .sez-icona {
+    font-size: 1.4rem;
+    line-height: 1;
+  }
+  .sez-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .sez-testo {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .sez-domanda {
+    color: var(--accent);
+    font-size: 0.83rem;
+    font-style: italic;
+    line-height: 1.5;
+    margin: 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .tavole-intro {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: -1rem 0 2rem;
+  }
+  .tavole-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  .tavola-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.4rem;
+    display: grid;
+    gap: 0.7rem;
+    transition: border-color 0.2s;
+  }
+  .tavola-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .tavola-header {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+  .tavola-icona {
+    font-size: 1.4rem;
+    line-height: 1;
+  }
+  .tavola-trad {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  .tavola-cibi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .tavola-cibo {
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    font-size: 0.74rem;
+    padding: 0.2rem 0.65rem;
+  }
+  .tavola-testo {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .tavola-domanda {
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .lab-intro {
+    color: var(--muted);
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin: -1rem 0 2rem;
+    max-width: 600px;
+  }
+  .lab-form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .lab-field {
+    display: grid;
+    gap: 0.4rem;
+  }
+  .lab-label {
+    color: var(--muted);
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+  }
+  .lab-input {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    padding: 0.6rem 0.85rem;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .lab-input:focus {
+    border-color: var(--accent);
+  }
+  .lab-input::placeholder {
+    color: var(--muted);
+    opacity: 0.4;
+  }
+  #lab-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.8rem 1.4rem;
+    margin-bottom: 1.5rem;
+    transition: opacity 0.2s;
+  }
+  #lab-btn:hover {
+    opacity: 0.85;
+  }
+  .lab-output[hidden] {
+    display: none;
+  }
+  .lab-output {
+    animation: fadeUp 0.35s ease;
+  }
+  .lab-card {
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+    padding: 1.75rem;
+    display: grid;
+    gap: 0.75rem;
+    max-width: 560px;
+  }
+  .lab-card-icona {
+    font-size: 1.4rem;
+  }
+  .lab-card-nome {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .lab-card-body {
+    display: grid;
+    gap: 0.5rem;
+  }
+  .out-row {
+    display: grid;
+    grid-template-columns: 9rem 1fr;
+    gap: 0.5rem;
+    font-size: 0.87rem;
+    line-height: 1.5;
+  }
+  .out-key {
+    color: var(--muted);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding-top: 0.1rem;
+  }
+  .out-val {
+    color: var(--cream);
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.4rem);
+    margin: 0 0 1.5rem;
+  }
+  .scelte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+  }
+  .scelta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    padding: 0.38rem 0.9rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+  }
+  .scelta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .scelta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-corrente {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-corrente strong {
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  #traccia-perche,
+  #ponte-perche {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    padding: 0.7rem 1rem;
+    width: 100%;
+    max-width: 460px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #traccia-perche:focus,
+  #ponte-perche:focus {
+    border-color: var(--accent);
+  }
+  #traccia-perche::placeholder,
+  #ponte-perche::placeholder {
+    color: var(--muted);
+    opacity: 0.5;
+  }
+  #traccia-btn,
+  #ponte-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #traccia-btn:hover,
+  #ponte-btn:hover {
+    opacity: 0.85;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    line-height: 1.55;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .df-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+  .df-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-style: italic;
+    line-height: 1.55;
+    padding: 0.9rem;
+  }
+  .chiusura {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-style: italic;
+    line-height: 1.7;
+    margin: 0;
+    text-align: center;
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 0.45rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    .lab-form-grid {
+      grid-template-columns: 1fr;
+    }
+    #traccia-perche,
+    #ponte-perche {
+      max-width: 100%;
+    }
+    #traccia-btn,
+    #ponte-btn {
+      width: 100%;
+      justify-self: stretch;
+      text-align: center;
+    }
+  }
+</style>

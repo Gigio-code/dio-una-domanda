@@ -1,14 +1,1130 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Sacro e profano";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Sacro e profano | DIO. UNA DOMANDA";
+const description = "Che cosa non vuoi venga trattato come una cosa qualunque?";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Mito e sacro" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description}>
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-parole" aria-hidden="true">
+        <span class="hp hp-lg">SOGLIA</span> <span class="hp hp-sm">LUCE</span>{" "}
+        <span class="hp hp-xl">SILENZIO</span> <span class="hp hp-sm">LIMITE</span>{" "}
+        <span class="hp hp-md">RISPETTO</span> <span class="hp hp-sm">MEMORIA</span>
+      </div>
+      <p class="eyebrow">Mito e sacro</p>
+      <h1>Sacro e profano</h1>
+      <p class="hero-sub">Che cosa non vuoi venga trattato come una cosa qualunque?</p>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="intro-blocco">
+      <p>
+        Ci sono cose che puoi usare, spostare, comprare, vendere, cambiare, buttare.
+        <br />E poi ci sono cose che no.
+      </p>
+      <p>
+        Non perché siano magiche.
+        <br />
+        Non perché siano sempre religiose.
+        <br />
+        Non perché tutti debbano pensarla allo stesso modo.
+      </p>
+      <p>Ma perché, per qualcuno, hanno un peso diverso.</p>
+      <div class="cose-lista">
+        <span>Un luogo.</span>
+        <span>Una foto.</span>
+        <span>Una promessa.</span>
+        <span>Una tomba.</span>
+        <span>Un corpo.</span>
+        <span>Una bandiera.</span>
+        <span>Un libro.</span>
+        <span>Un gesto.</span>
+        <span>Una memoria.</span>
+        <span>Una persona.</span>
+        <span>Una preghiera.</span>
+        <span>Un silenzio.</span>
+      </div>
+      <p class="enfasi">Quando qualcosa diventa sacro, smette di essere "una cosa qualunque".</p>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Sacro non vuol dire solo religioso</p>
+      <p class="band-testo">
+        Spesso pensiamo che sacro significhi: chiesa, tempio, moschea, Bibbia, croce, preghiera.
+        <br />È vero: il sacro abita anche lì. Ma non solo lì.
+      </p>
+      <div class="sacro-def">
+        <p>Sacro può essere ciò che una comunità separa dal resto.</p>
+        <p>Ciò che chiede rispetto. Ciò che non si tocca senza attenzione.</p>
+        <p>Ciò che non si usa per scherzo. Ciò che non si vende senza perdere qualcosa.</p>
+      </div>
+      <div class="tipi-sacro">
+        <span class="tipo-pill">religioso</span>
+        <span class="tipo-pill">personale</span>
+        <span class="tipo-pill">familiare</span>
+        <span class="tipo-pill">civile</span>
+        <span class="tipo-pill">artistico</span>
+        <span class="tipo-pill">storico</span>
+        <span class="tipo-pill">affettivo</span>
+      </div>
+      <p class="domanda-inline">La domanda non è solo "È religioso?" — ma "Che cosa vale qui?"</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Profano non vuol dire per forza cattivo</p>
+    <div class="due-col">
+      <div>
+        <p class="col-titolo">Profano è la vita ordinaria</p>
+        <div class="cose-lista cose-lista--orizzontale">
+          <span>Il lavoro.</span>
+          <span>Il mercato.</span>
+          <span>Il divertimento.</span>
+          <span>Il cibo.</span>
+          <span>Il telefono.</span>
+          <span>La pubblicità.</span>
+          <span>Lo sport.</span>
+          <span>La strada.</span>
+        </div>
+      </div>
+      <div>
+        <p class="col-titolo">Il problema nasce quando...</p>
+        <div class="quando-lista">
+          <p>quando banalizza.</p>
+          <p>quando ridicolizza.</p>
+          <p>quando usa.</p>
+          <p>quando consuma.</p>
+          <p>quando trasforma tutto in spettacolo.</p>
+        </div>
+        <p class="nota-muted">
+          Non sempre è facile capire il confine. A volte il sacro resiste. A volte viene ferito.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Quando qualcosa viene profanato</p>
+      <p class="band-testo">Profanare non significa solo "fare qualcosa contro la religione". Può voler dire:</p>
+      <div class="profanare-lista">
+        <p>trattare una cosa profonda come se fosse superficiale;</p>
+        <p>trasformare una memoria in pubblicità;</p>
+        <p>usare un simbolo solo per attirare attenzione;</p>
+        <p>ridere di qualcosa che per altri è dolore;</p>
+        <p>commercializzare ciò che qualcuno vive come sacro.</p>
+      </div>
+      <p class="domanda-inline">
+        La profanazione non è sempre evidente. A volte la riconosci solo quando qualcuno dice: "Qui si è superato
+        un limite."
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Galleria: sacro o profano?</p>
+    <p class="galleria-intro">
+      In classe abbiamo guardato immagini ambigue.
+      <br />
+      Non sempre c'era una risposta sola. Proprio per questo erano interessanti.
+    </p>
+    <div class="galleria-grid">
+      <article class="gal-card">
+        <span class="gal-n" aria-hidden="true">
+          1
+        </span>
+        <h2>Una cattedrale coperta da pubblicità</h2>
+        <p>
+          Un luogo antico, religioso, storico, coperto da messaggi commerciali. Il sacro appare come qualcosa da
+          custodire — qualcosa che non dovrebbe diventare sfondo per vendere. Ma non tutti reagiscono allo stesso
+          modo.
+        </p>
+        <p class="gal-domanda">Una pubblicità può cancellare il sacro di un luogo?</p>
+      </article>
+      <article class="gal-card">
+        <span class="gal-n" aria-hidden="true">
+          2
+        </span>
+        <h2>Pregare davanti a uno schermo luminoso</h2>
+        <p>
+          Se una persona prega davvero, il mezzo rovina il gesto? Forse no. La preghiera può restare vera. Ma
+          c&#39;è anche il rischio di confondere Dio con lo schermo, o di trasformare la preghiera in consumo.
+        </p>
+        <p class="gal-domanda">Il sacro dipende dal gesto o dal mezzo che usi?</p>
+      </article>
+      <article class="gal-card">
+        <span class="gal-n" aria-hidden="true">
+          3
+        </span>
+        <h2>Un atleta come icona religiosa</h2>
+        <p>
+          Maglie conservate come reliquie. Stadi come templi. Cori come preghiere. Campioni trattati come divinità.
+          Ma ammirare non è adorare. Una cosa è dire: per me è importante. Un&#39;altra è dire: per me è sacro.
+        </p>
+        <p class="gal-domanda">Quando l&#39;ammirazione diventa culto?</p>
+      </article>
+      <article class="gal-card">
+        <span class="gal-n" aria-hidden="true">
+          4
+        </span>
+        <h2>Pregare nel mercato</h2>
+        <p>
+          Una persona prega in mezzo al caos. Intorno: rumore, scambi, merci, fretta. Per qualcuno è un gesto sacro
+          fortissimo. Per qualcun altro è fuori posto: il sacro ha bisogno di silenzio.
+        </p>
+        <p class="gal-domanda">Il sacro è solo dentro di me o ha bisogno anche di un luogo adatto?</p>
+      </article>
+      <article class="gal-card">
+        <span class="gal-n" aria-hidden="true">
+          5
+        </span>
+        <h2>L&#39;Ultima Cena in un fast food</h2>
+        <p>
+          Un&#39;immagine religiosa importante messa in un contesto commerciale. Per alcuni è offensivo. Per altri
+          è ironico. Per altri ancora l&#39;immagine resta sacra anche se il contesto la banalizza.
+        </p>
+        <p class="gal-domanda">Un simbolo sacro resta sacro anche nel contesto sbagliato?</p>
+      </article>
+      <article class="gal-card">
+        <span class="gal-n" aria-hidden="true">
+          6
+        </span>
+        <h2>Un monaco con cuffie rap</h2>
+        <p>
+          Per qualcuno è profano: distrazione, mancanza di disciplina. Per qualcun altro la musica può aiutare a
+          meditare. Il problema allora non è solo la musica.
+        </p>
+        <p class="gal-domanda">Il sacro dipende dalla tradizione o dallo stato interiore?</p>
+      </article>
+      <article class="gal-card">
+        <span class="gal-n" aria-hidden="true">
+          7
+        </span>
+        <h2>Una statua sacra vandalizzata</h2>
+        <p>
+          Una statua sacra rovinata non è solo un oggetto danneggiato. È una memoria ferita. Un gesto di mancanza
+          di rispetto. Un simbolo manipolato senza cura.
+        </p>
+        <p class="gal-domanda">
+          La libertà di espressione ha un limite quando distrugge ciò che altri considerano sacro?
+        </p>
+      </article>
+      <article class="gal-card">
+        <span class="gal-n" aria-hidden="true">
+          8
+        </span>
+        <h2>Una discoteca dentro una cattedrale</h2>
+        <p>
+          Musica, luci, festa, corpi, movimento dentro un luogo nato per il silenzio. Per alcuni è chiaramente
+          profano. Per altri può esserci qualcosa di sacro nella felicità condivisa.
+        </p>
+        <p class="gal-domanda">Un luogo sacro può cambiare uso senza perdere la sua anima?</p>
+      </article>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Tre criteri per orientarsi</p>
+      <p class="band-testo">
+        Non sempre è facile decidere se qualcosa è sacro o profano. Ma possiamo farci tre domande.
+      </p>
+      <div class="criteri-grid">
+        <div class="criterio-card">
+          <span class="criterio-n">1</span> <strong class="criterio-domanda">Che cosa vale qui?</strong>
+          <p>C&#39;è qualcosa che per qualcuno è importante, fragile, profondo, intoccabile?</p>
+        </div>
+        <div class="criterio-card">
+          <span class="criterio-n">2</span>{" "}
+          <strong class="criterio-domanda">Che cosa succede al significato?</strong>
+          <p>Viene custodito, trasformato, banalizzato, usato, deriso, venduto?</p>
+        </div>
+        <div class="criterio-card">
+          <span class="criterio-n">3</span> <strong class="criterio-domanda">Chi viene ferito?</strong>
+          <p>Nessuno? Una persona? Una comunità? Una memoria? Una fede? Un luogo? Un simbolo?</p>
+        </div>
+      </div>
+      <p class="criteri-nota">
+        Queste domande non risolvono tutto. Ma impediscono di rispondere troppo in fretta.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Laboratorio: il confine</p>
+    <p class="lab-intro">
+      Scegli una situazione e prova a decidere: è sacro, profano, o ambiguo? Non basta scegliere — devi dire
+      perché.
+    </p>
+    <div class="lab-grid" id="lab-grid" role="group" aria-label="Situazioni da valutare">
+      <button class="lab-btn" data-sit="una chiesa usata per una sfilata" type="button" aria-pressed="false">
+        una chiesa usata per una sfilata
+      </button>
+      <button
+        class="lab-btn"
+        data-sit="una preghiera letta da un'intelligenza artificiale"
+        type="button"
+        aria-pressed="false"
+      >
+        una preghiera letta da un&#39;intelligenza artificiale
+      </button>
+      <button
+        class="lab-btn"
+        data-sit="un crocifisso usato come accessorio di moda"
+        type="button"
+        aria-pressed="false"
+      >
+        un crocifisso usato come accessorio di moda
+      </button>
+      <button
+        class="lab-btn"
+        data-sit="una tomba fotografata per fare contenuti social"
+        type="button"
+        aria-pressed="false"
+      >
+        una tomba fotografata per fare contenuti social
+      </button>
+      <button
+        class="lab-btn"
+        data-sit="una canzone religiosa remixata in discoteca"
+        type="button"
+        aria-pressed="false"
+      >
+        una canzone religiosa remixata in discoteca
+      </button>
+      <button
+        class="lab-btn"
+        data-sit="una maglia autografata conservata come reliquia"
+        type="button"
+        aria-pressed="false"
+      >
+        una maglia autografata conservata come reliquia
+      </button>
+      <button class="lab-btn" data-sit="una bandiera bruciata per protesta" type="button" aria-pressed="false">
+        una bandiera bruciata per protesta
+      </button>
+      <button class="lab-btn" data-sit="un telefono che nessuno può toccare" type="button" aria-pressed="false">
+        un telefono che nessuno può toccare
+      </button>
+      <button class="lab-btn" data-sit="una stanza dove è morto qualcuno" type="button" aria-pressed="false">
+        una stanza dove è morto qualcuno
+      </button>
+      <button
+        class="lab-btn"
+        data-sit="un libro sacro usato come oggetto decorativo"
+        type="button"
+        aria-pressed="false"
+      >
+        un libro sacro usato come oggetto decorativo
+      </button>
+    </div>
+    <div id="lab-form" class="lab-form" hidden>
+      <p class="lab-scelta-testo">
+        Hai scelto: <strong id="lab-scelta-label"></strong>
+      </p>
+      <div class="lab-voti">
+        <button class="voto-btn" data-voto="sacro" type="button">
+          Sacro
+        </button>
+        <button class="voto-btn" data-voto="profano" type="button">
+          Profano
+        </button>
+        <button class="voto-btn" data-voto="ambiguo" type="button">
+          Ambiguo
+        </button>
+      </div>
+      <div id="lab-perche-wrap" hidden>
+        <label for="lab-perche" class="perche-label">
+          Perché?
+        </label>
+        <input id="lab-perche" type="text" maxlength="160" placeholder="in poche parole…" autocomplete="off" />
+        <button id="lab-mostra" type="button">
+          Mostra la mia risposta
+        </button>
+      </div>
+    </div>
+    <div id="lab-output" class="lab-output" hidden aria-live="polite">
+      <p id="lab-output-testo"></p>
+    </div>
+  </section>
+  <section class="section shell" id="traccia">
+    <p class="label-kicker">Lascia una traccia</p>
+    <p class="interact-prompt">Per me è quasi sacro…</p>
+    <div class="scelte-wrap" id="scelte-wrap" role="group" aria-label="Scegli">
+      <button class="scelta-btn" data-scelta="un luogo" type="button" aria-pressed="false">
+        un luogo
+      </button>
+      <button class="scelta-btn" data-scelta="una persona" type="button" aria-pressed="false">
+        una persona
+      </button>
+      <button class="scelta-btn" data-scelta="una memoria" type="button" aria-pressed="false">
+        una memoria
+      </button>
+      <button class="scelta-btn" data-scelta="una promessa" type="button" aria-pressed="false">
+        una promessa
+      </button>
+      <button class="scelta-btn" data-scelta="un oggetto" type="button" aria-pressed="false">
+        un oggetto
+      </button>
+      <button class="scelta-btn" data-scelta="una parola" type="button" aria-pressed="false">
+        una parola
+      </button>
+      <button class="scelta-btn" data-scelta="un gesto" type="button" aria-pressed="false">
+        un gesto
+      </button>
+      <button class="scelta-btn" data-scelta="una fede" type="button" aria-pressed="false">
+        una fede
+      </button>
+      <button class="scelta-btn" data-scelta="un simbolo" type="button" aria-pressed="false">
+        un simbolo
+      </button>
+      <button class="scelta-btn" data-scelta="un silenzio" type="button" aria-pressed="false">
+        un silenzio
+      </button>
+      <button class="scelta-btn" data-scelta="altro" type="button" aria-pressed="false">
+        altro
+      </button>
+    </div>
+    <div id="interact-form" class="interact-form" hidden>
+      <p class="scelta-corrente">
+        Hai scelto: <strong id="scelta-label"></strong>
+      </p>
+      <label for="perche-input" class="perche-label">
+        Perché?
+      </label>
+      <input
+        id="perche-input"
+        type="text"
+        maxlength="160"
+        placeholder="in poche parole…"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button id="traccia-btn" type="button">
+        Mostra la mia traccia
+      </button>
+    </div>
+    <div id="traccia-output" class="traccia-output" hidden aria-live="polite">
+      <p id="traccia-testo"></p>
+    </div>
+    <p class="privacy-note">
+      Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+    </p>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Dopo aver scelto</p>
+    <div class="df-grid">
+      <div class="df-card">Perché per me vale così tanto?</div>
+      <div class="df-card">Chi mi ha insegnato a rispettarlo?</div>
+      <div class="df-card">È sacro solo per me o anche per altri?</div>
+      <div class="df-card">Che cosa lo rovinerebbe?</div>
+      <div class="df-card">Che cosa lo custodisce?</div>
+    </div>
+    <p class="chiusura">
+      Forse il sacro comincia proprio qui:
+      <br />
+      quando smettiamo di dire "è solo una cosa".
+    </p>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/mito-e-sacro/racconti-origine/">
+        <h3>Racconti delle origini</h3>
+        <p>Torna ai miti che raccontano da dove viene il mondo.</p>
+      </a>{" "}
+      <a class="nav-card" href="/mito-e-sacro/religioni-nuovissime/">
+        <h3>Religioni nuovissime</h3>
+        <p>Scopri che cosa rischia di diventare sacro oggi.</p>
+      </a>{" "}
+      <a class="nav-card" href="/mito-e-sacro/torneo-senso-religioso/">
+        <h3>Torneo del senso religioso</h3>
+        <p>Entra nel gioco delle parole che cercano senso.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/mito-e-sacro/">
+      ← Torna a Mito e sacro
+    </a>
+  </section>
+  <script is:inline type="module">
+    const r = document.getElementById("lab-grid"),
+      d = document.getElementById("lab-form"),
+      i = document.getElementById("lab-scelta-label"),
+      a = document.getElementById("lab-perche-wrap"),
+      f = document.getElementById("lab-perche"),
+      v = document.getElementById("lab-mostra"),
+      c = document.getElementById("lab-output"),
+      u = document.getElementById("lab-output-testo");
+    let o = "",
+      n = "";
+    r?.querySelectorAll(".lab-btn").forEach((e) => {
+      e.addEventListener("click", () => {
+        (r.querySelectorAll(".lab-btn").forEach((t) => {
+          (t.classList.remove("lab-btn--on"), t.setAttribute("aria-pressed", "false"));
+        }),
+          e.classList.add("lab-btn--on"),
+          e.setAttribute("aria-pressed", "true"),
+          (o = e.dataset.sit || ""),
+          i && (i.textContent = o),
+          (d.hidden = !1),
+          (a.hidden = !0),
+          (n = ""),
+          (c.hidden = !0),
+          document.querySelectorAll(".voto-btn").forEach((t) => t.classList.remove("voto-btn--on")),
+          d.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    document.querySelectorAll(".voto-btn").forEach((e) => {
+      e.addEventListener("click", () => {
+        (document.querySelectorAll(".voto-btn").forEach((t) => t.classList.remove("voto-btn--on")),
+          e.classList.add("voto-btn--on"),
+          (n = e.dataset.voto || ""),
+          (a.hidden = !1),
+          a.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    v?.addEventListener("click", () => {
+      if (!o || !n) return;
+      const e = f?.value.trim(),
+        t = e ? `"${o}" — per me è ${n}, perché ${e}.` : `"${o}" — per me è ${n}.`;
+      (u && (u.textContent = t), (c.hidden = !1), c.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    const m = document.getElementById("scelte-wrap"),
+      b = document.getElementById("interact-form"),
+      h = document.getElementById("scelta-label"),
+      p = document.getElementById("perche-input"),
+      y = document.getElementById("traccia-btn"),
+      s = document.getElementById("traccia-output"),
+      E = document.getElementById("traccia-testo");
+    let l = "";
+    m?.querySelectorAll(".scelta-btn").forEach((e) => {
+      e.addEventListener("click", () => {
+        (m.querySelectorAll(".scelta-btn").forEach((t) => {
+          (t.classList.remove("scelta-btn--on"), t.setAttribute("aria-pressed", "false"));
+        }),
+          e.classList.add("scelta-btn--on"),
+          e.setAttribute("aria-pressed", "true"),
+          (l = e.dataset.scelta || ""),
+          h && (h.textContent = l),
+          (b.hidden = !1),
+          (s.hidden = !0),
+          b.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    y?.addEventListener("click", () => {
+      if (!l) return;
+      const e = p?.value.trim(),
+        t = e ? `Per me è quasi sacro ${l}, perché ${e}.` : `Per me è quasi sacro ${l}.`;
+      (E && (E.textContent = t), (s.hidden = !1), s.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    p?.addEventListener("keydown", (e) => {
+      e.key === "Enter" && y?.click();
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero-inner {
+    max-width: 680px;
+  }
+  .hero-parole {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem 1.25rem;
+    margin-bottom: 3rem;
+    opacity: 0.12;
+  }
+  .hp {
+    color: var(--cream);
+    font-family: var(--font-display);
+    letter-spacing: 0.07em;
+    line-height: 1;
+  }
+  .hp-sm {
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+  }
+  .hp-md {
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+  }
+  .hp-lg {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+  }
+  .hp-xl {
+    font-size: clamp(2.4rem, 7vw, 4rem);
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(2.4rem, 7vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.05;
+    margin: 0 0 1rem;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 3vw, 1.6rem);
+    font-style: italic;
+    line-height: 1.4;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .band {
+    background: #f6eddb06;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 2rem;
+  }
+  .intro-blocco {
+    display: grid;
+    gap: 1.25rem;
+    max-width: 620px;
+  }
+  .intro-blocco p {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+  }
+  .cose-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .cose-lista span {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    padding-left: 1rem;
+    border-left: 1px solid var(--line);
+  }
+  .cose-lista--orizzontale {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.75rem;
+  }
+  .cose-lista--orizzontale span {
+    border-left: none;
+    padding-left: 0;
+  }
+  .enfasi {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-style: italic;
+    border-left: 2px solid var(--accent);
+    padding-left: 1rem;
+    margin: 0;
+  }
+  .band-testo {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0 0 1.25rem;
+    max-width: 620px;
+  }
+  .sacro-def {
+    display: grid;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+    max-width: 620px;
+  }
+  .sacro-def p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .tipi-sacro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 1.25rem;
+  }
+  .tipo-pill {
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--cream);
+    font-size: 0.8rem;
+    padding: 0.3rem 0.8rem;
+  }
+  .domanda-inline {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-style: italic;
+    margin: 0;
+    max-width: 560px;
+  }
+  .due-col {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+  }
+  .col-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 1rem;
+  }
+  .quando-lista {
+    display: grid;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+  }
+  .quando-lista p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+    padding-left: 0.9rem;
+    border-left: 1px solid var(--line);
+  }
+  .nota-muted {
+    color: var(--muted);
+    font-size: 0.88rem;
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .profanare-lista {
+    display: grid;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+    max-width: 580px;
+  }
+  .profanare-lista p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.65;
+    margin: 0;
+    padding-left: 0.9rem;
+    border-left: 1px solid var(--line);
+  }
+  .galleria-intro {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: -1rem 0 2rem;
+  }
+  .galleria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.1rem;
+  }
+  .gal-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    display: grid;
+    gap: 0.8rem;
+    transition: border-color 0.2s;
+  }
+  .gal-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .gal-n {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1;
+    opacity: 0.55;
+  }
+  .gal-card h2 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .gal-card p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.7;
+    margin: 0;
+    flex: 1;
+  }
+  .gal-domanda {
+    color: var(--accent) !important;
+    font-style: italic;
+    font-size: 0.86rem !important;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .criteri-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .criterio-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.4rem;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .criterio-n {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1;
+    opacity: 0.55;
+  }
+  .criterio-domanda {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    display: block;
+  }
+  .criterio-card p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .criteri-nota {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .lab-intro {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: -1rem 0 1.5rem;
+    max-width: 600px;
+  }
+  .lab-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1.5rem;
+  }
+  .lab-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    padding: 0.5rem 0.9rem;
+    text-align: left;
+    transition:
+      border-color 0.18s,
+      color 0.18s;
+  }
+  .lab-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+    color: var(--cream);
+  }
+  .lab-btn--on {
+    border-color: var(--accent);
+    color: var(--cream);
+    background: #f6eddb0d;
+  }
+  .lab-form {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  .lab-scelta-testo {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .lab-scelta-testo strong {
+    color: var(--cream);
+  }
+  .lab-voti {
+    display: flex;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+  }
+  .voto-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    padding: 0.4rem 1rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+  }
+  .voto-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .voto-btn--on {
+    border-color: var(--accent);
+    color: var(--cream);
+    background: #f6eddb12;
+  }
+  #lab-perche-wrap {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+  }
+  .lab-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0 0 1rem;
+    padding: 1.25rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .lab-output[hidden] {
+    display: none;
+  }
+  .lab-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    margin: 0 0 1.5rem;
+  }
+  .scelte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1.75rem;
+  }
+  .scelta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    padding: 0.4rem 1rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+  }
+  .scelta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .scelta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-corrente {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-corrente strong {
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  #perche-input,
+  #lab-perche {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    padding: 0.7rem 1rem;
+    width: 100%;
+    max-width: 480px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #perche-input:focus,
+  #lab-perche:focus {
+    border-color: var(--accent);
+  }
+  #perche-input::placeholder,
+  #lab-perche::placeholder {
+    color: var(--muted);
+    opacity: 0.5;
+  }
+  #traccia-btn,
+  #lab-mostra {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #traccia-btn:hover,
+  #lab-mostra:hover {
+    opacity: 0.85;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    line-height: 1.55;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .df-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 2rem;
+  }
+  .df-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.6;
+    padding: 1rem;
+  }
+  .chiusura {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-style: italic;
+    line-height: 1.55;
+    text-align: center;
+    margin: 0;
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 0.45rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    #perche-input,
+    #lab-perche {
+      max-width: 100%;
+    }
+    #traccia-btn,
+    #lab-mostra {
+      width: 100%;
+      justify-self: stretch;
+      text-align: center;
+    }
+  }
+</style>

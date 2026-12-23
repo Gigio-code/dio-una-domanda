@@ -1,14 +1,933 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Libertà religiosa e pluralismo";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Libertà religiosa e pluralismo | DIO. UNA DOMANDA";
+const description =
+  "La libertà religiosa comincia quando nessuno è costretto a credere, a non credere o a fingere.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Religioni" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description}>
+  <section class="hero lesson-intro">
+    <div class="hero-inner">
+      <div class="hero-icone" aria-hidden="true">
+        <span>🔓</span>
+        <span>🌉</span>
+        <span>⚖</span>
+        <span>🌐</span> <span>🏠</span>
+        <span>🧱</span>
+        <span>🔄</span>
+        <span>🤝</span>
+      </div>
+      <p class="eyebrow">Religioni</p>
+      <h1>Libertà religiosa e pluralismo</h1>
+      <p class="hero-sub">Credere, non credere, cambiare, restare, dialogare</p>
+      <div class="hero-frasi">
+        <p class="hero-frase1">
+          La libertà religiosa comincia quando nessuno è costretto a credere, a non credere o a fingere.
+        </p>
+        <p class="hero-frase2">
+          Il pluralismo non cancella le differenze: prova a farle vivere nello stesso spazio.
+        </p>
+      </div>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="liberta-intro">
+      <p class="li-pretesto">
+        Libertà religiosa non significa solo "posso avere una religione". Significa molto di più.
+      </p>
+      <div class="li-voci">
+        <span>Posso credere.</span> <span>Posso non credere.</span> <span>Posso cercare.</span>{" "}
+        <span>Posso cambiare.</span> <span>Posso restare.</span> <span>Posso praticare.</span>{" "}
+        <span>Posso dubitare.</span> <span>Posso appartenere a una comunità.</span>{" "}
+        <span>Posso uscire da una comunità.</span> <span>Posso non essere costretto a fingere.</span>
+      </div>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <div class="sezioni-grid">
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            🔓
+          </span>
+          <h2 class="sez-titolo">Che cosa significa libertà religiosa</h2>
+          <p class="sez-testo">
+            La libertà religiosa riguarda la coscienza. Non solo i luoghi di culto, non solo le feste. Riguarda la
+            possibilità di essere se stessi davanti alle grandi domande: in che cosa credo? Voglio restarci dentro?
+            Posso dirlo senza paura? Una religione vissuta senza libertà diventa peso. Una libertà senza rispetto
+            diventa indifferenza.
+          </p>
+          <p class="sez-domanda">Una fede imposta è ancora fede?</p>
+        </article>
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            🔄
+          </span>
+          <h2 class="sez-titolo">Credere, non credere, cambiare</h2>
+          <p class="sez-testo">
+            La libertà religiosa protegge anche chi non crede. È libertà di chi dice: non so, non credo, sto
+            cercando, non voglio definirmi, non mi riconosco nella religione della mia famiglia, non voglio essere
+            giudicato. Credere non rende automaticamente migliori. Non credere non rende automaticamente più
+            liberi.
+          </p>
+          <p class="sez-domanda">La persona può scegliere senza paura?</p>
+        </article>
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            🏠
+          </span>
+          <h2 class="sez-titolo">Quando la religione è scelta</h2>
+          <p class="sez-testo">
+            Una religione può essere casa. Può dare parole, riti, comunità, memoria, speranza. Può aiutare a
+            leggere il dolore, la gioia, la morte. Quando è scelta, può diventare un luogo di crescita. Non perché
+            elimina le domande — ma perché permette di abitarle.
+          </p>
+          <p class="sez-domanda">Quando una tradizione aiuta una persona a diventare più libera?</p>
+        </article>
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            🧱
+          </span>
+          <h2 class="sez-titolo">Quando la religione è imposizione</h2>
+          <p class="sez-testo">
+            Una religione può anche diventare imposizione: quando decide al posto della coscienza, quando obbliga a
+            fingere, quando punisce chi dubita, quando usa paura e vergogna, quando impedisce di uscire, quando
+            trasforma Dio in controllo.
+          </p>
+          <p class="sez-domanda">Questa religione libera o imprigiona?</p>
+        </article>
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            🌐
+          </span>
+          <h2 class="sez-titolo">Pluralismo: differenze vere nello stesso spazio</h2>
+          <p class="sez-testo">
+            Pluralismo non significa &quot;tanto è tutto uguale&quot;. Non è tutto uguale. Le religioni hanno
+            parole, riti, testi, regole, feste, immagini diverse. Il pluralismo non cancella queste differenze — le
+            prende sul serio. Chiede: possiamo vivere insieme senza pretendere che l&#39;altro diventi come noi?
+          </p>
+          <p class="sez-domanda">
+            Una differenza diventa ricchezza quando viene ascoltata o quando viene ignorata?
+          </p>
+        </article>
+        <article class="sez-card">
+          <span class="sez-icona" aria-hidden="true">
+            ⚖
+          </span>
+          <h2 class="sez-titolo">Laicità: uno spazio comune</h2>
+          <p class="sez-testo">
+            La laicità non dovrebbe essere guerra alla religione. Dovrebbe essere uno spazio dove nessuno sia
+            favorito solo perché appartiene alla maggioranza, e nessuno sia escluso perché appartiene a una
+            minoranza. Non significa &quot;la religione deve sparire&quot; — significa che nessuno può usare lo
+            Stato o la scuola per imporre la propria fede a tutti.
+          </p>
+          <p class="sez-domanda">
+            Uno spazio comune è più giusto quando cancella le differenze o quando le regola con rispetto?
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Casi concreti</p>
+    <p class="casi-intro">
+      Cinque situazioni reali. Prima di rispondere, chiediti: c'è libertà? c'è rispetto? c'è qualcuno che deve
+      fingere?
+    </p>
+    <div class="casi-grid">
+      <article class="caso-card">
+        <span class="caso-n" aria-hidden="true">
+          1
+        </span>
+        <h3 class="caso-titolo">Il simbolo</h3>
+        <p class="caso-testo">
+          Una studentessa porta un simbolo religioso visibile. Qualcuno dice: &quot;Non dovrebbe mostrarlo.&quot;
+          Altri dicono: &quot;È una sua scelta.&quot;
+        </p>
+        <p class="caso-domanda">È ponte o muro? Da cosa dipende?</p>
+      </article>
+      <article class="caso-card">
+        <span class="caso-n" aria-hidden="true">
+          2
+        </span>
+        <h3 class="caso-titolo">La festa</h3>
+        <p class="caso-testo">
+          In classe ci sono studenti con feste religiose diverse. La scuola riconosce solo alcune tradizioni.
+        </p>
+        <p class="caso-domanda">Come si può rispettare una festa senza cancellare le altre?</p>
+      </article>
+      <article class="caso-card">
+        <span class="caso-n" aria-hidden="true">
+          3
+        </span>
+        <h3 class="caso-titolo">Il cibo</h3>
+        <p class="caso-testo">
+          Durante una cena comune qualcuno non può mangiare alcuni alimenti per motivi religiosi. Qualcuno ride.
+          Qualcun altro propone un&#39;alternativa.
+        </p>
+        <p class="caso-domanda">La tavola diventa ponte o muro?</p>
+      </article>
+      <article class="caso-card">
+        <span class="caso-n" aria-hidden="true">
+          4
+        </span>
+        <h3 class="caso-titolo">La famiglia</h3>
+        <p class="caso-testo">
+          Un ragazzo non si riconosce più nella religione della sua famiglia. Ha paura di dirlo.
+        </p>
+        <p class="caso-domanda">La libertà religiosa vale anche dentro casa?</p>
+      </article>
+      <article class="caso-card">
+        <span class="caso-n" aria-hidden="true">
+          5
+        </span>
+        <h3 class="caso-titolo">La maggioranza</h3>
+        <p class="caso-testo">
+          La maggioranza della classe appartiene alla stessa tradizione religiosa. Una minoranza resta in silenzio
+          per non sentirsi diversa.
+        </p>
+        <p class="caso-domanda">Quando una maggioranza diventa pressione?</p>
+      </article>
+    </div>
+  </section>
+  <section class="section band" id="lab">
+    <div class="shell">
+      <p class="label-kicker">Laboratorio: ponte o muro?</p>
+      <p class="interact-prompt">Scegli un caso</p>
+      <div class="scelte-wrap" id="chips-caso" role="group" aria-label="Scegli un caso">
+        <button
+          class="scelta-btn"
+          data-val="Una persona mostra un simbolo religioso."
+          type="button"
+          aria-pressed="false"
+        >
+          Una persona mostra un simbolo religioso.
+        </button>
+        <button
+          class="scelta-btn"
+          data-val="Una persona chiede un'alternativa alimentare."
+          type="button"
+          aria-pressed="false"
+        >
+          Una persona chiede un&#39;alternativa alimentare.
+        </button>
+        <button
+          class="scelta-btn"
+          data-val="Una persona non vuole partecipare a un rito."
+          type="button"
+          aria-pressed="false"
+        >
+          Una persona non vuole partecipare a un rito.
+        </button>
+        <button class="scelta-btn" data-val="Una persona cambia religione." type="button" aria-pressed="false">
+          Una persona cambia religione.
+        </button>
+        <button class="scelta-btn" data-val="Una persona non crede." type="button" aria-pressed="false">
+          Una persona non crede.
+        </button>
+        <button
+          class="scelta-btn"
+          data-val="Una minoranza religiosa chiede uno spazio."
+          type="button"
+          aria-pressed="false"
+        >
+          Una minoranza religiosa chiede uno spazio.
+        </button>
+        <button
+          class="scelta-btn"
+          data-val="Una festa religiosa entra nello spazio pubblico."
+          type="button"
+          aria-pressed="false"
+        >
+          Una festa religiosa entra nello spazio pubblico.
+        </button>
+        <button
+          class="scelta-btn"
+          data-val="Una famiglia impone una scelta religiosa."
+          type="button"
+          aria-pressed="false"
+        >
+          Una famiglia impone una scelta religiosa.
+        </button>
+        <button
+          class="scelta-btn"
+          data-val="Una classe prende in giro una pratica religiosa."
+          type="button"
+          aria-pressed="false"
+        >
+          Una classe prende in giro una pratica religiosa.
+        </button>
+        <button class="scelta-btn" data-val="Altro." type="button" aria-pressed="false">
+          Altro.
+        </button>
+      </div>
+      <div id="lab-form" class="interact-form" hidden>
+        <p class="scelta-corrente">
+          Caso scelto: <strong id="lab-caso-label"></strong>
+        </p>
+        <p class="lab-sub-prompt">Questo caso è…</p>
+        <div class="pm-scelte" id="chips-pm" role="group" aria-label="Ponte o muro">
+          <button class="pm-btn" data-val="ponte" type="button" aria-pressed="false">
+            ponte
+          </button>
+          <button class="pm-btn" data-val="muro" type="button" aria-pressed="false">
+            muro
+          </button>
+          <button class="pm-btn" data-val="dipende" type="button" aria-pressed="false">
+            dipende
+          </button>
+        </div>
+        <label for="lab-perche" class="perche-label">
+          Perché?
+        </label>
+        <input id="lab-perche" type="text" maxlength="180" placeholder="in poche parole…" autocomplete="off" />
+        <button id="lab-btn" type="button">
+          Mostra la mia lettura
+        </button>
+      </div>
+      <div id="lab-output" class="traccia-output" hidden aria-live="polite">
+        <p id="lab-risultato"></p>
+      </div>
+      <p class="privacy-note">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell" id="traccia">
+    <p class="label-kicker">Lascia una traccia</p>
+    <p class="interact-prompt">Completa una frase</p>
+    <div class="scelte-wrap" id="scelte-traccia" role="group" aria-label="Scegli una frase">
+      <button
+        class="scelta-btn"
+        data-scelta="La libertà religiosa per me significa…"
+        type="button"
+        aria-pressed="false"
+      >
+        La libertà religiosa per me significa…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Una religione diventa imposizione quando…"
+        type="button"
+        aria-pressed="false"
+      >
+        Una religione diventa imposizione quando…
+      </button>
+      <button class="scelta-btn" data-scelta="Il pluralismo funziona quando…" type="button" aria-pressed="false">
+        Il pluralismo funziona quando…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Una differenza diventa muro quando…"
+        type="button"
+        aria-pressed="false"
+      >
+        Una differenza diventa muro quando…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Una differenza diventa ponte quando…"
+        type="button"
+        aria-pressed="false"
+      >
+        Una differenza diventa ponte quando…
+      </button>
+      <button class="scelta-btn" data-scelta="Credere liberamente significa…" type="button" aria-pressed="false">
+        Credere liberamente significa…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Non credere liberamente significa…"
+        type="button"
+        aria-pressed="false"
+      >
+        Non credere liberamente significa…
+      </button>
+      <button
+        class="scelta-btn"
+        data-scelta="Una scuola rispetta tutti quando…"
+        type="button"
+        aria-pressed="false"
+      >
+        Una scuola rispetta tutti quando…
+      </button>
+      <button class="scelta-btn" data-scelta="altro" type="button" aria-pressed="false">
+        altro
+      </button>
+    </div>
+    <div id="traccia-form" class="interact-form" hidden>
+      <p class="scelta-corrente">
+        Hai scelto: <strong id="traccia-label"></strong>
+      </p>
+      <label for="traccia-testo" class="perche-label">
+        Completa la frase
+      </label>
+      <input id="traccia-testo" type="text" maxlength="180" placeholder="in poche parole…" autocomplete="off" />
+      <button id="traccia-btn" type="button">
+        Mostra la mia traccia
+      </button>
+    </div>
+    <div id="traccia-output" class="traccia-output" hidden aria-live="polite">
+      <p id="traccia-risultato"></p>
+    </div>
+    <p class="privacy-note">
+      Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+    </p>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Domande finali</p>
+      <div class="df-grid">
+        <div class="df-card">Posso essere libero se devo nascondere ciò che credo?</div>
+        <div class="df-card">Posso essere libero se devo fingere di credere?</div>
+        <div class="df-card">Posso rispettare una religione senza condividerla?</div>
+        <div class="df-card">Posso criticare una religione senza disprezzare chi la vive?</div>
+        <div class="df-card">Che differenza c&#39;è tra testimoniare e imporre?</div>
+        <div class="df-card">Che differenza c&#39;è tra identità e chiusura?</div>
+        <div class="df-card">Una società pluralista è più fragile o più matura?</div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/religioni/abe-dividere-unire/">
+        <h3>Abe: dividere e unire</h3>
+        <p>Famiglia, religione, cibo e identità tra conflitto e dialogo.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/riti/">
+        <h3>Riti</h3>
+        <p>Come gesti e tradizioni costruiscono appartenenza.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/cibo/">
+        <h3>Cibo</h3>
+        <p>Come una tavola può unire o dividere.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/religioni/">
+      ← Torna a Religioni
+    </a>
+  </section>
+  <script is:inline type="module">
+    const r = document.getElementById("chips-caso"),
+      i = document.getElementById("lab-form"),
+      d = document.getElementById("lab-caso-label"),
+      n = document.getElementById("chips-pm"),
+      f = document.getElementById("lab-perche"),
+      p = document.getElementById("lab-btn"),
+      l = document.getElementById("lab-output"),
+      m = document.getElementById("lab-risultato");
+    let c = "",
+      s = "";
+    r?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (r.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (c = t.dataset.val || ""),
+          d && (d.textContent = c),
+          (s = ""),
+          n?.querySelectorAll(".pm-btn").forEach((e) => {
+            (e.classList.remove("pm-btn--on"), e.setAttribute("aria-pressed", "false"));
+          }),
+          (i.hidden = !1),
+          (l.hidden = !0),
+          i.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    n?.querySelectorAll(".pm-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (n.querySelectorAll(".pm-btn").forEach((e) => {
+          (e.classList.remove("pm-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("pm-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (s = t.dataset.val || ""));
+      });
+    });
+    p?.addEventListener("click", () => {
+      if (!c || !s) return;
+      const t = f?.value.trim(),
+        e = t ? `"${c}" — questo caso è ${s}, perché ${t}.` : `"${c}" — questo caso è ${s}.`;
+      (m && (m.textContent = e), (l.hidden = !1), l.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    f?.addEventListener("keydown", (t) => {
+      t.key === "Enter" && p?.click();
+    });
+    const u = document.getElementById("scelte-traccia"),
+      b = document.getElementById("traccia-form"),
+      E = document.getElementById("traccia-label"),
+      y = document.getElementById("traccia-testo"),
+      v = document.getElementById("traccia-btn"),
+      o = document.getElementById("traccia-output"),
+      h = document.getElementById("traccia-risultato");
+    let a = "";
+    u?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (u.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (a = t.dataset.scelta || ""),
+          E && (E.textContent = a),
+          (b.hidden = !1),
+          (o.hidden = !0),
+          b.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    v?.addEventListener("click", () => {
+      if (!a) return;
+      const t = y?.value.trim(),
+        e = a === "altro" ? t || "…" : t ? `${a} ${t}` : a;
+      (h && (h.textContent = e), (o.hidden = !1), o.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    y?.addEventListener("keydown", (t) => {
+      t.key === "Enter" && v?.click();
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+  }
+  .hero-inner {
+    max-width: 740px;
+  }
+  .hero-icone {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 2.5rem;
+    font-size: clamp(1.1rem, 3vw, 1.6rem);
+    opacity: 0.18;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 6vw, 4rem);
+    font-weight: 500;
+    line-height: 1.08;
+    margin: 0 0 0.75rem;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(0.9rem, 2.3vw, 1.2rem);
+    line-height: 1.45;
+    margin: 0 0 1.75rem;
+  }
+  .hero-frasi {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .hero-frase1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.88rem, 2.1vw, 1.08rem);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    border-radius: 8px;
+    padding: 0.85rem 1.25rem;
+  }
+  .hero-frase2 {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(0.84rem, 2vw, 0.98rem);
+    font-style: italic;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .band {
+    background: #f6eddb06;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1.75rem;
+  }
+  .liberta-intro {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 600px;
+  }
+  .li-pretesto {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .li-voci {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 0.4rem;
+  }
+  .li-voci span {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 0.88rem;
+    font-style: italic;
+    padding: 0.45rem 0.75rem;
+    line-height: 1.4;
+  }
+  .sezioni-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+  .sez-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    display: grid;
+    gap: 0.7rem;
+    transition: border-color 0.2s;
+  }
+  .sez-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .sez-icona {
+    font-size: 1.3rem;
+    line-height: 1;
+  }
+  .sez-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .sez-testo {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .sez-domanda {
+    color: var(--accent);
+    font-size: 0.83rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .casi-intro {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: -1rem 0 2rem;
+    max-width: 540px;
+  }
+  .casi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  .caso-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.4rem;
+    display: grid;
+    gap: 0.6rem;
+    transition: border-color 0.2s;
+  }
+  .caso-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .caso-n {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+  }
+  .caso-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 0.98rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .caso-testo {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .caso-domanda {
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.4vw, 1.3rem);
+    margin: 0 0 1.25rem;
+  }
+  .scelte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+  }
+  .scelta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.84rem;
+    padding: 0.38rem 0.9rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+    text-align: left;
+  }
+  .scelta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .scelta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-corrente {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-corrente strong {
+    color: var(--cream);
+  }
+  .lab-sub-prompt {
+    color: var(--cream);
+    font-size: 0.92rem;
+    margin: 0;
+  }
+  .pm-scelte {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+  .pm-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    padding: 0.5rem 1.1rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+    min-width: 80px;
+    text-align: center;
+  }
+  .pm-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .pm-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  #lab-perche,
+  #traccia-testo {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.65rem 1rem;
+    width: 100%;
+    max-width: 460px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #lab-perche:focus,
+  #traccia-testo:focus {
+    border-color: var(--accent);
+  }
+  #lab-perche::placeholder,
+  #traccia-testo::placeholder {
+    color: var(--muted);
+    opacity: 0.45;
+  }
+  #lab-btn,
+  #traccia-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #lab-btn:hover,
+  #traccia-btn:hover {
+    opacity: 0.85;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 2.3vw, 1.2rem);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .df-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.75rem;
+  }
+  .df-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-style: italic;
+    line-height: 1.6;
+    padding: 0.9rem;
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 0.45rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.84rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    .li-voci {
+      grid-template-columns: 1fr 1fr;
+    }
+    #lab-perche,
+    #traccia-testo {
+      max-width: 100%;
+    }
+    #lab-btn,
+    #traccia-btn {
+      width: 100%;
+      justify-self: stretch;
+      text-align: center;
+    }
+  }
+</style>

@@ -1,14 +1,26 @@
 ---
 import Logo from "./Logo.astro";
+const home = Astro.url.pathname === "/";
 ---
 
-<footer class="footer">
+<footer class="footer" style={home ? "padding-bottom:92px" : undefined}>
   <div class="shell footer-grid">
     <Logo compact />
-    <p>
-      Domande su religioni, filosofia, corpo, libertà, morte, tecnologia e futuro.
-      Senza risposte facili.
-    </p>
+    <p>Domande su religioni, filosofia, corpo, libertà, morte, tecnologia e futuro. Senza risposte facili.</p>
     <a href="/la-domanda-resta-aperta">La domanda resta aperta</a>
   </div>
+  <nav class="shell footer-legal" aria-label="Informazioni sul sito">
+    <a href="/privacy/">Privacy e cookie</a>
+    <a href="/privacy/#chi-cura">Chi cura il sito</a>
+    <a href="/privacy/#contatti">Contatti</a>
+  </nav>
+  {home && (
+    <p class="shell footer-ai-note" style="color:var(--muted);font-size:.8rem;margin-top:10px">
+      Gigio è una guida basata sull’intelligenza artificiale. Evita di scrivere dati personali in chat. Se qualcosa
+      ti preoccupa, parlane con una persona adulta di cui ti fidi.{" "}
+      <a href="/privacy/#gigio" style="color:var(--muted);text-decoration:underline;font-weight:400">
+        Maggiori informazioni
+      </a>
+    </p>
+  )}
 </footer>

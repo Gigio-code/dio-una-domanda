@@ -1,0 +1,24 @@
+.ns-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 0.5rem;
+}
+.ns-chip {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 8px 16px;
+  cursor: pointer;
+  color: var(--cream);
+  font-size: 0.88em;
+  font-family: inherit;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+.ns-chip:hover,
+.ns-chip.sel {
+  border-color: var(--accent);
+  background: var(--bg-band);
+}

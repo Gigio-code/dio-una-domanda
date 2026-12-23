@@ -1,14 +1,1215 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Torneo del senso religioso";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Torneo del senso religioso | DIO. UNA DOMANDA";
+const description = "Non vince chi sa più definizioni. Vince chi sa riconoscere il senso nascosto nelle cose.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Mito e sacro" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description}>
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-simboli" aria-hidden="true">
+        <span class="hs hs-xl">♟</span> <span class="hs hs-md">◈</span> <span class="hs hs-lg">⬡</span>{" "}
+        <span class="hs hs-sm">✦</span> <span class="hs hs-xl">⬟</span> <span class="hs hs-sm">❖</span>{" "}
+        <span class="hs hs-md">◉</span>
+      </div>
+      <p class="eyebrow">Mito e sacro</p>
+      <h1>Torneo del senso religioso</h1>
+      <p class="hero-sub">
+        Non vince chi sa più definizioni.
+        <br />
+        Vince chi sa riconoscere il senso nascosto nelle cose.
+      </p>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="intro-blocco">
+      <p class="intro-lead">Questo non è un quiz.</p>
+      <div class="non-vince-lista">
+        <p>Non vince chi ripete meglio.</p>
+        <p>Non vince chi ha studiato una frase a memoria.</p>
+        <p>Non vince chi risponde più veloce senza pensare.</p>
+      </div>
+      <div class="pista-lista">
+        <span>Una parola.</span>
+        <span>Un&#39;immagine.</span>
+        <span>Un mito.</span>
+        <span>Un oggetto.</span>
+        <span>Un rito.</span>
+        <span>Una domanda.</span>
+        <span>Una scelta da salvare.</span>
+      </div>
+      <p class="domanda-fondo">
+        Perché gli esseri umani cercano qualcosa che chiamano
+        <br /> <strong>Dio, sacro, mistero, senso, salvezza, verità?</strong>
+      </p>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Che gioco è?</p>
+      <p class="band-testo">
+        Il Torneo del senso religioso è una sfida a squadre. Serve a riprendere il percorso fatto su:
+      </p>
+      <div class="argomenti-grid">
+        <span class="arg-pill">immagini di Dio</span>
+        <span class="arg-pill">miti delle origini</span>
+        <span class="arg-pill">domande esistenziali</span>
+        <span class="arg-pill">sacro e profano</span>
+        <span class="arg-pill">oggetti che diventano importanti</span>
+        <span class="arg-pill">riti e simboli</span>
+        <span class="arg-pill">religioni antiche</span>
+        <span class="arg-pill">religioni nuove</span>
+        <span class="arg-pill">futuro del sacro</span>
+      </div>
+      <p class="band-nota">
+        Non è una verifica. È un modo per vedere che cosa è rimasto davvero — non solo nella memoria, ma nello
+        sguardo.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Le squadre</p>
+    <p class="squad-intro">Ogni squadra sceglie un nome simbolico e divide i ruoli.</p>
+    <div class="ruoli-grid">
+      <div class="ruolo-card">
+        <strong class="ruolo-nome">Portavoce</strong> <span class="ruolo-desc">presenta la risposta.</span>
+      </div>
+      <div class="ruolo-card">
+        <strong class="ruolo-nome">Custode del tempo</strong>{" "}
+        <span class="ruolo-desc">aiuta il gruppo a non perdersi.</span>
+      </div>
+      <div class="ruolo-card">
+        <strong class="ruolo-nome">Lettore della carta</strong>{" "}
+        <span class="ruolo-desc">legge con attenzione la prova.</span>
+      </div>
+      <div class="ruolo-card">
+        <strong class="ruolo-nome">Creativo</strong>{" "}
+        <span class="ruolo-desc">trova immagini, esempi, collegamenti.</span>
+      </div>
+      <div class="ruolo-card">
+        <strong class="ruolo-nome">Custode della partecipazione</strong>{" "}
+        <span class="ruolo-desc">controlla che nessuno resti fuori.</span>
+      </div>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Come si fanno punti</p>
+      <p class="band-testo">Ogni prova può valere fino a 3 punti, più un bonus.</p>
+      <div class="punti-grid">
+        <div class="punto-card">
+          <span class="punto-n">1</span>
+          <p>La squadra riconosce correttamente l'elemento richiesto.</p>
+        </div>
+        <div class="punto-card">
+          <span class="punto-n">+1</span>
+          <p>Sa spiegare il perché con parole proprie.</p>
+        </div>
+        <div class="punto-card">
+          <span class="punto-n">+1</span>
+          <p>Aggiunge un esempio, un collegamento o una lettura più profonda.</p>
+        </div>
+        <div class="punto-card punto-bonus">
+          <span class="punto-n">★</span>
+          <p>Bonus per una risposta particolarmente creativa, intensa o sorprendente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Le sei prove</p>
+    <div class="prove-grid">
+      <article class="prova-card">
+        <span class="prova-n">1</span>
+        <h2 class="prova-titolo">Che Dio vedi?</h2>
+        <p class="prova-testo">
+          La squadra pesca una carta con alcune parole. Deve riconoscere che immagine di Dio nasce e quale bisogno
+          umano esprime.
+        </p>
+        <div class="prova-esempi">
+          <span class="prova-esempio">LUCE · GUIDA · STRADA</span>
+          <span class="prova-esempio">PADRE · CREATORE · CUSTODIA</span>
+          <span class="prova-esempio">PERDONO · AMORE · ASCOLTO</span>
+        </div>
+        <p class="prova-domanda">Che cosa cerca l&#39;essere umano quando immagina Dio così?</p>
+      </article>
+      <article class="prova-card">
+        <span class="prova-n">2</span>
+        <h2 class="prova-titolo">Che domanda c&#39;è sotto?</h2>
+        <p class="prova-testo">
+          La squadra pesca un micro-racconto mitico. Deve trovare la domanda esistenziale nascosta, l&#39;immagine
+          del divino e l&#39;immagine dell&#39;essere umano.
+        </p>
+        <div class="prova-esempi">
+          <span class="prova-esempio">
+            «All&#39;inizio esisteva solo il buio. Poi una voce chiamò la luce, e la luce separò il giorno dalla
+            notte.»
+          </span>
+        </div>
+        <p class="prova-domanda">A quale domanda risponde questo racconto?</p>
+      </article>
+      <article class="prova-card">
+        <span class="prova-n">3</span>
+        <h2 class="prova-titolo">Sacro o profano? Dipende</h2>
+        <p class="prova-testo">
+          La squadra pesca un oggetto o una situazione. Deve dire quando può diventare sacro, quando profano e
+          quale domanda fa nascere.
+        </p>
+        <div class="prova-esempi">
+          <span class="prova-esempio">telefono</span>
+          <span class="prova-esempio">acqua</span>
+          <span class="prova-esempio">sport</span>
+          <span class="prova-esempio">musica</span>
+          <span class="prova-esempio">soldi</span>
+          <span class="prova-esempio">scuola</span>
+        </div>
+        <p class="prova-domanda">Che cosa rende questa cosa preziosa? Che cosa invece la rovina?</p>
+      </article>
+      <article class="prova-card">
+        <span class="prova-n">4</span>
+        <h2 class="prova-titolo">Immagini del sacro</h2>
+        <p class="prova-testo">
+          La squadra riceve un&#39;immagine simbolica. Deve osservare, proporre una lettura possibile e
+          convincente, spiegare per chi è sacro e quale bisogno esprime.
+        </p>
+        <div class="prova-esempi">
+          <span class="prova-esempio">l&#39;albero dei nastri</span>
+          <span class="prova-esempio">la porta aperta</span>
+          <span class="prova-esempio">il pallone al tramonto</span>
+          <span class="prova-esempio">la pietra nella luce</span>
+        </div>
+        <p class="prova-domanda">Dove potrebbe essere il sacro? Per chi? Perché?</p>
+      </article>
+      <article class="prova-card">
+        <span class="prova-n">5</span>
+        <h2 class="prova-titolo">Religione smontata</h2>
+        <p class="prova-testo">
+          La squadra riceve una religione inventata ma incompleta. Deve capire quale pezzo manca tra: racconto
+          fondativo, fondatore, comunità, riti, regole, simboli, promessa di salvezza.
+        </p>
+        <div class="prova-esempi">
+          <span class="prova-esempio">
+            Una religione ha Dio, libro sacro e feste — ma nessuno sa chi l&#39;abbia annunciata per primo.
+          </span>
+        </div>
+        <p class="prova-domanda">Che cosa tiene insieme una religione?</p>
+      </article>
+      <article class="prova-card">
+        <span class="prova-n">6</span>
+        <h2 class="prova-titolo">Che cosa resterà?</h2>
+        <p class="prova-testo">
+          La squadra sceglie quali elementi dell&#39;esperienza religiosa potrebbero durare e quali potrebbero
+          cambiare. Non bisogna indovinare il futuro: bisogna capire che cosa è più profondo.
+        </p>
+        <div class="prova-esempi">
+          <span class="prova-esempio">riti</span>
+          <span class="prova-esempio">libri sacri</span>
+          <span class="prova-esempio">domande sulla morte</span>
+          <span class="prova-esempio">bisogno di perdono</span>
+          <span class="prova-esempio">desiderio di senso</span>
+          <span class="prova-esempio">preghiera</span>
+        </div>
+        <p class="prova-domanda">Che cosa è più profondo e che cosa può solo cambiare forma?</p>
+      </article>
+    </div>
+  </section>
+  <section class="section arca-section">
+    <div class="shell">
+      <p class="label-kicker">La prova finale</p>
+      <div class="arca-card">
+        <span class="arca-icona" aria-hidden="true">
+          ⬡
+        </span>
+        <h2 class="arca-titolo">L'Arca del senso religioso</h2>
+        <p class="arca-domanda">Se il mondo cambiasse moltissimo, che cosa del senso religioso salveresti?</p>
+        <p class="arca-intro">
+          Ogni squadra immagina un'arca — non per salvare animali, ma per salvare ciò che dell'esperienza religiosa
+          merita di non essere perso.
+        </p>
+        <div class="arca-colonne">
+          <div class="arca-col">
+            <p class="arca-col-titolo">RESTERÀ</p>
+            <div class="resta-lista">
+              <span>i riti?</span>
+              <span>i libri sacri?</span>
+              <span>i luoghi di culto?</span>
+              <span>le comunità?</span>
+            </div>
+          </div>
+          <div class="arca-col">
+            <p class="arca-col-titolo">CAMBIERÀ</p>
+            <div class="resta-lista">
+              <span>le domande sulla morte?</span>
+              <span>il bisogno di perdono?</span>
+              <span>il desiderio di senso?</span>
+              <span>le immagini di Dio?</span>
+            </div>
+          </div>
+          <div class="arca-col">
+            <p class="arca-col-titolo">SI PERDERÀ</p>
+            <div class="resta-lista">
+              <span>le feste?</span>
+              <span>la preghiera?</span>
+              <span>la ricerca del sacro?</span>
+              <span>le istituzioni religiose?</span>
+            </div>
+          </div>
+        </div>
+        <p class="arca-fine">La squadra sceglie le tre cose da salvare assolutamente. E deve spiegare perché.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Che cosa si impara davvero</p>
+    <p class="impara-lead">
+      Alla fine non conta solo chi ha vinto. Conta capire che la religione è una forma umana complessa.
+    </p>
+    <div class="dimensioni-grid">
+      <span class="dim-pill">domande</span>
+      <span class="dim-pill">immagini</span>
+      <span class="dim-pill">narrazioni</span>
+      <span class="dim-pill">riti</span>
+      <span class="dim-pill">testi</span>
+      <span class="dim-pill">istituzioni</span>
+      <span class="dim-pill">oggetti</span>
+      <span class="dim-pill">esperienze</span>
+      <span class="dim-pill">speranze</span>
+      <span class="dim-pill">paure</span>
+      <span class="dim-pill">bisogni di senso</span>
+    </div>
+    <p class="impara-nota">La religione cambia. Ma alcune domande sembrano tornare sempre.</p>
+    <div class="df-grid">
+      <div class="df-card">Chi sono?</div>
+      <div class="df-card">Da dove vengo?</div>
+      <div class="df-card">Che cosa vale davvero?</div>
+      <div class="df-card">Perché si muore?</div>
+      <div class="df-card">Che cosa salva?</div>
+      <div class="df-card">Che cosa resta?</div>
+      <div class="df-card">Che cosa è sacro?</div>
+      <div class="df-card">Di che cosa posso fidarmi?</div>
+    </div>
+    <p class="chiusura">
+      Forse il senso religioso comincia proprio qui:
+      <br />
+      quando una cosa non basta più come cosa
+      <br />e diventa domanda.
+    </p>
+  </section>
+  <section class="section band" id="carta">
+    <div class="shell">
+      <p class="label-kicker">Scegli la tua carta</p>
+      <p class="interact-prompt">Prima di giocare, quale carta ti rappresenta di più?</p>
+      <div class="carte-grid" id="carte-grid" role="group" aria-label="Scegli una carta">
+        <button class="carta-btn" data-carta="Luce" type="button" aria-pressed="false">
+          <span class="carta-simbolo">☀</span> <span class="carta-nome">Luce</span>
+        </button>
+        <button class="carta-btn" data-carta="Domanda" type="button" aria-pressed="false">
+          <span class="carta-simbolo">?</span> <span class="carta-nome">Domanda</span>
+        </button>
+        <button class="carta-btn" data-carta="Mito" type="button" aria-pressed="false">
+          <span class="carta-simbolo">◈</span> <span class="carta-nome">Mito</span>
+        </button>
+        <button class="carta-btn" data-carta="Soglia" type="button" aria-pressed="false">
+          <span class="carta-simbolo">⬡</span> <span class="carta-nome">Soglia</span>
+        </button>
+        <button class="carta-btn" data-carta="Acqua" type="button" aria-pressed="false">
+          <span class="carta-simbolo">≈</span> <span class="carta-nome">Acqua</span>
+        </button>
+        <button class="carta-btn" data-carta="Fuoco" type="button" aria-pressed="false">
+          <span class="carta-simbolo">△</span> <span class="carta-nome">Fuoco</span>
+        </button>
+        <button class="carta-btn" data-carta="Albero" type="button" aria-pressed="false">
+          <span class="carta-simbolo">✦</span> <span class="carta-nome">Albero</span>
+        </button>
+        <button class="carta-btn" data-carta="Silenzio" type="button" aria-pressed="false">
+          <span class="carta-simbolo">○</span> <span class="carta-nome">Silenzio</span>
+        </button>
+        <button class="carta-btn" data-carta="Libro" type="button" aria-pressed="false">
+          <span class="carta-simbolo">□</span> <span class="carta-nome">Libro</span>
+        </button>
+        <button class="carta-btn" data-carta="Rito" type="button" aria-pressed="false">
+          <span class="carta-simbolo">◉</span> <span class="carta-nome">Rito</span>
+        </button>
+        <button class="carta-btn" data-carta="Arca" type="button" aria-pressed="false">
+          <span class="carta-simbolo">⬟</span> <span class="carta-nome">Arca</span>
+        </button>
+        <button class="carta-btn" data-carta="Mistero" type="button" aria-pressed="false">
+          <span class="carta-simbolo">✧</span> <span class="carta-nome">Mistero</span>
+        </button>
+      </div>
+      <div id="carta-form" class="interact-form" hidden>
+        <p class="scelta-corrente">
+          Hai scelto: <strong id="carta-label"></strong>
+        </p>
+        <label for="perche-carta" class="perche-label">
+          Perché?
+        </label>
+        <input
+          id="perche-carta"
+          type="text"
+          maxlength="160"
+          placeholder="in poche parole…"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button id="carta-btn" type="button">
+          Mostra la mia carta
+        </button>
+      </div>
+      <div id="carta-output" class="traccia-output" hidden aria-live="polite">
+        <p id="carta-testo"></p>
+      </div>
+      <p class="privacy-note">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell" id="squadra">
+    <p class="label-kicker">Crea il nome della tua squadra</p>
+    <p class="squadra-intro">Scegli una parola e un simbolo. Uniscili.</p>
+    <div class="squadra-cols">
+      <div>
+        <p class="col-label">Scegli una parola</p>
+        <div class="scelte-wrap" id="parole-wrap" role="group" aria-label="Scegli la parola">
+          <button class="scelta-btn" data-val="Cercatori" type="button" aria-pressed="false">
+            Cercatori
+          </button>
+          <button class="scelta-btn" data-val="Custodi" type="button" aria-pressed="false">
+            Custodi
+          </button>
+          <button class="scelta-btn" data-val="Inventori" type="button" aria-pressed="false">
+            Inventori
+          </button>
+          <button class="scelta-btn" data-val="Interpreti" type="button" aria-pressed="false">
+            Interpreti
+          </button>
+          <button class="scelta-btn" data-val="Fondatori" type="button" aria-pressed="false">
+            Fondatori
+          </button>
+          <button class="scelta-btn" data-val="Esploratori" type="button" aria-pressed="false">
+            Esploratori
+          </button>
+          <button class="scelta-btn" data-val="Guardiani" type="button" aria-pressed="false">
+            Guardiani
+          </button>
+          <button class="scelta-btn" data-val="Decifratori" type="button" aria-pressed="false">
+            Decifratori
+          </button>
+        </div>
+      </div>
+      <div>
+        <p class="col-label">Scegli un simbolo</p>
+        <div class="scelte-wrap" id="simboli-wrap" role="group" aria-label="Scegli il simbolo">
+          <button class="scelta-btn" data-val="della Luce" type="button" aria-pressed="false">
+            della Luce
+          </button>
+          <button class="scelta-btn" data-val="del Caos" type="button" aria-pressed="false">
+            del Caos
+          </button>
+          <button class="scelta-btn" data-val="della Soglia" type="button" aria-pressed="false">
+            della Soglia
+          </button>
+          <button class="scelta-btn" data-val="del Fuoco" type="button" aria-pressed="false">
+            del Fuoco
+          </button>
+          <button class="scelta-btn" data-val="dell'Arca" type="button" aria-pressed="false">
+            dell&#39;Arca
+          </button>
+          <button class="scelta-btn" data-val="del Mistero" type="button" aria-pressed="false">
+            del Mistero
+          </button>
+          <button class="scelta-btn" data-val="dell'Acqua" type="button" aria-pressed="false">
+            dell&#39;Acqua
+          </button>
+          <button class="scelta-btn" data-val="della Domanda" type="button" aria-pressed="false">
+            della Domanda
+          </button>
+        </div>
+      </div>
+    </div>
+    <button id="genera-btn" type="button">
+      Genera nome squadra
+    </button>
+    <div id="squadra-output" class="squadra-output" hidden aria-live="polite">
+      <p class="squadra-label">Nome squadra:</p>
+      <p id="squadra-nome"></p>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Materiali per il docente</p>
+      <p class="materiali-nota">
+        Guide, carte, schede studenti e scheda Arca del senso religioso sono in preparazione.
+      </p>
+    </div>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/mito-e-sacro/racconti-origine/">
+        <h3>Racconti delle origini</h3>
+        <p>Torna ai miti che raccontano da dove viene il mondo.</p>
+      </a>{" "}
+      <a class="nav-card" href="/mito-e-sacro/sacro-profano/">
+        <h3>Sacro e profano</h3>
+        <p>Torna al confine tra ciò che vale e ciò che viene banalizzato.</p>
+      </a>{" "}
+      <a class="nav-card" href="/mito-e-sacro/religioni-nuovissime/">
+        <h3>Religioni nuovissime</h3>
+        <p>Scopri che cosa rischia di diventare sacro oggi.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/mito-e-sacro/">
+      ← Torna a Mito e sacro
+    </a>
+  </section>
+  <script is:inline type="module">
+    const l = document.getElementById("carte-grid"),
+      d = document.getElementById("carta-form"),
+      i = document.getElementById("carta-label"),
+      p = document.getElementById("perche-carta"),
+      b = document.getElementById("carta-btn"),
+      r = document.getElementById("carta-output"),
+      u = document.getElementById("carta-testo");
+    let a = "";
+    l?.querySelectorAll(".carta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (l.querySelectorAll(".carta-btn").forEach((e) => {
+          (e.classList.remove("carta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("carta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (a = t.dataset.carta || ""),
+          i && (i.textContent = a),
+          (d.hidden = !1),
+          (r.hidden = !0),
+          d.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    b?.addEventListener("click", () => {
+      if (!a) return;
+      const t = p?.value.trim(),
+        e = t ? `La mia carta è ${a}, perché ${t}.` : `La mia carta è ${a}.`;
+      (u && (u.textContent = e), (r.hidden = !1), r.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    p?.addEventListener("keydown", (t) => {
+      t.key === "Enter" && b?.click();
+    });
+    const g = document.getElementById("parole-wrap"),
+      I = document.getElementById("simboli-wrap"),
+      f = document.getElementById("genera-btn"),
+      m = document.getElementById("squadra-output"),
+      E = document.getElementById("squadra-nome");
+    let c = "",
+      o = "";
+    function h(t, e, y) {
+      t?.querySelectorAll(".scelta-btn").forEach((n) => {
+        n.addEventListener("click", () => {
+          (t.querySelectorAll(".scelta-btn").forEach((s) => {
+            (s.classList.remove("scelta-btn--on"), s.setAttribute("aria-pressed", "false"));
+          }),
+            n.classList.add("scelta-btn--on"),
+            n.setAttribute("aria-pressed", "true"),
+            y(n.dataset.val || ""));
+        });
+      });
+    }
+    h(g, c, (t) => {
+      c = t;
+    });
+    h(I, o, (t) => {
+      o = t;
+    });
+    f?.addEventListener("click", () => {
+      const t = c || "I Custodi",
+        e = o || "del Mistero";
+      (E && (E.textContent = `I ${t} ${e}`),
+        (m.hidden = !1),
+        m.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero-inner {
+    max-width: 720px;
+  }
+  .hero-simboli {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1.5rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.1;
+  }
+  .hs {
+    color: var(--cream);
+    font-family: var(--font-display);
+    line-height: 1;
+  }
+  .hs-sm {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+  }
+  .hs-md {
+    font-size: clamp(1.5rem, 4vw, 2.4rem);
+  }
+  .hs-lg {
+    font-size: clamp(2rem, 5.5vw, 3.5rem);
+  }
+  .hs-xl {
+    font-size: clamp(2.8rem, 7vw, 5rem);
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(2.2rem, 6.5vw, 4.2rem);
+    font-weight: 500;
+    line-height: 1.05;
+    margin: 0 0 1rem;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.8vw, 1.5rem);
+    font-style: italic;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .band {
+    background: #f6eddb06;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 2rem;
+  }
+  .intro-blocco {
+    max-width: 620px;
+    display: grid;
+    gap: 1.5rem;
+  }
+  .intro-lead {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    margin: 0;
+  }
+  .non-vince-lista {
+    display: grid;
+    gap: 0.4rem;
+  }
+  .non-vince-lista p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+    padding-left: 0.9rem;
+    border-left: 1px solid var(--line);
+  }
+  .pista-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .pista-lista span {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .domanda-fondo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    font-style: italic;
+    line-height: 1.6;
+    margin: 0;
+    border-left: 2px solid var(--accent);
+    padding-left: 1rem;
+  }
+  .domanda-fondo strong {
+    color: var(--cream);
+  }
+  .band-testo {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0 0 1.25rem;
+    max-width: 600px;
+  }
+  .argomenti-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .arg-pill {
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    font-size: 0.82rem;
+    padding: 0.3rem 0.8rem;
+  }
+  .band-nota {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .squad-intro {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0 0 1.5rem;
+  }
+  .ruoli-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 0.75rem;
+  }
+  .ruolo-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 1rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .ruolo-nome {
+    color: var(--cream);
+    font-size: 0.88rem;
+    font-family: var(--font-display);
+  }
+  .ruolo-desc {
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+  .punti-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 0.85rem;
+  }
+  .punto-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 1.2rem;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .punto-bonus {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .punto-n {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 1.8rem;
+    font-weight: 500;
+    line-height: 1;
+  }
+  .punto-card p {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .prove-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.1rem;
+  }
+  .prova-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    display: grid;
+    gap: 0.75rem;
+    transition: border-color 0.2s;
+  }
+  .prova-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .prova-n {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1;
+    opacity: 0.6;
+  }
+  .prova-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .prova-testo {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .prova-esempi {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .prova-esempio {
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-style: italic;
+    padding-left: 0.8rem;
+    border-left: 1px solid var(--line);
+    opacity: 0.75;
+  }
+  .prova-domanda {
+    color: var(--accent);
+    font-size: 0.84rem;
+    font-style: italic;
+    line-height: 1.55;
+    margin: 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .arca-section {
+    background: #f6eddb05;
+  }
+  .arca-card {
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    border-radius: 14px;
+    padding: 2rem;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .arca-icona {
+    color: var(--accent);
+    font-size: 2.2rem;
+    line-height: 1;
+  }
+  .arca-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    font-weight: 500;
+    margin: 0;
+  }
+  .arca-domanda {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    font-style: italic;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .arca-intro {
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .arca-colonne {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .arca-col {
+    display: grid;
+    gap: 0.6rem;
+  }
+  .arca-col-titolo {
+    color: var(--accent);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin: 0;
+  }
+  .resta-lista {
+    display: grid;
+    gap: 0.3rem;
+  }
+  .resta-lista span {
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.5;
+    font-style: italic;
+  }
+  .arca-fine {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin: 0;
+    border-left: 2px solid var(--accent);
+    padding-left: 1rem;
+  }
+  .impara-lead {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.75;
+    margin: 0 0 1.25rem;
+    max-width: 600px;
+  }
+  .impara-nota {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin: 1.5rem 0 1.25rem;
+  }
+  .dimensioni-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0;
+  }
+  .dim-pill {
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--cream);
+    font-size: 0.82rem;
+    padding: 0.3rem 0.8rem;
+  }
+  .df-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1.75rem;
+  }
+  .df-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-style: italic;
+    line-height: 1.5;
+    padding: 0.9rem;
+  }
+  .chiusura {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-style: italic;
+    line-height: 1.7;
+    margin: 0;
+    text-align: center;
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.35rem);
+    margin: 0 0 1.5rem;
+  }
+  .carte-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 0.65rem;
+    margin-bottom: 1.5rem;
+  }
+  .carta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    color: var(--muted);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.85rem 0.5rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+    font-family: var(--font-body);
+  }
+  .carta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .carta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .carta-simbolo {
+    font-size: 1.4rem;
+    line-height: 1;
+  }
+  .carta-nome {
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-align: center;
+  }
+  .squadra-intro {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: 0 0 1.5rem;
+  }
+  .squadra-cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .col-label {
+    color: var(--muted);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 0 0 0.75rem;
+  }
+  .scelte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .scelta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.86rem;
+    padding: 0.38rem 0.9rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+  }
+  .scelta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .scelta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  #genera-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    transition: opacity 0.2s;
+    margin-bottom: 1rem;
+  }
+  #genera-btn:hover {
+    opacity: 0.85;
+  }
+  .squadra-output[hidden] {
+    display: none;
+  }
+  .squadra-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .squadra-label {
+    color: var(--muted);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin: 0 0 0.5rem;
+  }
+  #squadra-nome {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 3.5vw, 1.8rem);
+    font-weight: 500;
+    margin: 0;
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-corrente {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-corrente strong {
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  #perche-carta {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    padding: 0.7rem 1rem;
+    width: 100%;
+    max-width: 480px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #perche-carta:focus {
+    border-color: var(--accent);
+  }
+  #perche-carta::placeholder {
+    color: var(--muted);
+    opacity: 0.5;
+  }
+  #carta-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #carta-btn:hover {
+    opacity: 0.85;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    line-height: 1.55;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  .materiali-nota {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin: -1rem 0 0;
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 0.45rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    .arca-colonne {
+      grid-template-columns: 1fr;
+    }
+    .carte-grid {
+      grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    }
+    #perche-carta {
+      max-width: 100%;
+    }
+    #carta-btn {
+      width: 100%;
+      justify-self: stretch;
+      text-align: center;
+    }
+  }
+</style>

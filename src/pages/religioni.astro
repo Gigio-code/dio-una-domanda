@@ -1,27 +1,733 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import PageHero from "../components/PageHero.astro";
-import StudyBlocks from "../components/StudyBlocks.astro";
-import SubpageNav from "../components/SubpageNav.astro";
-import { publicPages } from "../data/site";
-
-const page = publicPages.religioni;
+const title = "Religioni | DIO. UNA DOMANDA";
+const description =
+  "Gesti, testi, riti, feste, cibo e preghiere: la religione come esperienza che attraversa il corpo e la vita.";
 ---
 
-<BaseLayout title={page.eyebrow} description={page.intro}>
-  <PageHero eyebrow={page.eyebrow} title={page.title} intro={page.intro} />
-  <section class="section shell">
-    <StudyBlocks guide={page.guide} forYou={page.forYou} inClass={page.inClass} symbol={page.symbol} crosses={page.crosses} activities={page.activities} cards={page.cards} archive={page.archive} />
+<BaseLayout {title} {description}>
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-simboli" aria-hidden="true">
+        <span>🍞</span>
+        <span>💧</span>
+        <span>📖</span>
+        <span>🤲</span> <span>🚪</span>
+        <span>🕯</span>
+        <span>🗓</span>
+        <span>🙏</span>
+      </div>
+      <p class="eyebrow">Religioni</p>
+      <h1>
+        Non solo idee:
+        <br />
+        gesti, corpi, popoli
+      </h1>
+      <p class="hero-sub">
+        Una religione non si capisce solo leggendo che cosa crede.
+        <br />
+        Si capisce guardando come vive.
+      </p>
+    </div>
   </section>
-
-  <SubpageNav pages={[
-    { href: "/religioni/riti/", title: "Riti", kicker: "Laboratorio" },
-    { href: "/religioni/corpo/", title: "Corpo", kicker: "Esperienza" },
-    { href: "/religioni/cibo/", title: "Cibo", kicker: "Tavola" },
-    { href: "/religioni/preghiera/", title: "Preghiera", kicker: "Ascolto" },
-    { href: "/religioni/abe-dividere-unire/", title: "Abe: dividere e unire", kicker: "Film" },
-    { href: "/religioni/liberta-religiosa-pluralismo/", title: "Libertà religiosa e pluralismo", kicker: "Mappa" },
-    { href: "/religioni/fratture-generative/", title: "Fratture generative", kicker: "Timeline" },
-    { href: "/religioni/donne-religioni/", title: "Donne e religioni", kicker: "Frontiera" },
-  ]} />
+  <section class="section shell">
+    <div class="intro-blocco">
+      <p>Una religione non sta solo nei libri.</p>
+      <div class="sta-lista">
+        <span>Nel cibo.</span>
+        <span>Nel calendario.</span>
+        <span>Nei riti.</span>
+        <span>Nelle feste.</span>
+        <span>Nei vestiti.</span>
+        <span>Nei gesti del corpo.</span>
+        <span>Nel silenzio.</span>
+        <span>Nei luoghi.</span>
+        <span>Nelle regole.</span>
+        <span>Nelle domande.</span>
+        <span>Nei conflitti.</span>
+        <span>Nei modi di abitare il mondo.</span>
+      </div>
+      <p class="intro-fine">
+        Una religione è qualcosa che spesso si vive. Si riceve, si impara, si pratica, si discute, si eredita, si
+        lascia, si cambia, si cerca di capire.
+      </p>
+    </div>
+  </section>
+  <section class="section domanda-section">
+    <div class="shell">
+      <p class="domanda-grande">Come si comprende una religione senza ridurla a stereotipo?</p>
+      <div class="frasi-rischio">
+        <span class="frase-pill">&quot;Gli ebrei fanno…&quot;</span>
+        <span class="frase-pill">&quot;I musulmani sono…&quot;</span>
+        <span class="frase-pill">&quot;I cristiani credono…&quot;</span>
+        <span class="frase-pill">&quot;I buddhisti pensano…&quot;</span>
+      </div>
+      <p class="domanda-nota">
+        Ma una religione non è mai solo una frase. È fatta di testi e persone, di riti e storie, di regole e
+        libertà, di memoria e cambiamento.
+      </p>
+      <p class="domanda-enfasi">Prima di giudicare, prova a capire che cosa stai guardando.</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Capire senza ridurre</p>
+    <div class="due-col">
+      <div class="col-lato">
+        <p class="col-titolo">Una religione può unire.</p>
+        <div class="col-lista">
+          <span>Casa.</span>
+          <span>Parole.</span>
+          <span>Feste.</span>
+          <span>Riti.</span>
+          <span>Memoria.</span>
+          <span>Senso.</span>
+          <span>Identità.</span>
+        </div>
+      </div>
+      <div class="col-lato">
+        <p class="col-titolo">Ma può anche dividere.</p>
+        <div class="col-lista">
+          <span>Confine.</span>
+          <span>Muro.</span>
+          <span>Obbligo.</span>
+          <span>Paura.</span>
+          <span>Controllo.</span>
+          <span>Esclusione.</span>
+          <span>Conflitto.</span>
+        </div>
+      </div>
+    </div>
+    <p class="nonostante">
+      Per questo non basta chiedere <em>"Che cosa crede questa religione?"</em>
+    </p>
+    <div class="domande-cosa">
+      <span class="domanda-pill">Come vive?</span>
+      <span class="domanda-pill">Che cosa custodisce?</span>
+      <span class="domanda-pill">Che cosa chiede al corpo?</span>
+      <span class="domanda-pill">Che cosa mangia o non mangia?</span>
+      <span class="domanda-pill">Come prega?</span>
+      <span class="domanda-pill">Chi include?</span>
+      <span class="domanda-pill">Chi esclude?</span>
+      <span class="domanda-pill">Che libertà lascia?</span>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Una religione vive in tanti modi</p>
+      <div class="modi-grid">
+        <div class="modo-card">
+          <span class="modo-icona" aria-hidden="true">
+            🙏
+          </span>{" "}
+          <strong class="modo-titolo">Nei riti</strong>
+          <p class="modo-testo">
+            Un rito dà forma a ciò che da solo sarebbe difficile dire. Nascere, diventare grandi, chiedere perdono,
+            fare festa, ricordare i morti, mangiare insieme.
+          </p>
+        </div>
+        <div class="modo-card">
+          <span class="modo-icona" aria-hidden="true">
+            🤲
+          </span>{" "}
+          <strong class="modo-titolo">Nel corpo</strong>
+          <p class="modo-testo">
+            Il corpo si inginocchia, digiuna, si lava, si copre, cammina, danza, si ferma. Una religione passa
+            anche da come il corpo sta nel mondo.
+          </p>
+        </div>
+        <div class="modo-card">
+          <span class="modo-icona" aria-hidden="true">
+            🍞
+          </span>{" "}
+          <strong class="modo-titolo">Nel cibo</strong>
+          <p class="modo-testo">
+            A tavola non mangiamo solo cibo. Mangiamo famiglia, regole, festa, memoria, appartenenza, identità. Il
+            digiuno, il divieto, la condivisione dicono chi siamo.
+          </p>
+        </div>
+        <div class="modo-card">
+          <span class="modo-icona" aria-hidden="true">
+            💬
+          </span>{" "}
+          <strong class="modo-titolo">Nella preghiera</strong>
+          <p class="modo-testo">
+            Pregare può essere parola, ma anche silenzio, canto, respiro, richiesta, ringraziamento, attesa. Quando
+            un gesto diventa davvero preghiera?
+          </p>
+        </div>
+        <div class="modo-card">
+          <span class="modo-icona" aria-hidden="true">
+            ↔️
+          </span>{" "}
+          <strong class="modo-titolo">Nelle differenze</strong>
+          <p class="modo-testo">
+            Le religioni possono dividere. Ma possono anche insegnare a guardare meglio. Una differenza può
+            diventare muro — oppure domanda.
+          </p>
+        </div>
+        <div class="modo-card">
+          <span class="modo-icona" aria-hidden="true">
+            🚪
+          </span>{" "}
+          <strong class="modo-titolo">Nella libertà</strong>
+          <p class="modo-testo">
+            Libertà religiosa non significa solo poter dire: &quot;Io credo&quot;. Significa anche cercare,
+            cambiare, tacere, fare domande, non essere ridotti alla religione della propria famiglia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell" id="scelta">
+    <p class="label-kicker">Da dove entreresti?</p>
+    <p class="interact-prompt">Quale aspetto ti sembra più interessante per capire una religione?</p>
+    <div class="scelte-wrap" id="scelte-wrap" role="group" aria-label="Scegli">
+      <button class="scelta-btn" data-scelta="Riti" type="button" aria-pressed="false">
+        Riti
+      </button>
+      <button class="scelta-btn" data-scelta="Corpo" type="button" aria-pressed="false">
+        Corpo
+      </button>
+      <button class="scelta-btn" data-scelta="Cibo" type="button" aria-pressed="false">
+        Cibo
+      </button>
+      <button class="scelta-btn" data-scelta="Preghiera" type="button" aria-pressed="false">
+        Preghiera
+      </button>
+      <button class="scelta-btn" data-scelta="Film e storie" type="button" aria-pressed="false">
+        Film e storie
+      </button>
+      <button class="scelta-btn" data-scelta="Libertà religiosa" type="button" aria-pressed="false">
+        Libertà religiosa
+      </button>
+      <button class="scelta-btn" data-scelta="Fratture e cambiamenti" type="button" aria-pressed="false">
+        Fratture e cambiamenti
+      </button>
+      <button class="scelta-btn" data-scelta="Donne e religioni" type="button" aria-pressed="false">
+        Donne e religioni
+      </button>
+    </div>
+    <div id="interact-form" class="interact-form" hidden>
+      <p class="scelta-corrente">
+        Hai scelto: <strong id="scelta-label"></strong>
+      </p>
+      <label for="perche-input" class="perche-label">
+        Perché?
+      </label>
+      <input
+        id="perche-input"
+        type="text"
+        maxlength="140"
+        placeholder="in poche parole…"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button id="traccia-btn" type="button">
+        Mostra la mia scelta
+      </button>
+    </div>
+    <div id="traccia-output" class="traccia-output" hidden aria-live="polite">
+      <p id="traccia-testo"></p>
+    </div>
+    <p class="privacy-note">
+      Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+    </p>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Da qui partono otto strade</p>
+    <div class="porte-grid">
+      <a class="porta" href="/religioni/riti/">
+        {" "}
+        <span class="porta-kicker">Laboratorio</span>
+        <h2 class="porta-titolo">Riti</h2>
+        <p class="porta-testo">I gesti che trasformano un momento qualunque in un passaggio importante.</p>
+      </a>
+      <a class="porta" href="/religioni/corpo/">
+        {" "}
+        <span class="porta-kicker">Esperienza</span>
+        <h2 class="porta-titolo">Corpo</h2>
+        <p class="porta-testo">
+          Come le religioni abitano il corpo: gesti, posture, digiuni, abiti, silenzi, cammini.
+        </p>
+      </a>
+      <a class="porta" href="/religioni/cibo/">
+        {" "}
+        <span class="porta-kicker">Tavola</span>
+        <h2 class="porta-titolo">Cibo</h2>
+        <p class="porta-testo">
+          Puro e impuro, digiuno e festa, divieti e condivisione: la religione passa anche dalla tavola.
+        </p>
+      </a>
+      <a class="porta" href="/religioni/preghiera/">
+        {" "}
+        <span class="porta-kicker">Ascolto</span>
+        <h2 class="porta-titolo">Preghiera</h2>
+        <p class="porta-testo">
+          Parola, silenzio, canto, richiesta, gratitudine: tanti modi per dare forma a un bisogno.
+        </p>
+      </a>
+      <a class="porta" href="/religioni/abe-dividere-unire/">
+        {" "}
+        <span class="porta-kicker">Film</span>
+        <h2 class="porta-titolo">Abe: dividere e unire</h2>
+        <p class="porta-testo">
+          Un film per guardare da vicino famiglia, cibo, appartenenza, conflitto e possibilità di incontro.
+        </p>
+      </a>
+      <a class="porta" href="/religioni/liberta-religiosa-pluralismo/">
+        {" "}
+        <span class="porta-kicker">Mappa</span>
+        <h2 class="porta-titolo">Libertà religiosa e pluralismo</h2>
+        <p class="porta-testo">
+          Credere, non credere, cambiare, convivere: la libertà religiosa non è uno slogan semplice.
+        </p>
+      </a>
+      <a class="porta" href="/religioni/fratture-generative/">
+        {" "}
+        <span class="porta-kicker">Timeline</span>
+        <h2 class="porta-titolo">Fratture generative</h2>
+        <p class="porta-testo">
+          Quando una religione si spezza, può nascere qualcosa di nuovo: conflitto, riforma, identità, futuro.
+        </p>
+      </a>
+      <a class="porta" href="/religioni/donne-religioni/">
+        {" "}
+        <span class="porta-kicker">Frontiera</span>
+        <h2 class="porta-titolo">Donne e religioni</h2>
+        <p class="porta-testo">
+          Corpo, voce, autorità, esclusione, forza, cambiamento: domande difficili che meritano risposta vera.
+        </p>
+      </a>
+    </div>
+  </section>
+  <script is:inline type="module">
+    const a = document.getElementById("scelte-wrap"),
+      r = document.getElementById("interact-form"),
+      s = document.getElementById("scelta-label"),
+      l = document.getElementById("perche-input"),
+      i = document.getElementById("traccia-btn"),
+      n = document.getElementById("traccia-output"),
+      o = document.getElementById("traccia-testo");
+    let t = "";
+    a?.querySelectorAll(".scelta-btn").forEach((e) => {
+      e.addEventListener("click", () => {
+        (a.querySelectorAll(".scelta-btn").forEach((c) => {
+          (c.classList.remove("scelta-btn--on"), c.setAttribute("aria-pressed", "false"));
+        }),
+          e.classList.add("scelta-btn--on"),
+          e.setAttribute("aria-pressed", "true"),
+          (t = e.dataset.scelta || ""),
+          s && (s.textContent = t),
+          (r.hidden = !1),
+          (n.hidden = !0),
+          r.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    i?.addEventListener("click", () => {
+      if (!t) return;
+      const e = l?.value.trim(),
+        c = e ? `Io entrerei da ${t}, perché ${e}.` : `Io entrerei da ${t}.`;
+      (o && (o.textContent = c), (n.hidden = !1), n.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    l?.addEventListener("keydown", (e) => {
+      e.key === "Enter" && i?.click();
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+  }
+  .hero-inner {
+    max-width: 680px;
+  }
+  .hero-simboli {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin-bottom: 2.5rem;
+    font-size: clamp(1.2rem, 3.5vw, 1.75rem);
+    opacity: 0.2;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(2.4rem, 7vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.05;
+    margin: 0 0 1rem;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.8vw, 1.45rem);
+    font-style: italic;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .band {
+    background: #f6eddb06;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 2rem;
+  }
+  .intro-blocco {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 600px;
+  }
+  .intro-blocco > p {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+  }
+  .sta-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .sta-lista span {
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.5;
+    padding-left: 0.9rem;
+    border-left: 1px solid var(--line);
+  }
+  .intro-fine {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin: 0;
+  }
+  .domanda-section {
+    background: #f6eddb05;
+    padding: 5rem 0;
+  }
+  .domanda-grande {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 4.5vw, 2.6rem);
+    font-weight: 500;
+    line-height: 1.25;
+    margin: 0 0 1.75rem;
+    max-width: 680px;
+  }
+  .frasi-rischio {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .frase-pill {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-style: italic;
+    padding: 0.3rem 0.75rem;
+    opacity: 0.7;
+  }
+  .domanda-nota {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin: 0 0 1.25rem;
+    max-width: 580px;
+  }
+  .domanda-enfasi {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-style: italic;
+    border-left: 2px solid var(--accent);
+    padding-left: 1rem;
+    margin: 0;
+  }
+  .due-col {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.75rem;
+  }
+  .col-lato {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .col-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .col-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .col-lista span {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.5;
+    padding-left: 0.8rem;
+    border-left: 1px solid var(--line);
+  }
+  .nonostante {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0 0 1.1rem;
+  }
+  .nonostante em {
+    color: var(--cream);
+    font-style: italic;
+  }
+  .domande-cosa {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .domanda-pill {
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    font-size: 0.82rem;
+    padding: 0.3rem 0.8rem;
+  }
+  .modi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  .modo-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.4rem;
+    display: grid;
+    gap: 0.6rem;
+    transition: border-color 0.2s;
+  }
+  .modo-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .modo-icona {
+    font-size: 1.4rem;
+    line-height: 1;
+  }
+  .modo-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  .modo-testo {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.35rem);
+    margin: 0 0 1.5rem;
+  }
+  .scelte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1.75rem;
+  }
+  .scelta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.88rem;
+    padding: 0.4rem 1rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+  }
+  .scelta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .scelta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-corrente {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-corrente strong {
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  #perche-input {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    padding: 0.7rem 1rem;
+    width: 100%;
+    max-width: 460px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #perche-input:focus {
+    border-color: var(--accent);
+  }
+  #perche-input::placeholder {
+    color: var(--muted);
+    opacity: 0.5;
+  }
+  #traccia-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #traccia-btn:hover {
+    opacity: 0.85;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    line-height: 1.55;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .porte-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.1rem;
+  }
+  .porta {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    display: block;
+    padding: 1.6rem;
+    text-decoration: none;
+    transition: border-color 0.2s;
+  }
+  .porta:hover {
+    border-color: var(--accent);
+  }
+  .porta-kicker {
+    display: block;
+    color: var(--accent);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+  .porta-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin: 0 0 0.5rem;
+  }
+  .porta-testo {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    #perche-input {
+      max-width: 100%;
+    }
+    #traccia-btn {
+      width: 100%;
+      justify-self: stretch;
+      text-align: center;
+    }
+  }
+</style>

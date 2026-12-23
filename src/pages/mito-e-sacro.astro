@@ -1,26 +1,300 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import PageHero from "../components/PageHero.astro";
-import StudyBlocks from "../components/StudyBlocks.astro";
-import SubpageNav from "../components/SubpageNav.astro";
-import { publicPages } from "../data/site";
-
-const page = publicPages.mito;
+const title = "Mito e sacro | DIO. UNA DOMANDA";
+const description =
+  "Un percorso su miti, origini, simboli e sacro: quando la spiegazione non basta, che cosa raccontiamo?";
 ---
 
-<BaseLayout title={page.eyebrow} description={page.intro}>
-  <PageHero eyebrow={page.eyebrow} title={page.title} intro={page.intro} />
+<BaseLayout {title} {description}>
+  <section class="hero">
+    <p class="eyebrow">Mito e sacro</p>
+    <h1>
+      Quando la spiegazione
+      <br />
+      non basta
+    </h1>
+    <p class="hero-lead">
+      Non tutto si capisce con una spiegazione.
+      <br />
+      Ci sono domande che non chiedono solo "com'è successo?"
+    </p>
+  </section>
   <section class="section shell">
-    <StudyBlocks guide={page.guide} forYou={page.forYou} inClass={page.inClass} symbol={page.symbol} crosses={page.crosses} activities={page.activities} cards={page.cards} archive={page.archive} />
-    <div class="question-list question-list--voice">
-      {page.questions.map((question) => <article>{question}</article>)}
+    <div class="testo-evocativo">
+      <p>
+        Chiedono anche:
+        <br />
+        "Che senso ha?"
+        <br />
+        "Da dove veniamo?"
+        <br />
+        "Perché il mondo conta?"
+        <br />
+        "Che posto ho io dentro tutto questo?"
+      </p>
+      <p>Per questo nascono i miti.</p>
+      <p class="enfasi">
+        Il mito non è una favola stupida.
+        <br />
+        Non è un video dell'origine.
+        <br />
+        Non racconta semplicemente "com'è andata".
+      </p>
+      <p>Il mito prova a dire ciò che una spiegazione normale non riesce a tenere.</p>
     </div>
   </section>
-
-  <SubpageNav pages={[
-    { href: "/mito-e-sacro/racconti-origine/", title: "Racconti delle origini", kicker: "Racconto" },
-    { href: "/mito-e-sacro/sacro-profano/", title: "Sacro e profano", kicker: "Laboratorio" },
-    { href: "/mito-e-sacro/religioni-nuovissime/", title: "Religioni nuovissime", kicker: "Gioco" },
-    { href: "/mito-e-sacro/torneo-senso-religioso/", title: "Torneo del senso religioso", kicker: "Laboratorio" },
-  ]} />
+  <section class="section domanda-section">
+    <div class="shell">
+      <p class="domanda-grande">
+        Che cosa prova a dire un racconto
+        <br />
+        quando la spiegazione non basta?
+      </p>
+      <p class="domanda-sviluppo">
+        Un mito può parlare di cielo, fuoco, abisso, acqua, parola, lotta, nascita, caos.
+        <br />
+        Ma in fondo parla sempre anche di noi.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="sacro-blocco">
+      <p class="sacro-intro">
+        Di come immaginiamo l'inizio.
+        <br />
+        Di che cosa ci fa paura.
+        <br />
+        Di che cosa consideriamo sacro.
+        <br />
+        Di ciò che non vogliamo venga toccato, deriso, rovinato, trattato come una cosa qualunque.
+      </p>
+      <p class="sacro-titolo">Perché il sacro non sta solo nei templi.</p>
+      <div class="sacro-lista">
+        <span>A volte è un luogo.</span> <span>A volte è un gesto.</span> <span>A volte è una parola.</span>{" "}
+        <span>A volte è una memoria.</span> <span>A volte è una persona.</span>{" "}
+        <span>A volte è qualcosa che nessuno deve calpestare.</span>
+      </div>
+    </div>
+  </section>
+  <section class="section domanda-te-section">
+    <div class="shell">
+      <p class="domanda-te">Che cosa, per te, è quasi intoccabile?</p>
+      <p class="domanda-te-sub">
+        Non perché sia "magico".
+        <br />
+        Ma perché se qualcuno lo rovina, senti che non sta rovinando solo una cosa.
+        <br />
+        Sta toccando qualcosa che vale.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Da qui partono quattro strade</p>
+    <div class="card-grid">
+      <a class="porta" href="/mito-e-sacro/racconti-origine/">
+        <h2>Racconti delle origini</h2>
+        <p>I miti di origine non spiegano solo come nasce il mondo. Provano a dire perché il mondo ha senso.</p>
+      </a>{" "}
+      <a class="porta" href="/mito-e-sacro/sacro-profano/">
+        <h2>Sacro e profano</h2>
+        <p>
+          Che cosa rende qualcosa sacro? Qui si prova a capire dove passa il confine tra una cosa qualunque e
+          qualcosa che non vogliamo venga profanato.
+        </p>
+      </a>{" "}
+      <a class="porta" href="/mito-e-sacro/religioni-nuovissime/">
+        <h2>Religioni nuovissime</h2>
+        <p>
+          Se oggi nascesse una nuova religione, che cosa adorerebbe? Qui si gioca seriamente con i nuovi "sacri"
+          del nostro tempo.
+        </p>
+      </a>{" "}
+      <a class="porta" href="/mito-e-sacro/torneo-senso-religioso/">
+        <h2>Torneo del senso religioso</h2>
+        <p>Che cosa vince quando cerchiamo senso? Le parole del religioso entrano in gioco e si sfidano.</p>
+      </a>
+    </div>
+  </section>
 </BaseLayout>
+
+<style>
+  .hero {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 8rem 1.5rem 5rem;
+    text-align: center;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1.25rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(2.4rem, 7vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.05;
+    margin: 0 0 1.5rem;
+  }
+  .hero-lead {
+    color: var(--muted);
+    font-size: 1.1rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .section {
+    padding: 4rem 0;
+  }
+  .shell {
+    max-width: 760px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 2rem;
+  }
+  .testo-evocativo {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 580px;
+  }
+  .testo-evocativo p {
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin: 0;
+  }
+  .enfasi {
+    color: var(--cream) !important;
+    font-family: var(--font-display);
+    font-size: 1.1rem !important;
+    border-left: 2px solid var(--accent);
+    padding-left: 1.1rem;
+  }
+  .domanda-section {
+    background: #f6eddb06;
+    padding: 5rem 0;
+  }
+  .domanda-section .shell {
+    text-align: center;
+  }
+  .domanda-grande {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 4vw, 2.4rem);
+    font-weight: 500;
+    line-height: 1.35;
+    margin: 0 0 1.5rem;
+  }
+  .domanda-sviluppo {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.75;
+    margin: 0;
+  }
+  .sacro-blocco {
+    display: grid;
+    gap: 2rem;
+    max-width: 620px;
+  }
+  .sacro-intro {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.85;
+    margin: 0;
+  }
+  .sacro-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 3vw, 1.65rem);
+    font-weight: 500;
+    margin: 0;
+  }
+  .sacro-lista {
+    display: grid;
+    gap: 0.55rem;
+  }
+  .sacro-lista span {
+    color: var(--muted);
+    font-size: 0.98rem;
+    line-height: 1.5;
+    padding-left: 1rem;
+    border-left: 1px solid var(--line);
+  }
+  .domanda-te-section {
+    background: #f6eddb06;
+    padding: 5rem 0;
+  }
+  .domanda-te-section .shell {
+    text-align: center;
+  }
+  .domanda-te {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 4vw, 2.2rem);
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 0 0 1.25rem;
+  }
+  .domanda-te-sub {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+  }
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.1rem;
+    max-width: 1100px;
+  }
+  .porta {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    display: block;
+    padding: 1.75rem;
+    text-decoration: none;
+    transition: border-color 0.2s;
+  }
+  .porta:hover {
+    border-color: var(--accent);
+  }
+  .porta .eyebrow {
+    margin-bottom: 0.6rem;
+  }
+  .porta h2 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 500;
+    margin: 0 0 0.65rem;
+  }
+  .porta p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+  @media (max-width: 640px) {
+    .hero {
+      padding: 6rem 1.1rem 3.5rem;
+    }
+    .section {
+      padding: 3rem 0;
+    }
+    .domanda-section,
+    .domanda-te-section {
+      padding: 3.5rem 0;
+    }
+  }
+</style>

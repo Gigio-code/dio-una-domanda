@@ -1,20 +1,19 @@
 ---
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import { site } from "../data/site";
 import "../styles/global.css";
-import "../styles/revision.css";
-import "../styles/fixes.css";
+import "../styles/lettura.css";
 
-const {
-  title = site.title,
-  description = site.description,
-  ogImage = "/og-image.png",
-} = Astro.props;
+interface Props {
+  title: string;
+  description: string;
+  careNote?: boolean;
+}
 
-const pageTitle = title === site.title ? site.title : `${title} | ${site.title}`;
-const siteUrl = "https://gigio-code.github.io";
+const { title: pageTitle, description } = Astro.props;
+const siteUrl = Astro.site!.origin;
 const canonicalURL = new URL(Astro.url.pathname, siteUrl);
+const ogImage = "/og-image.png";
 ---
 
 <!doctype html>
@@ -33,7 +32,7 @@ const canonicalURL = new URL(Astro.url.pathname, siteUrl);
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:site_name" content={site.title} />
+    <meta property="og:site_name" content="DIO. UNA DOMANDA" />
     <meta property="og:image" content={`${siteUrl}${ogImage}`} />
     <meta property="og:image:alt" content={description} />
     <meta property="og:locale" content="it_IT" />
@@ -45,10 +44,18 @@ const canonicalURL = new URL(Astro.url.pathname, siteUrl);
     <meta name="twitter:image" content={`${siteUrl}${ogImage}`} />
   </head>
   <body>
-    <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+    <a class="skip-link" href="#contenuto">
+      Salta al contenuto
+    </a>
     <Header />
     <main id="contenuto">
       <slot />
+      {Astro.props.careNote && (
+        <aside class="shell care-note">
+          Puoi lasciare una domanda senza risposta. Se qualcosa ti pesa, parlane con una persona adulta di cui ti
+          fidi.
+        </aside>
+      )}
     </main>
     <Footer />
   </body>

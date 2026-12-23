@@ -1,0 +1,22 @@
+<script is:inline>
+  (function mountGigio() {
+    if (typeof document == "undefined" || document.getElementById("retell-widget")) return;
+    try {
+      localStorage.removeItem("LS_CHAT_HISTORY");
+      localStorage.removeItem("LS_CHAT_LIST");
+      localStorage.removeItem("LS_CHAT_ID");
+    } catch (e) {}
+    const widget = document.createElement("script");
+    widget.id = "retell-widget";
+    widget.src = "https://dashboard.retellai.com/retell-widget-v2.js";
+    widget.type = "module";
+    widget.dataset.publicKey = "public_key_fc923b2a42c4623a158c4";
+    widget.dataset.agentId = "agent_3682fbed5fe9b7dc90cc6424f7";
+    widget.dataset.botName = "Gigio";
+    widget.dataset.title = "Gigio – la guida AI del sito";
+    widget.dataset.fabText = "Chiedi a Gigio";
+    widget.dataset.popupMessage = "Non sai da dove partire? Chiedi a Gigio.";
+    widget.dataset.showAiPopup = String(window.matchMedia("(min-width: 901px) and (hover: hover)").matches);
+    document.body.appendChild(widget);
+  })();
+</script>

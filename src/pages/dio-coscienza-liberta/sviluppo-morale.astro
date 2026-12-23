@@ -1,14 +1,589 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHero from "../../components/PageHero.astro";
-
-const title = "Sviluppo morale";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Sviluppo morale | DIO. UNA DOMANDA";
+const description = "Non basta chiedere che cosa scegli. Bisogna chiedere perché lo scegli.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Dio, coscienza e libertà" title={title} intro={description} />
+<BaseLayout {title} {description}>
+  <PageHero>
+    <p class="eyebrow">Dio, coscienza e libertà</p>
+    <h1>Sviluppo morale</h1>
+    <p class="lead">Non basta chiedere che cosa scegli. Bisogna chiedere perché lo scegli.</p>
+  </PageHero>
   <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+    <div class="sm-intro">
+      <div class="sm-perche">
+        <p>
+          Quando scegli, non conta solo <em>che cosa</em> fai. Conta anche <em>perché</em> lo fai.
+        </p>
+        <div class="sm-lista-perche">
+          <span>Per paura.</span> <span>Per abitudine.</span> <span>Per non essere escluso.</span>{" "}
+          <span>Per obbedire.</span> <span>Per rispettare una regola.</span>{" "}
+          <span>Perché hai capito che l'altro conta.</span>{" "}
+          <span>Perché vuoi diventare una persona più libera.</span>
+        </div>
+      </div>
+      <blockquote class="sm-quote">
+        La coscienza cresce quando una persona passa dalla paura alla responsabilità.
+      </blockquote>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="sm-card">
+      <h2>Non scegliamo sempre per lo stesso motivo</h2>
+      <p>
+        La coscienza morale cresce. Da bambini spesso impariamo il bene e il male attraverso premi, punizioni,
+        approvazione, paura, esempi. Poi arrivano le regole. Poi il gruppo. Poi la domanda più difficile:
+      </p>
+      <p class="sm-domanda-grande">Io che cosa ritengo giusto, anche se mi costa?</p>
+      <p>
+        Crescere moralmente non significa diventare perfetti. Significa imparare a rispondere delle proprie scelte.
+      </p>
+      <!-- Linea di crescita -->
+      <div class="sm-linea" aria-label="Linea di crescita morale">
+        <div class="sm-tappa" style="--tc: #c05252">
+          <span class="sm-tappa-label">paura</span>
+        </div>
+        <span class="sm-freccia" aria-hidden="true">
+          →
+        </span>
+        <div class="sm-tappa" style="--tc: #b07030">
+          <span class="sm-tappa-label">approvazione</span>
+        </div>
+        <span class="sm-freccia" aria-hidden="true">
+          →
+        </span>
+        <div class="sm-tappa" style="--tc: #7878b0">
+          <span class="sm-tappa-label">regola</span>
+        </div>
+        <span class="sm-freccia" aria-hidden="true">
+          →
+        </span>
+        <div class="sm-tappa" style="--tc: #5a9e5a">
+          <span class="sm-tappa-label">responsabilità</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <h2 class="sm-section-title">Alcune piste per capire</h2>
+    <div class="sm-piste">
+      <div class="sm-pista">
+        <h3>Jean Piaget, psicologo</h3>
+        <p>
+          Aiuta a capire il passaggio da una morale esterna, legata alla regola ricevuta, a una morale più
+          autonoma.
+        </p>
+        <p class="sm-domanda-inline">Obbedisco perché qualcuno lo dice o perché ne capisco il senso?</p>
+      </div>
+      <div class="sm-pista">
+        <h3>Lawrence Kohlberg, psicologo</h3>
+        <p>
+          Non tutti scelgono per lo stesso motivo: paura della punizione, bisogno di approvazione, rispetto della
+          legge, principi più grandi.
+        </p>
+        <p class="sm-domanda-inline">Scelgo per evitare conseguenze o per difendere un valore?</p>
+      </div>
+      <div class="sm-pista">
+        <h3>Carol Gilligan, psicologa</h3>
+        <p>
+          La morale non è solo giustizia astratta. È anche cura, relazione, attenzione a chi rischia di restare
+          ferito.
+        </p>
+        <p class="sm-domanda-inline">Chi sto lasciando solo con la mia scelta?</p>
+      </div>
+      <div class="sm-pista">
+        <h3>Albert Bandura, psicologo</h3>
+        <p>
+          Una persona può sapere che cosa è giusto e poi disattivare la propria coscienza: &quot;lo fanno
+          tutti&quot;, &quot;non è colpa mia&quot;, &quot;non è così grave&quot;.
+        </p>
+        <p class="sm-domanda-inline">Quale scusa uso per non sentire la coscienza?</p>
+      </div>
+      <div class="sm-pista">
+        <h3>Luigi M. Rulla, gesuita e psichiatra</h3>
+        <p>
+          Una persona può dire di scegliere il bene, ma essere spinta da paura, bisogno di approvazione, immagine
+          di sé.
+        </p>
+        <p class="sm-domanda-inline">Sono libero davvero o sto solo cercando di essere approvato?</p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="sm-card">
+      <h2>Emozioni e cervello</h2>
+      <p>
+        Le neuroscienze ci ricordano una cosa importante: non scegliamo solo con la testa. Scegliamo anche con
+        emozioni, memoria, paura, ansia, vergogna, desiderio di appartenenza.
+      </p>
+      <p>
+        Per questo film come <em>Inside Out</em> e <em>Inside Out 2</em> possono aiutare. Mostrano che dentro una
+        scelta non c'è solo ragionamento. Ci sono emozioni che spingono, bloccano, confondono, proteggono.
+      </p>
+      <p class="sm-nota">
+        La coscienza cresce quando impariamo a riconoscere queste spinte senza esserne schiavi.
+      </p>
+      <p class="sm-domanda-inline">Quale emozione guida più spesso le tue scelte?</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="sm-caso">
+      <p class="sm-caso-label">Caso</p>
+      <h2>Luca e la squadra</h2>
+      <p>
+        Luca gioca in una squadra. Un nuovo compagno non è bravo come gli altri. Prima di una partita importante,
+        il gruppo decide di escluderlo per avere più possibilità di vincere.
+      </p>
+      <p>Luca capisce che non è giusto. Ma se si oppone, rischia di essere preso in giro e isolato.</p>
+      <p class="sm-caso-domanda">Che cosa dovrebbe fare?</p>
+    </div>
+  </section>
+  <section class="section shell" id="blocco1">
+    <div class="sm-blocco">
+      <h2>Perché scegli?</h2>
+      <p class="sm-prompt">
+        Luca deve decidere se difendere il compagno escluso o restare zitto per non perdere il gruppo.
+      </p>
+      <p class="sm-sub-label">Secondo te Luca dovrebbe...</p>
+      <div class="sm-chip-wrap" role="group" aria-label="Scelte di Luca">
+        <button class="sm-chip" aria-pressed="false">
+          difendere il compagno
+        </button>
+        <button class="sm-chip" aria-pressed="false">
+          restare zitto
+        </button>
+        <button class="sm-chip" aria-pressed="false">
+          cercare una mediazione
+        </button>
+        <button class="sm-chip" aria-pressed="false">
+          parlare prima con il capitano
+        </button>
+        <button class="sm-chip" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <p class="sm-sub-label">Perché?</p>
+      <div class="sm-chip-wrap" role="group" aria-label="Motivi" id="chip-motivi">
+        <button class="sm-chip sm-chip--m" aria-pressed="false">
+          per evitare punizioni
+        </button>
+        <button class="sm-chip sm-chip--m" aria-pressed="false">
+          per non essere escluso
+        </button>
+        <button class="sm-chip sm-chip--m" aria-pressed="false">
+          per rispettare il gruppo
+        </button>
+        <button class="sm-chip sm-chip--m" aria-pressed="false">
+          per rispettare una regola
+        </button>
+        <button class="sm-chip sm-chip--m" aria-pressed="false">
+          per proteggere chi è fragile
+        </button>
+        <button class="sm-chip sm-chip--m" aria-pressed="false">
+          per difendere la dignità
+        </button>
+        <button class="sm-chip sm-chip--m" aria-pressed="false">
+          per restare coerente con sé stesso
+        </button>
+        <button class="sm-chip sm-chip--m" aria-pressed="false">
+          perché vincere non basta
+        </button>
+        <button class="sm-chip sm-chip--m" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <label class="sm-label" for="frase1">
+        Spiega in una frase
+      </label>
+      <textarea id="frase1" class="sm-textarea" maxlength="180" placeholder="Scrivi qui..." rows="3"></textarea>
+      <p class="sm-counter" id="cnt1">
+        0 / 180
+      </p>
+      <button class="sm-btn" id="btn1">
+        Mostra la mia scelta
+      </button>
+      <div class="sm-out" id="out1" hidden>
+        <p id="out1-text"></p>
+      </div>
+      <p class="sm-privacy">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <h2 class="sm-section-title">Domande finali</h2>
+    <div class="sm-domande">
+      <p class="sm-df">Una scelta è morale solo se costa qualcosa?</p>
+      <p class="sm-df">Si può fare la cosa giusta per un motivo sbagliato?</p>
+      <p class="sm-df">Il gruppo aiuta la coscienza o la spegne?</p>
+      <p class="sm-df">Che differenza c&#39;è tra paura, regola e responsabilità?</p>
+      <p class="sm-df">Quando una persona diventa davvero libera?</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="path-grid">
+      <a class="path-card" href="/dio-coscienza-liberta/coscienza/">
+        <h3>Coscienza</h3>
+        <p class="sm-nav-desc">Dove nasce una scelta e come cresce la responsabilità.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/legge-sacra/">
+        <h3>Legge sacra</h3>
+        <p class="sm-nav-desc">Il rapporto tra regola, obbedienza e interpretazione.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/legge-sacra-potere/">
+        <h3>Legge sacra e potere</h3>
+        <p class="sm-nav-desc">Quando una legge custodisce e quando domina.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/">
+        <h3>← Dio, coscienza e libertà</h3>
+        <p class="sm-nav-desc">Torna all’inizio della sezione.</p>
+      </a>
+    </div>
+  </section>
+  <script is:inline type="module">
+    document.querySelectorAll("#blocco1 .sm-chip:not(.sm-chip--m)").forEach((e) => {
+      e.addEventListener("click", () => {
+        (e
+          .closest('[role="group"]')
+          ?.querySelectorAll(".sm-chip")
+          .forEach((t) => {
+            (t.setAttribute("aria-pressed", "false"), t.classList.remove("sm-chip--on"));
+          }),
+          e.setAttribute("aria-pressed", "true"),
+          e.classList.add("sm-chip--on"));
+      });
+    });
+    document.querySelectorAll("#chip-motivi .sm-chip").forEach((e) => {
+      e.addEventListener("click", () => {
+        (document.querySelectorAll("#chip-motivi .sm-chip").forEach((t) => {
+          (t.setAttribute("aria-pressed", "false"), t.classList.remove("sm-chip--on"));
+        }),
+          e.setAttribute("aria-pressed", "true"),
+          e.classList.add("sm-chip--on"));
+      });
+    });
+    const c = document.getElementById("frase1"),
+      r = document.getElementById("cnt1");
+    c?.addEventListener("input", () => {
+      r && (r.textContent = c.value.length + " / 180");
+    });
+    document.getElementById("btn1")?.addEventListener("click", () => {
+      const e = document.querySelector("#blocco1 .sm-chip:not(.sm-chip--m).sm-chip--on"),
+        t = document.querySelector("#chip-motivi .sm-chip--on"),
+        o = c?.value.trim() ?? "";
+      if (!e || !t || !o) return;
+      const s = document.getElementById("out1"),
+        i = document.getElementById("out1-text");
+      s &&
+        i &&
+        ((i.textContent = `Io sceglierei di ${e.textContent?.trim()}, perché ${t.textContent?.trim()}. ${o}`),
+        s.removeAttribute("hidden"));
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .sm-intro {
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .sm-perche {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .sm-perche p {
+    color: var(--cream);
+    font-size: 1.05rem;
+    margin: 0;
+  }
+  .sm-perche em {
+    color: var(--accent);
+    font-style: normal;
+    font-weight: 600;
+  }
+  .sm-lista-perche {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding-left: 1.25rem;
+    border-left: 2px solid var(--line);
+  }
+  .sm-lista-perche span {
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-style: italic;
+  }
+  .sm-quote {
+    border-left: 3px solid var(--accent);
+    padding: 1rem 1.5rem;
+    font-style: italic;
+    color: var(--muted);
+    background: var(--bg-soft);
+    border-radius: 0 4px 4px 0;
+    margin: 0;
+  }
+  .sm-card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 2rem;
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .sm-card h2 {
+    color: var(--accent);
+    margin: 0;
+    font-size: 1.4rem;
+  }
+  .sm-card p {
+    color: var(--cream);
+    margin: 0;
+  }
+  .sm-nota {
+    font-style: italic;
+    color: var(--muted);
+  }
+  .sm-domanda-grande {
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-weight: 500;
+    font-style: italic;
+    margin: 0;
+  }
+  .sm-domanda-inline {
+    color: var(--accent);
+    font-style: italic;
+    border-top: 1px solid var(--line);
+    padding-top: 0.9rem;
+    margin: 0;
+  }
+  .sm-linea {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    padding: 1rem 0 0;
+    border-top: 1px solid var(--line);
+  }
+  .sm-tappa {
+    border: 1px solid var(--tc, var(--line));
+    border-radius: 2rem;
+    padding: 0.35rem 0.9rem;
+    background: color-mix(in srgb, var(--tc, var(--accent)) 12%, transparent);
+  }
+  .sm-tappa-label {
+    color: var(--tc, var(--cream));
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  .sm-freccia {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .sm-section-title {
+    font-size: 1.4rem;
+    color: var(--accent);
+    margin: 0 0 1.25rem;
+  }
+  .sm-piste {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.1rem;
+  }
+  .sm-pista {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .sm-pista h3 {
+    font-size: 0.85rem;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 0;
+  }
+  .sm-pista p {
+    color: var(--cream);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .sm-caso {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+    padding: 1.75rem;
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .sm-caso-label {
+    font-size: 0.78rem;
+    color: var(--accent);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 0;
+  }
+  .sm-caso h2 {
+    color: var(--cream);
+    font-size: 1.2rem;
+    margin: 0;
+  }
+  .sm-caso p {
+    color: var(--cream);
+    font-size: 0.97rem;
+    margin: 0;
+  }
+  .sm-caso-domanda {
+    color: var(--accent);
+    font-weight: 700;
+    font-style: italic;
+    margin-top: 0.3rem !important;
+  }
+  .sm-blocco {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 2rem;
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .sm-blocco h2 {
+    color: var(--accent);
+    margin: 0;
+    font-size: 1.3rem;
+  }
+  .sm-prompt {
+    color: var(--muted);
+    margin: 0;
+  }
+  .sm-sub-label {
+    font-size: 0.88rem;
+    color: var(--cream);
+    font-weight: 600;
+    margin: 0.3rem 0 0;
+  }
+  .sm-chip-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .sm-chip {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 2rem;
+    color: var(--cream);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    padding: 0.4rem 1rem;
+    transition:
+      border-color 0.15s,
+      color 0.15s,
+      background 0.15s;
+  }
+  .sm-chip:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .sm-chip--on {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #171412;
+    font-weight: 600;
+  }
+  .sm-label {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .sm-textarea {
+    width: 100%;
+    background: #17141299;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+    resize: vertical;
+    box-sizing: border-box;
+  }
+  .sm-counter {
+    font-size: 0.75rem;
+    color: var(--muted);
+    text-align: right;
+    margin: -0.4rem 0 0;
+  }
+  .sm-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 4px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 700;
+    padding: 0.65rem 1.5rem;
+    align-self: flex-start;
+  }
+  .sm-btn:hover {
+    opacity: 0.88;
+  }
+  .sm-out {
+    background: #17141299;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+  }
+  .sm-out p {
+    color: var(--cream);
+    font-style: italic;
+    margin: 0;
+  }
+  .sm-privacy {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  .sm-domande {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  .sm-df {
+    color: var(--cream);
+    font-size: 1rem;
+    border-left: 2px solid var(--accent);
+    padding: 0.65rem 1rem;
+    background: var(--bg-soft);
+    margin: 0;
+  }
+  .sm-nav-desc {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0.4rem 0 0;
+  }
+</style>

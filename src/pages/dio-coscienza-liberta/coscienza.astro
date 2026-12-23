@@ -1,14 +1,959 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHero from "../../components/PageHero.astro";
-
-const title = "Coscienza";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Coscienza | DIO. UNA DOMANDA";
+const description =
+  "La coscienza comincia quando non posso più dire: non c'entro. Un percorso tra scelta, responsabilità e libertà.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Dio, coscienza e libertà" title={title} intro={description} />
+<BaseLayout {title} {description}>
+  <PageHero>
+    <p class="eyebrow">Dio, coscienza e libertà</p>
+    <h1>Coscienza</h1>
+    <p class="lead">La coscienza comincia quando non posso più dire: non c&#39;entro.</p>
+  </PageHero>
   <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+    <div class="co-intro">
+      <div class="co-voci">
+        <p>La coscienza non è una cosa sola.</p>
+        <div class="co-lista-voci">
+          La coscienza può essere una voce, un allarme, una luce. O una domanda che non ti lascia in pace.
+        </div>
+        <p class="co-em">
+          La coscienza comincia quando non posso più dire: <em>"non c'entro".</em>
+        </p>
+        <p>
+          Quando capisco che quello che faccio ha un peso. Su di me. Sugli altri. Sul mondo. Su ciò che sto
+          diventando.
+        </p>
+      </div>
+      <blockquote class="co-quote">Non sempre la coscienza grida. A volte illumina piano.</blockquote>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="co-card">
+      <h2>Che cos'è la coscienza?</h2>
+      <p>La coscienza è il luogo interiore in cui una persona si accorge.</p>
+      <ul class="co-list">
+        <li>Si accorge di sé.</li>
+        <li>Si accorge degli altri.</li>
+        <li>Si accorge del bene e del male.</li>
+        <li>Si accorge delle conseguenze.</li>
+        <li>Si accorge che una scelta non è mai solo un gesto.</li>
+      </ul>
+      <p>
+        Non è semplicemente paura di essere puniti. Non è solo obbedienza. Non è solo senso di colpa. Non è solo
+        "quello che mi hanno insegnato".
+      </p>
+      <p class="co-nota">La coscienza è più profonda.</p>
+      <div class="co-domande-chiede">
+        <p class="co-chiede-intro">È la capacità di fermarsi e chiedere:</p>
+        <div class="co-chiede-lista">
+          <span>che cosa sto facendo?</span> <span>perché lo sto facendo?</span> <span>chi sto ferendo?</span>{" "}
+          <span>chi sto proteggendo?</span> <span>che persona sto diventando?</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="co-card">
+      <h2>Non è solo una voce</h2>
+      <p>
+        Spesso diciamo: <em>"ascolta la tua coscienza".</em> Ma la coscienza non parla sempre in modo chiaro.
+      </p>
+      <div class="co-grid-modi">
+        <div class="co-modo">A volte avvisa.</div>
+        <div class="co-modo">A volte disturba.</div>
+        <div class="co-modo">A volte illumina.</div>
+        <div class="co-modo">A volte confonde.</div>
+        <div class="co-modo">A volte ingigantisce.</div>
+        <div class="co-modo">A volte protegge.</div>
+        <div class="co-modo">A volte chiede tempo.</div>
+        <div class="co-modo co-modo--wide">A volte arriva dopo, quando ormai abbiamo già scelto.</div>
+      </div>
+      <p>Per questo la coscienza va educata. Non basta averla. Bisogna imparare ad ascoltarla.</p>
+      <p class="co-domanda-inline">La tua coscienza ti parla di più prima o dopo una scelta?</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="co-card">
+      <h2>Quando nasce una scelta</h2>
+      <p>Una scelta vera nasce quando non vai più in automatico.</p>
+      <ul class="co-list co-list--scelta">
+        <li>Quando potresti fare una cosa, ma ti chiedi se è giusta.</li>
+        <li>Quando potresti tacere, ma senti che dovresti parlare.</li>
+        <li>Quando potresti seguire il gruppo, ma qualcosa dentro resiste.</li>
+        <li>Quando potresti obbedire, ma ti chiedi se quella regola custodisce davvero la vita.</li>
+        <li>
+          Quando potresti scegliere per comodità, ma capisci che c'è qualcuno che pagherà il prezzo della tua
+          scelta.
+        </li>
+      </ul>
+      <p class="co-nota">La coscienza non elimina la fatica. La rende visibile.</p>
+      <p class="co-domanda-inline">Una scelta è davvero tua se non l'hai mai interrogata?</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <h2 class="co-section-title">Immagini di coscienza</h2>
+    <p class="co-section-sub">Alcune voci anonime e rielaborate di studenti.</p>
+    <div class="co-gallery">
+      <details class="co-img-card">
+        <summary>
+          <span class="co-simbolo" aria-hidden="true">
+            !
+          </span>{" "}
+          Allarme
+        </summary>
+        <p>
+          Una coscienza può essere come un allarme rosso. Si accende quando una nostra azione rischia di non essere
+          giusta verso gli altri. Non decide al posto nostro. Ma ci sveglia.
+        </p>
+        <p class="co-domanda-inline">Che cosa ti sveglia quando stai per fare qualcosa di ingiusto?</p>
+      </details>
+      <details class="co-img-card">
+        <summary>
+          <span class="co-simbolo" aria-hidden="true">
+            ∿
+          </span>{" "}
+          Tornado
+        </summary>
+        <p>
+          Una coscienza può essere come un tornado. A volte prende una cosa piccola e la fa diventare enorme. Può
+          esagerare. Ma può anche ricordarci che nessun gesto è del tutto neutro.
+        </p>
+        <p class="co-domanda-inline">La coscienza a volte ingigantisce o aiuta a vedere meglio?</p>
+      </details>
+      <details class="co-img-card">
+        <summary>
+          <span class="co-simbolo" aria-hidden="true">
+            ▣
+          </span>{" "}
+          Leone in gabbia
+        </summary>
+        <p>
+          Una coscienza può essere come un leone chiuso in gabbia. Vuole uscire. Vuole guidare. Ma a volte non la
+          ascoltiamo e scegliamo di pancia.
+        </p>
+        <p class="co-domanda-inline">Che cosa succede quando tieni in gabbia ciò che sai essere giusto?</p>
+      </details>
+      <details class="co-img-card">
+        <summary>
+          <span class="co-simbolo" aria-hidden="true">
+            ✦
+          </span>{" "}
+          Luce nel buio
+        </summary>
+        <p>
+          Una coscienza può essere come una luce. Non cancella il buio. Ma permette di vedere. Illumina parti di
+          noi che altrimenti resterebbero confuse.
+        </p>
+        <p class="co-domanda-inline">Quale luce ti aiuta a capire che cosa fare?</p>
+      </details>
+      <details class="co-img-card">
+        <summary>
+          <span class="co-simbolo" aria-hidden="true">
+            ◎
+          </span>{" "}
+          Goccia
+        </summary>
+        <p>
+          Una coscienza può essere come una goccia sospesa. Dentro custodisce un piccolo mondo: pensieri, emozioni,
+          valori, paure, desideri. Da fuori sembra invisibile. Da dentro è immensa.
+        </p>
+        <p class="co-domanda-inline">Che cosa custodisce la tua coscienza che gli altri non vedono?</p>
+      </details>
+      <details class="co-img-card">
+        <summary>
+          <span class="co-simbolo" aria-hidden="true">
+            →
+          </span>{" "}
+          Cartelli stradali
+        </summary>
+        <p>
+          Una coscienza può essere come una strada piena di cartelli. Fermati. Attento. Dai precedenza. Non
+          entrare. Puoi andare. Non ti porta di peso. Ti orienta.
+        </p>
+        <p class="co-domanda-inline">Quale cartello servirebbe oggi alla tua coscienza?</p>
+      </details>
+      <details class="co-img-card">
+        <summary>
+          <span class="co-simbolo" aria-hidden="true">
+            ∞
+          </span>{" "}
+          Nodi
+        </summary>
+        <p>
+          Una coscienza può essere come corde annodate. Domande, dubbi, pensieri, paure, responsabilità. Non tutto
+          è subito chiaro. Ma anche i nodi dicono qualcosa: qui c&#39;è qualcosa da sciogliere.
+        </p>
+        <p class="co-domanda-inline">Quale nodo interiore stai provando a capire?</p>
+      </details>
+      <details class="co-img-card">
+        <summary>
+          <span class="co-simbolo" aria-hidden="true">
+            ↗
+          </span>{" "}
+          Viaggio
+        </summary>
+        <p>
+          Una coscienza può essere un viaggio solitario. Uno spazio in cui cammini tra i tuoi pensieri, cerchi
+          risposte, ti fermi, riparti. Non finisce in fretta. Forse non finisce mai.
+        </p>
+        <p class="co-domanda-inline">La tua coscienza è più una meta o un cammino?</p>
+      </details>
+      <details class="co-img-card">
+        <summary>
+          <span class="co-simbolo" aria-hidden="true">
+            ⊳
+          </span>{" "}
+          Treno
+        </summary>
+        <p>
+          Una coscienza può essere come un passeggero su un treno. Guarda dal finestrino. Vede le scelte passate,
+          il presente che corre, i binari futuri. Non guida sempre tutto. Ma osserva e capisce.
+        </p>
+        <p class="co-domanda-inline">Quando guardi la tua vita dal finestrino, che cosa vedi?</p>
+      </details>
+      <details class="co-img-card">
+        <summary>
+          <span class="co-simbolo" aria-hidden="true">
+            ♦
+          </span>{" "}
+          Albero
+        </summary>
+        <p>
+          Una coscienza può essere come un albero. Ha radici. Cresce. Porta segni. Tiene insieme esperienze,
+          emozioni, memoria, principi. Alcune luci appese ai suoi rami diventano guide.
+        </p>
+        <p class="co-domanda-inline">Quali sono le radici della tua coscienza?</p>
+      </details>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="co-duo">
+      <div class="co-duo-card">
+        <h2>Coscienza e legge</h2>
+        <div class="co-confronto">
+          <div class="co-confronto-col">
+            <p class="co-confronto-title">La legge dice:</p>
+            <ul>
+              <li>si può.</li>
+              <li>non si può.</li>
+              <li>è permesso.</li>
+              <li>è vietato.</li>
+            </ul>
+          </div>
+          <div class="co-confronto-col">
+            <p class="co-confronto-title">La coscienza chiede:</p>
+            <ul>
+              <li>è giusto?</li>
+              <li>perché lo faccio?</li>
+              <li>chi ne porta le conseguenze?</li>
+              <li>che cosa sto diventando?</li>
+            </ul>
+          </div>
+        </div>
+        <p>
+          La legge può aiutare la coscienza. Ma non può sostituirla. Una persona può rispettare una regola senza
+          essere davvero responsabile. Può anche trasgredire una regola per obbedire a qualcosa di più profondo.
+        </p>
+        <p class="co-domanda-inline">Basta rispettare una regola per avere la coscienza tranquilla?</p>
+      </div>
+      <div class="co-duo-card">
+        <h2>Coscienza e libertà</h2>
+        <p>
+          La coscienza rende la libertà più difficile. Perché ti impedisce di dire:{" "}
+          <em>"faccio quello che voglio".</em>
+        </p>
+        <p>
+          La coscienza ti ricorda che sei libero, ma non sei solo. Ogni scelta costruisce o distrugge qualcosa.
+        </p>
+        <div class="co-tensione">
+          <div class="co-tensione-item co-tensione-item--neg">La libertà senza coscienza diventa impulso.</div>
+          <div class="co-tensione-item co-tensione-item--neg">La coscienza senza libertà diventa paura.</div>
+          <div class="co-tensione-item co-tensione-item--pos">
+            La libertà vera nasce quando posso scegliere e posso rispondere della mia scelta.
+          </div>
+        </div>
+        <p class="co-domanda-inline">Essere liberi significa scegliere o rispondere di ciò che si sceglie?</p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="co-card">
+      <h2>Coscienza che cresce</h2>
+      <p>La coscienza non nasce già adulta. Cresce.</p>
+      <div class="co-crescita-grid">
+        <div class="co-crescita-item">Con gli errori.</div>
+        <div class="co-crescita-item">Con le domande.</div>
+        <div class="co-crescita-item">Con i no ricevuti.</div>
+        <div class="co-crescita-item">Con i sì scelti.</div>
+        <div class="co-crescita-item">Con le persone incontrate.</div>
+        <div class="co-crescita-item">Con le conseguenze delle azioni.</div>
+        <div class="co-crescita-item">Con il dolore provocato.</div>
+        <div class="co-crescita-item">Con il bene fatto.</div>
+        <div class="co-crescita-item">Con la capacità di chiedere scusa.</div>
+        <div class="co-crescita-item">Con il coraggio di cambiare.</div>
+      </div>
+      <p>
+        A volte la coscienza nasce quando qualcosa "non torna". A volte quando capisci che sei stato manipolato. A
+        volte quando difendi qualcuno. A volte quando ti accorgi che non vuoi più vivere in automatico.
+      </p>
+      <p class="co-domanda-inline">Quale esperienza ha fatto crescere la tua coscienza?</p>
+    </div>
+  </section>
+  <section class="section shell" id="blocco1">
+    <div class="co-blocco">
+      <h2>La mia coscienza assomiglia a...</h2>
+      <p class="co-prompt">Scegli un'immagine per la tua coscienza.</p>
+      <div class="co-chip-wrap" role="group" aria-label="Immagini">
+        <button class="co-chip" aria-pressed="false">
+          una luce
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          un allarme
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          una strada
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          un nodo
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          un treno
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          un albero
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          un leone
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          una goccia
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          un teatro
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          un vulcano
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          una candela
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          un viaggio
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          una finestra
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <label class="co-label" for="perche1">
+        Perché questa immagine rappresenta la tua coscienza?
+      </label>
+      <textarea id="perche1" class="co-textarea" maxlength="200" placeholder="Scrivi qui..." rows="3"></textarea>
+      <p class="co-counter" id="cnt1">
+        0 / 200
+      </p>
+      <button class="co-btn" id="btn1">
+        Mostra la mia immagine
+      </button>
+      <div class="co-out" id="out1" hidden>
+        <p id="out1-text"></p>
+      </div>
+      <p class="co-privacy">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell" id="blocco2">
+    <div class="co-blocco">
+      <h2>Dove nasce una scelta?</h2>
+      <p class="co-prompt">Una scelta diventa davvero mia quando...</p>
+      <div class="co-chip-wrap" role="group" aria-label="Scelte">
+        <button class="co-chip" aria-pressed="false">
+          capisco le conseguenze
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          non seguo solo il gruppo
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          ascolto la coscienza
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          riconosco chi può essere ferito
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          mi prendo responsabilità
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          so dire no
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          so chiedere scusa
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          cambio strada
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          non scelgo per paura
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <label class="co-label" for="perche2">
+        Perché?
+      </label>
+      <textarea id="perche2" class="co-textarea" maxlength="180" placeholder="Scrivi qui..." rows="3"></textarea>
+      <p class="co-counter" id="cnt2">
+        0 / 180
+      </p>
+      <button class="co-btn" id="btn2">
+        Mostra la mia scelta
+      </button>
+      <div class="co-out" id="out2" hidden>
+        <p id="out2-text"></p>
+      </div>
+      <p class="co-privacy">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell" id="blocco3">
+    <div class="co-blocco">
+      <h2>Lascia una traccia</h2>
+      <p class="co-prompt">Completa una frase.</p>
+      <div class="co-chip-wrap" role="group" aria-label="Frasi">
+        <button class="co-chip" aria-pressed="false">
+          La mia coscienza mi avvisa quando...
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          La mia coscienza assomiglia a...
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          Una scelta diventa mia quando...
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          Mi accorgo del bene quando...
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          Mi accorgo del male quando...
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          La mia coscienza cresce quando...
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          A volte non ascolto la coscienza perché...
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          Vorrei una coscienza capace di...
+        </button>
+        <button class="co-chip" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <label class="co-label" for="traccia3">
+        Completa la frase
+      </label>
+      <input id="traccia3" class="co-input" type="text" maxlength="180" placeholder="Scrivi qui..." />
+      <p class="co-counter" id="cnt3">
+        0 / 180
+      </p>
+      <button class="co-btn" id="btn3">
+        Mostra la mia traccia
+      </button>
+      <div class="co-out" id="out3" hidden>
+        <p id="out3-text"></p>
+      </div>
+      <p class="co-privacy">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <h2 class="co-section-title">Domande finali</h2>
+    <div class="co-domande">
+      <p class="co-df">La coscienza è una voce o una luce?</p>
+      <p class="co-df">È più giudice o guida?</p>
+      <p class="co-df">È più memoria o futuro?</p>
+      <p class="co-df">È più ragione o cuore?</p>
+      <p class="co-df">Si può educare la coscienza?</p>
+      <p class="co-df">Si può avere una coscienza sbagliata?</p>
+      <p class="co-df">Che differenza c&#39;è tra senso di colpa e coscienza?</p>
+      <p class="co-df">Quando la coscienza diventa libertà?</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="path-grid">
+      <a class="path-card" href="/dio-coscienza-liberta/legge-sacra/">
+        <h3>Legge sacra</h3>
+        <p class="co-nav-desc">Per capire il rapporto tra regola, obbedienza e interpretazione.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/legge-sacra-potere/">
+        <h3>Legge sacra e potere</h3>
+        <p class="co-nav-desc">Per capire quando una legge custodisce e quando domina.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/sviluppo-morale/">
+        <h3>Sviluppo morale</h3>
+        <p class="co-nav-desc">Per mettere alla prova la coscienza davanti a casi concreti.</p>
+      </a>{" "}
+      <a class="path-card" href="/dio-coscienza-liberta/">
+        <h3>← Dio, coscienza e libertà</h3>
+        <p class="co-nav-desc">Torna all’inizio della sezione.</p>
+      </a>
+    </div>
+  </section>
+  <script is:inline type="module">
+    function u(t, e, c, o, m, h, p) {
+      const i = document.getElementById(t);
+      i &&
+        (i.querySelectorAll(".co-chip").forEach((n) => {
+          n.addEventListener("click", () => {
+            (i.querySelectorAll(".co-chip").forEach((r) => {
+              (r.setAttribute("aria-pressed", "false"), r.classList.remove("co-chip--on"));
+            }),
+              n.setAttribute("aria-pressed", "true"),
+              n.classList.add("co-chip--on"));
+          });
+        }),
+        document.getElementById(e)?.addEventListener("click", () => {
+          const n = i.querySelector(".co-chip--on"),
+            l = document.getElementById(m)?.value.trim() ?? "";
+          if (!n || !l) return;
+          const s = document.getElementById(c),
+            d = document.getElementById(o);
+          s && d && ((d.textContent = p(n.textContent?.trim() ?? "", l)), s.removeAttribute("hidden"));
+        }));
+    }
+    function a(t, e) {
+      const c = document.getElementById(t),
+        o = document.getElementById(e);
+      !c ||
+        !o ||
+        c.addEventListener("input", () => {
+          o.textContent = c.value.length + " / " + (c.getAttribute("maxlength") ?? "180");
+        });
+    }
+    u(
+      "blocco1",
+      "btn1",
+      "out1",
+      "out1-text",
+      "perche1",
+      200,
+      (t, e) => `La mia coscienza assomiglia a ${t}, perché ${e}`,
+    );
+    u(
+      "blocco2",
+      "btn2",
+      "out2",
+      "out2-text",
+      "perche2",
+      180,
+      (t, e) => `Una scelta diventa mia quando ${t}, perché ${e}`,
+    );
+    u("blocco3", "btn3", "out3", "out3-text", "traccia3", 180, (t, e) => `${t} ${e}`);
+    a("perche1", "cnt1");
+    a("perche2", "cnt2");
+    a("traccia3", "cnt3");
+  </script>
 </BaseLayout>
+
+<style>
+  .co-intro {
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+  .co-voci {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .co-voci p {
+    color: var(--cream);
+    margin: 0;
+    font-size: 1.05rem;
+  }
+  .co-lista-voci {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding-left: 1.25rem;
+    border-left: 2px solid var(--line);
+  }
+  .co-lista-voci span {
+    color: var(--muted);
+    font-size: 0.98rem;
+    font-style: italic;
+  }
+  .co-em {
+    font-weight: 600;
+  }
+  .co-em em {
+    color: var(--accent);
+    font-style: normal;
+  }
+  .co-quote {
+    border-left: 3px solid var(--accent);
+    padding: 1rem 1.5rem;
+    font-style: italic;
+    color: var(--muted);
+    background: var(--bg-soft);
+    border-radius: 0 4px 4px 0;
+    margin: 0;
+  }
+  .co-card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 2rem;
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .co-card h2 {
+    color: var(--accent);
+    margin: 0;
+    font-size: 1.4rem;
+  }
+  .co-card p {
+    color: var(--cream);
+    margin: 0;
+  }
+  .co-list {
+    padding-left: 1.2rem;
+    color: var(--cream);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin: 0;
+  }
+  .co-list--scelta li {
+    border-left: 1px solid var(--line);
+    padding-left: 0.75rem;
+    list-style: none;
+    margin-left: -0.2rem;
+  }
+  .co-nota {
+    font-style: italic;
+    color: var(--accent);
+    font-weight: 500;
+  }
+  .co-domanda-inline {
+    color: var(--accent);
+    font-style: italic;
+    border-top: 1px solid var(--line);
+    padding-top: 0.9rem;
+    margin: 0;
+  }
+  .co-domande-chiede {
+    background: #c4a8820f;
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+  }
+  .co-chiede-intro {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0 0 0.6rem;
+  }
+  .co-chiede-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .co-chiede-lista span {
+    color: var(--cream);
+    font-style: italic;
+    font-size: 0.97rem;
+  }
+  .co-grid-modi {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 0.5rem;
+  }
+  .co-modo {
+    background: #c4a88212;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--cream);
+    font-size: 0.9rem;
+    padding: 0.55rem 0.9rem;
+    font-style: italic;
+  }
+  .co-modo--wide {
+    grid-column: 1 / -1;
+  }
+  .co-section-title {
+    font-size: 1.5rem;
+    color: var(--accent);
+    margin: 0 0 0.5rem;
+  }
+  .co-section-sub {
+    color: var(--muted);
+    font-size: 0.88rem;
+    margin: 0 0 1.5rem;
+    font-style: italic;
+  }
+  .co-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.1rem;
+  }
+  .co-img-card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .co-simbolo {
+    display: block;
+    font-size: 1.8rem;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 0.15rem;
+    font-style: normal;
+  }
+  .co-img-card h3 {
+    font-size: 1rem;
+    color: var(--cream);
+    margin: 0;
+    font-family: var(--font-display);
+  }
+  .co-img-card p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    margin: 0;
+    line-height: 1.65;
+  }
+  .co-duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  @media (max-width: 680px) {
+    .co-duo {
+      grid-template-columns: 1fr;
+    }
+  }
+  .co-duo-card {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
+    border-radius: 4px;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .co-duo-card h2 {
+    color: var(--accent);
+    margin: 0;
+    font-size: 1.25rem;
+  }
+  .co-duo-card p {
+    color: var(--cream);
+    margin: 0;
+  }
+  .co-confronto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .co-confronto-title {
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 0 0 0.5rem;
+  }
+  .co-confronto-col ul {
+    padding-left: 1rem;
+    color: var(--cream);
+    font-size: 0.9rem;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .co-tensione {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .co-tensione-item {
+    padding: 0.55rem 0.9rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: var(--cream);
+  }
+  .co-tensione-item--neg {
+    background: #c052521f;
+    border-left: 2px solid #c05252;
+  }
+  .co-tensione-item--pos {
+    background: #5a9e5a1f;
+    border-left: 2px solid #5a9e5a;
+  }
+  .co-crescita-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 0.5rem;
+  }
+  .co-crescita-item {
+    background: #c4a88212;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--cream);
+    font-size: 0.9rem;
+    padding: 0.5rem 0.9rem;
+    font-style: italic;
+  }
+  .co-blocco {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 2rem;
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .co-blocco h2 {
+    color: var(--accent);
+    margin: 0;
+    font-size: 1.3rem;
+  }
+  .co-prompt {
+    color: var(--muted);
+    margin: 0;
+  }
+  .co-chip-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .co-chip {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 2rem;
+    color: var(--cream);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    padding: 0.4rem 1rem;
+    transition:
+      border-color 0.15s,
+      color 0.15s,
+      background 0.15s;
+  }
+  .co-chip:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .co-chip--on {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #171412;
+    font-weight: 600;
+  }
+  .co-label {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .co-textarea {
+    width: 100%;
+    background: #17141299;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+    resize: vertical;
+    box-sizing: border-box;
+  }
+  .co-input {
+    width: 100%;
+    background: #17141299;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    padding: 0.65rem 1rem;
+    box-sizing: border-box;
+  }
+  .co-counter {
+    font-size: 0.75rem;
+    color: var(--muted);
+    text-align: right;
+    margin: -0.4rem 0 0;
+  }
+  .co-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 4px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 700;
+    padding: 0.65rem 1.5rem;
+    align-self: flex-start;
+  }
+  .co-btn:hover {
+    opacity: 0.88;
+  }
+  .co-out {
+    background: #17141299;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+    padding: 1rem 1.25rem;
+  }
+  .co-out p {
+    color: var(--cream);
+    font-style: italic;
+    margin: 0;
+  }
+  .co-privacy {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  .co-domande {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  .co-df {
+    color: var(--cream);
+    font-size: 1rem;
+    border-left: 2px solid var(--accent);
+    padding: 0.65rem 1rem;
+    background: var(--bg-soft);
+    margin: 0;
+  }
+  .co-nav-desc {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0.4rem 0 0;
+  }
+</style>

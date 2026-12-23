@@ -1,14 +1,1110 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../../components/PageHero.astro";
-
-const title = "Riti";
-const description = "Contenuto in costruzione. Questa pagina farà parte del percorso «DIO. UNA DOMANDA» e sarà completata con materiali, attività e domande per gli studenti.";
+const title = "Riti | DIO. UNA DOMANDA";
+const description = "Gesti che danno forma al tempo.";
 ---
 
-<BaseLayout title={title} description={description}>
-  <PageHero eyebrow="Religioni" title={title} intro={description} />
-  <section class="section shell">
-    <p class="lead">Contenuto in costruzione.</p>
+<BaseLayout {title} {description}>
+  <section class="hero lesson-intro">
+    <div class="hero-inner">
+      <div class="hero-simboli" aria-hidden="true">
+        <span class="hs hs-xl">🕯</span> <span class="hs hs-md">🤲</span> <span class="hs hs-lg">⭕</span>{" "}
+        <span class="hs hs-sm">💧</span> <span class="hs hs-md">🚪</span> <span class="hs hs-sm">🔥</span>
+      </div>
+      <p class="eyebrow">Religioni</p>
+      <h1>Riti</h1>
+      <p class="hero-sub">Gesti che danno forma al tempo</p>
+      <p class="hero-frase">
+        Un rito è un gesto che dice: <em>questo momento conta.</em>
+      </p>
+    </div>
   </section>
+  <section class="section shell">
+    <div class="intro-blocco">
+      <p>Ogni giorno facciamo gesti che si ripetono.</p>
+      <div class="gesti-lista">
+        <span>Aprire gli occhi.</span>
+        <span>Controllare il telefono.</span>
+        <span>Bere qualcosa sempre nello stesso modo.</span>
+        <span>Mettere le cuffie prima di uscire.</span>
+        <span>Salutare qualcuno.</span>
+        <span>Sedersi sempre nello stesso posto.</span>
+        <span>Fare silenzio prima di iniziare.</span>
+        <span>Mandare un messaggio prima di dormire.</span>
+      </div>
+      <p>Sembra solo abitudine.</p>
+      <p class="intro-enfasi">Ma a volte è qualcosa di più.</p>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Non è solo abitudine</p>
+      <p class="band-testo">
+        Una routine si ripete. Un rito si ripete e <em>significa</em>.
+      </p>
+      <div class="confronti">
+        <div class="confronto">
+          <span class="confronto-gesto">Lavarsi le mani</span> <span class="confronto-arrow">→</span>{" "}
+          <span class="confronto-rito">può diventare purificazione.</span>
+        </div>
+        <div class="confronto">
+          <span class="confronto-gesto">Mangiare</span> <span class="confronto-arrow">→</span>{" "}
+          <span class="confronto-rito">può diventare festa, memoria, comunione.</span>
+        </div>
+        <div class="confronto">
+          <span class="confronto-gesto">Accendere una candela</span> <span class="confronto-arrow">→</span>{" "}
+          <span class="confronto-rito">può diventare attesa, preghiera, ricordo.</span>
+        </div>
+        <div class="confronto">
+          <span class="confronto-gesto">Camminare</span> <span class="confronto-arrow">→</span>{" "}
+          <span class="confronto-rito">può diventare pellegrinaggio.</span>
+        </div>
+      </div>
+      <p class="band-nota">Il rito prende un gesto normale e gli dà profondità.</p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Il rito separa un momento dal resto</p>
+    <p class="separa-intro">Ci sono momenti che non vogliamo lasciare scivolare via come tutti gli altri.</p>
+    <div class="momenti-lista">
+      <span>Nascere.</span>
+      <span>Diventare grandi.</span>
+      <span>Innamorarsi.</span>
+      <span>Chiedere perdono.</span>
+      <span>Salutare chi parte.</span>
+      <span>Ricordare chi è morto.</span>
+      <span>Entrare in una comunità.</span>
+      <span>Fare pace.</span>
+      <span>Ricominciare.</span>
+    </div>
+    <div class="rito-dice">
+      <p>Il rito serve a dire:</p>
+      <p class="rito-dice-grande">qui succede qualcosa.</p>
+      <p>Qui non siamo nel tempo qualunque. Qui bisogna fermarsi.</p>
+    </div>
+  </section>
+  <section class="section band">
+    <div class="shell">
+      <p class="label-kicker">Riti religiosi</p>
+      <p class="band-testo">
+        Ogni religione ha i suoi riti. Non per complicare la vita, ma perché alcune cose non bastano dette a
+        parole. Serve un gesto. Un tempo. Un corpo. Un oggetto. Una comunità.
+      </p>
+      <div class="rit-rel-grid">
+        <article class="rit-rel-card">
+          <span class="rit-rel-icona" aria-hidden="true">
+            🕯
+          </span>
+          <div class="rit-rel-header">
+            <strong class="rit-rel-nome">Shabbat</strong> <span class="rit-rel-trad">Ebraismo</span>
+          </div>
+          <p class="rit-rel-testo">
+            Si accendono candele, si spezza il pane, si interrompe il lavoro. Un giorno viene separato dagli altri
+            e trasformato in tempo diverso.
+          </p>
+          <p class="rit-rel-domanda">Che cosa cambia quando un giorno viene separato dagli altri?</p>
+        </article>
+        <article class="rit-rel-card">
+          <span class="rit-rel-icona" aria-hidden="true">
+            🧎
+          </span>
+          <div class="rit-rel-header">
+            <strong class="rit-rel-nome">Preghiera</strong> <span class="rit-rel-trad">Islam</span>
+          </div>
+          <p class="rit-rel-testo">
+            La preghiera quotidiana segna le ore. Ci si prepara, ci si purifica, ci si orienta. Il corpo partecipa
+            attivamente.
+          </p>
+          <p class="rit-rel-domanda">Che cosa succede quando il corpo aiuta la preghiera?</p>
+        </article>
+        <article class="rit-rel-card">
+          <span class="rit-rel-icona" aria-hidden="true">
+            🫓
+          </span>
+          <div class="rit-rel-header">
+            <strong class="rit-rel-nome">Messa</strong> <span class="rit-rel-trad">Cristianesimo</span>
+          </div>
+          <p class="rit-rel-testo">
+            Parola, pane, vino, corpo, comunità, memoria. Non è solo ascoltare — è partecipare a un gesto ripetuto
+            da secoli.
+          </p>
+          <p class="rit-rel-domanda">Perché un gesto ripetuto può restare vivo?</p>
+        </article>
+        <article class="rit-rel-card">
+          <span class="rit-rel-icona" aria-hidden="true">
+            🌸
+          </span>
+          <div class="rit-rel-header">
+            <strong class="rit-rel-nome">Offerta</strong> <span class="rit-rel-trad">Induismo</span>
+          </div>
+          <p class="rit-rel-testo">
+            Un fiore, una lampada, un profumo o del cibo possono diventare un modo per entrare in relazione con il
+            divino. Un oggetto semplice diventa gesto sacro.
+          </p>
+          <p class="rit-rel-domanda">Che cosa cambia quando qualcosa viene offerto?</p>
+        </article>
+        <article class="rit-rel-card">
+          <span class="rit-rel-icona" aria-hidden="true">
+            🧘
+          </span>
+          <div class="rit-rel-header">
+            <strong class="rit-rel-nome">Meditazione</strong> <span class="rit-rel-trad">Buddhismo</span>
+          </div>
+          <p class="rit-rel-testo">
+            Stare seduti, respirare, restare presenti. Il gesto sembra minimo. Ma proprio lì il tempo cambia forma.
+          </p>
+          <p class="rit-rel-domanda">Anche il silenzio può essere un rito?</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Altri modi di fare riti</p>
+    <div class="tipi-grid">
+      <div class="tipo-card">
+        <span class="tipo-icona" aria-hidden="true">
+          ⏱
+        </span>{" "}
+        <strong class="tipo-titolo">Riti quotidiani</strong>
+        <p class="tipo-testo">
+          Il caffè al mattino. La canzone prima di un esame. La maglia fortunata. Il messaggio della buonanotte.
+          Piccoli riti laici che ci aiutano a sentirci pronti, protetti, riconosciuti, presenti.
+        </p>
+        <p class="tipo-domanda">Quale gesto ti aiuta a entrare meglio in una giornata?</p>
+      </div>
+      <div class="tipo-card">
+        <span class="tipo-icona" aria-hidden="true">
+          🚪
+        </span>{" "}
+        <strong class="tipo-titolo">Riti di passaggio</strong>
+        <p class="tipo-testo">
+          Nascere. Diventare adulti. Sposarsi. Morire. Entrare in un gruppo. Il rito dice alla persona: non sei più
+          esattamente dove eri prima. E alla comunità: qualcosa è cambiato.
+        </p>
+        <p class="tipo-domanda">Quale passaggio della vita oggi avrebbe bisogno di un rito nuovo?</p>
+      </div>
+      <div class="tipo-card">
+        <span class="tipo-icona" aria-hidden="true">
+          👥
+        </span>{" "}
+        <strong class="tipo-titolo">Riti collettivi</strong>
+        <p class="tipo-testo">
+          Una partita. Un concerto. Una manifestazione. Un minuto di silenzio. Il corpo si muove insieme. La voce
+          si unisce. L&#39;emozione non resta solo mia — diventa nostra.
+        </p>
+        <p class="tipo-domanda">Quando hai sentito di far parte di un &quot;noi&quot;?</p>
+      </div>
+      <div class="tipo-card">
+        <span class="tipo-icona" aria-hidden="true">
+          🕳
+        </span>{" "}
+        <strong class="tipo-titolo">Riti svuotati</strong>
+        <p class="tipo-testo">
+          Non ogni rito è vivo. A volte si fa perché si è sempre fatto così. Si fa per obbligo o per paura. Un rito
+          può svuotarsi — ma può anche essere riacceso.
+        </p>
+        <p class="tipo-domanda">Che cosa sta dicendo questo gesto?</p>
+      </div>
+    </div>
+  </section>
+  <section class="section shell" id="lab">
+    <p class="label-kicker">Laboratorio: crea il tuo rito</p>
+    <p class="lab-intro">
+      Non devi inventare una religione. Devi creare un gesto che dia forma a un momento importante. Scegli un
+      momento e costruisci il tuo rito.
+    </p>
+    <div class="lab-form-grid">
+      <div class="lab-field">
+        <label for="lab-nome" class="lab-label">
+          Nome del rito
+        </label>
+        <input
+          id="lab-nome"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. Il rito dell'inizio, Il rito del perdono…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-momento" class="lab-label">
+          Momento in cui si compie
+        </label>
+        <input
+          id="lab-momento"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. ogni mattina prima di alzarmi, dopo una litigata…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-gesto" class="lab-label">
+          Gesto principale
+        </label>
+        <input
+          id="lab-gesto"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. accendere una candela, respirare tre volte…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-oggetto" class="lab-label">
+          Oggetto simbolico
+        </label>
+        <input
+          id="lab-oggetto"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. una pietra, una foto, un libro, niente…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-frase" class="lab-label">
+          Parola o frase da dire
+        </label>
+        <input
+          id="lab-frase"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. Inizia. Oppure nessuna parola."
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-chi" class="lab-label">
+          Chi partecipa
+        </label>
+        <input
+          id="lab-chi"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. solo io, io e un'altra persona, un gruppo…"
+          autocomplete="off"
+        />
+      </div>
+      <div class="lab-field">
+        <label for="lab-trasforma" class="lab-label">
+          Che cosa vuole trasformare
+        </label>
+        <input
+          id="lab-trasforma"
+          class="lab-input"
+          type="text"
+          maxlength="120"
+          placeholder="es. la paura in coraggio, il silenzio in presenza…"
+          autocomplete="off"
+        />
+      </div>
+    </div>
+    <button id="lab-btn" type="button">
+      Mostra il mio rito
+    </button>
+    <div id="lab-output" class="lab-output" hidden aria-live="polite">
+      <div class="lab-card">
+        <span class="lab-card-icona" aria-hidden="true">
+          ✦
+        </span>
+        <p class="lab-card-nome" id="out-nome"></p>
+        <div class="lab-card-body" id="out-body"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section band" id="traccia">
+    <div class="shell">
+      <p class="label-kicker">Lascia una traccia</p>
+      <p class="interact-prompt">Vorrei un rito per…</p>
+      <div class="scelte-wrap" id="scelte-wrap" role="group" aria-label="Scegli">
+        <button class="scelta-btn" data-scelta="iniziare la giornata" type="button" aria-pressed="false">
+          iniziare la giornata
+        </button>
+        <button class="scelta-btn" data-scelta="calmarmi" type="button" aria-pressed="false">
+          calmarmi
+        </button>
+        <button class="scelta-btn" data-scelta="chiedere scusa" type="button" aria-pressed="false">
+          chiedere scusa
+        </button>
+        <button class="scelta-btn" data-scelta="dire grazie" type="button" aria-pressed="false">
+          dire grazie
+        </button>
+        <button class="scelta-btn" data-scelta="ricordare qualcuno" type="button" aria-pressed="false">
+          ricordare qualcuno
+        </button>
+        <button class="scelta-btn" data-scelta="superare una paura" type="button" aria-pressed="false">
+          superare una paura
+        </button>
+        <button class="scelta-btn" data-scelta="chiudere una fase" type="button" aria-pressed="false">
+          chiudere una fase
+        </button>
+        <button class="scelta-btn" data-scelta="ricominciare" type="button" aria-pressed="false">
+          ricominciare
+        </button>
+        <button class="scelta-btn" data-scelta="sentirmi parte di un gruppo" type="button" aria-pressed="false">
+          sentirmi parte di un gruppo
+        </button>
+        <button class="scelta-btn" data-scelta="prepararmi a una prova" type="button" aria-pressed="false">
+          prepararmi a una prova
+        </button>
+        <button class="scelta-btn" data-scelta="altro" type="button" aria-pressed="false">
+          altro
+        </button>
+      </div>
+      <div id="interact-form" class="interact-form" hidden>
+        <p class="scelta-corrente">
+          Hai scelto: <strong id="scelta-label"></strong>
+        </p>
+        <label for="perche-input" class="perche-label">
+          Perché?
+        </label>
+        <input
+          id="perche-input"
+          type="text"
+          maxlength="160"
+          placeholder="in poche parole…"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button id="traccia-btn" type="button">
+          Mostra la mia traccia
+        </button>
+      </div>
+      <div id="traccia-output" class="traccia-output" hidden aria-live="polite">
+        <p id="traccia-testo"></p>
+      </div>
+      <p class="privacy-note">
+        Il sito non invia né salva questa risposta. Se vuoi conservarla, copiala prima di uscire.
+      </p>
+    </div>
+  </section>
+  <section class="section shell">
+    <p class="label-kicker">Dopo aver scelto</p>
+    <p class="df-intro">Guarda il rito che hai immaginato e chiediti:</p>
+    <div class="df-grid">
+      <div class="df-card">È solo un&#39;abitudine o ha un significato?</div>
+      <div class="df-card">Mi aiuta a fermarmi?</div>
+      <div class="df-card">Mi mette in relazione con qualcuno?</div>
+      <div class="df-card">Mi cambia dentro, anche poco?</div>
+      <div class="df-card">Che cosa ricorda?</div>
+      <div class="df-card">Che cosa apre?</div>
+      <div class="df-card">Che cosa chiude?</div>
+    </div>
+    <p class="chiusura">
+      Forse il rito comincia proprio qui:
+      <br />
+      quando un gesto smette di essere solo un gesto.
+    </p>
+  </section>
+  <section class="section shell nav-section">
+    <div class="nav-cards">
+      <a class="nav-card" href="/religioni/corpo/">
+        <h3>Corpo</h3>
+        <p>I riti passano anche dal corpo: posture, digiuni, cammini, gesti, abiti.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/cibo/">
+        <h3>Cibo</h3>
+        <p>A tavola non mangiamo solo cibo: mangiamo memoria, regole, festa e appartenenza.</p>
+      </a>{" "}
+      <a class="nav-card" href="/religioni/preghiera/">
+        <h3>Preghiera</h3>
+        <p>Quando un gesto diventa parola, silenzio, richiesta, ascolto.</p>
+      </a>
+    </div>
+    <a class="back-link" href="/religioni/">
+      ← Torna a Religioni
+    </a>
+  </section>
+  <script is:inline type="module">
+    const g = document.getElementById("lab-btn"),
+      s = document.getElementById("lab-output"),
+      a = document.getElementById("out-nome"),
+      r = document.getElementById("out-body"),
+      f = {
+        nome: "Nome",
+        momento: "Momento",
+        gesto: "Gesto",
+        oggetto: "Oggetto",
+        frase: "Frase",
+        chi: "Chi partecipa",
+        trasforma: "Trasforma",
+      };
+    g?.addEventListener("click", () => {
+      const t = ["nome", "momento", "gesto", "oggetto", "frase", "chi", "trasforma"],
+        e = {};
+      (t.forEach((o) => {
+        const E = document.getElementById(`lab-${o}`);
+        e[o] = E?.value.trim() || "—";
+      }),
+        a && (a.textContent = e.nome !== "—" ? e.nome : "Il mio rito"));
+      const b = t
+        .filter((o) => o !== "nome")
+        .map(
+          (o) => `<div class="out-row"><span class="out-key">${f[o]}</span><span class="out-val">${e[o]}</span>
+</div>`,
+        )
+        .join("");
+      (r && (r.innerHTML = b), (s.hidden = !1), s.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    const l = document.getElementById("scelte-wrap"),
+      i = document.getElementById("interact-form"),
+      d = document.getElementById("scelta-label"),
+      u = document.getElementById("perche-input"),
+      p = document.getElementById("traccia-btn"),
+      c = document.getElementById("traccia-output"),
+      m = document.getElementById("traccia-testo");
+    let n = "";
+    l?.querySelectorAll(".scelta-btn").forEach((t) => {
+      t.addEventListener("click", () => {
+        (l.querySelectorAll(".scelta-btn").forEach((e) => {
+          (e.classList.remove("scelta-btn--on"), e.setAttribute("aria-pressed", "false"));
+        }),
+          t.classList.add("scelta-btn--on"),
+          t.setAttribute("aria-pressed", "true"),
+          (n = t.dataset.scelta || ""),
+          d && (d.textContent = n),
+          (i.hidden = !1),
+          (c.hidden = !0),
+          i.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+      });
+    });
+    p?.addEventListener("click", () => {
+      if (!n) return;
+      const t = u?.value.trim(),
+        e = t ? `Vorrei un rito per ${n}, perché ${t}.` : `Vorrei un rito per ${n}.`;
+      (m && (m.textContent = e), (c.hidden = !1), c.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    });
+    u?.addEventListener("keydown", (t) => {
+      t.key === "Enter" && p?.click();
+    });
+  </script>
 </BaseLayout>
+
+<style>
+  .hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 1.5rem 4rem;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero-inner {
+    max-width: 680px;
+  }
+  .hero-simboli {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.2;
+  }
+  .hs {
+    line-height: 1;
+  }
+  .hs-sm {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+  }
+  .hs-md {
+    font-size: clamp(1.5rem, 4vw, 2.4rem);
+  }
+  .hs-lg {
+    font-size: clamp(2rem, 5.5vw, 3.5rem);
+  }
+  .hs-xl {
+    font-size: clamp(2.8rem, 7vw, 5rem);
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+  }
+  h1 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 9vw, 6rem);
+    font-weight: 500;
+    line-height: 1;
+    margin: 0 0 0.75rem;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.8vw, 1.5rem);
+    line-height: 1.4;
+    margin: 0 0 1.25rem;
+  }
+  .hero-frase {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(0.95rem, 2.5vw, 1.2rem);
+    line-height: 1.5;
+    margin: 0;
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    border-radius: 8px;
+    padding: 0.75rem 1.25rem;
+    display: inline-block;
+  }
+  .hero-frase em {
+    color: var(--accent);
+    font-style: italic;
+  }
+  .section {
+    padding: 4.5rem 0;
+  }
+  .shell {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  .band {
+    background: #f6eddb06;
+  }
+  .label-kicker {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin: 0 0 2rem;
+  }
+  .intro-blocco {
+    display: grid;
+    gap: 1.25rem;
+    max-width: 600px;
+  }
+  .intro-blocco > p {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+  }
+  .gesti-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .gesti-lista span {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    padding-left: 0.9rem;
+    border-left: 1px solid var(--line);
+  }
+  .intro-enfasi {
+    color: var(--cream) !important;
+    font-family: var(--font-display);
+    font-size: 1rem !important;
+    font-style: italic;
+  }
+  .band-testo {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0 0 1.5rem;
+    max-width: 620px;
+  }
+  .band-testo em {
+    color: var(--cream);
+    font-style: italic;
+  }
+  .band-nota {
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin: 0;
+    border-left: 2px solid var(--accent);
+    padding-left: 1rem;
+  }
+  .confronti {
+    display: grid;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    max-width: 580px;
+  }
+  .confronto {
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+    gap: 0.75rem;
+    align-items: baseline;
+    padding: 0.6rem 0.9rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+  .confronto-gesto {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .confronto-arrow {
+    color: var(--accent);
+    font-size: 0.9rem;
+  }
+  .confronto-rito {
+    color: var(--cream);
+    font-size: 0.88rem;
+    font-style: italic;
+  }
+  .separa-intro {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: -1rem 0 1.25rem;
+  }
+  .momenti-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-bottom: 2rem;
+    max-width: 480px;
+  }
+  .momenti-lista span {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    padding-left: 0.9rem;
+    border-left: 1px solid var(--line);
+  }
+  .rito-dice {
+    max-width: 540px;
+  }
+  .rito-dice > p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.75;
+    margin: 0 0 0.3rem;
+  }
+  .rito-dice-grande {
+    color: var(--cream) !important;
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 4vw, 2rem) !important;
+    font-weight: 500;
+    margin: 0 0 0.5rem !important;
+  }
+  .rit-rel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  .rit-rel-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.4rem;
+    display: grid;
+    gap: 0.65rem;
+    transition: border-color 0.2s;
+  }
+  .rit-rel-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .rit-rel-icona {
+    font-size: 1.5rem;
+    line-height: 1;
+  }
+  .rit-rel-header {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  .rit-rel-nome {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+  }
+  .rit-rel-trad {
+    color: var(--muted);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  .rit-rel-testo {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .rit-rel-domanda {
+    color: var(--accent);
+    font-size: 0.83rem;
+    font-style: italic;
+    line-height: 1.5;
+    margin: 0;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+  .tipi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  .tipo-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.4rem;
+    display: grid;
+    gap: 0.6rem;
+    transition: border-color 0.2s;
+  }
+  .tipo-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+  .tipo-icona {
+    font-size: 1.4rem;
+    line-height: 1;
+  }
+  .tipo-titolo {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  .tipo-testo {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .tipo-domanda {
+    color: var(--accent);
+    font-size: 0.83rem;
+    font-style: italic;
+    margin: 0;
+    padding-top: 0.55rem;
+    border-top: 1px solid var(--line);
+  }
+  .lab-intro {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.75;
+    margin: -1rem 0 2rem;
+    max-width: 580px;
+  }
+  .lab-form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .lab-field {
+    display: grid;
+    gap: 0.4rem;
+  }
+  .lab-label {
+    color: var(--muted);
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+  }
+  .lab-input {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+    padding: 0.6rem 0.85rem;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .lab-input:focus {
+    border-color: var(--accent);
+  }
+  .lab-input::placeholder {
+    color: var(--muted);
+    opacity: 0.4;
+  }
+  #lab-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.8rem 1.4rem;
+    margin-bottom: 1.5rem;
+    transition: opacity 0.2s;
+  }
+  #lab-btn:hover {
+    opacity: 0.85;
+  }
+  .lab-output[hidden] {
+    display: none;
+  }
+  .lab-output {
+    animation: fadeUp 0.35s ease;
+  }
+  .lab-card {
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+    padding: 1.75rem;
+    display: grid;
+    gap: 0.75rem;
+    max-width: 540px;
+  }
+  .lab-card-icona {
+    font-size: 1.25rem;
+    line-height: 1;
+    color: var(--accent);
+  }
+  .lab-card-nome {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin: 0;
+  }
+  .lab-card-body {
+    display: grid;
+    gap: 0.5rem;
+  }
+  .out-row {
+    display: grid;
+    grid-template-columns: 9rem 1fr;
+    gap: 0.5rem;
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+  .out-key {
+    color: var(--muted);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding-top: 0.1rem;
+  }
+  .out-val {
+    color: var(--cream);
+  }
+  .interact-prompt {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.4rem);
+    margin: 0 0 1.5rem;
+  }
+  .scelte-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1.75rem;
+  }
+  .scelta-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.86rem;
+    padding: 0.4rem 0.95rem;
+    transition:
+      border-color 0.18s,
+      color 0.18s,
+      background 0.18s;
+  }
+  .scelta-btn:hover {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: var(--cream);
+  }
+  .scelta-btn--on {
+    background: #f6eddb12;
+    border-color: var(--accent);
+    color: var(--cream);
+  }
+  .interact-form {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .scelta-corrente {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .scelta-corrente strong {
+    color: var(--cream);
+  }
+  .perche-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  #perche-input {
+    background: #f6eddb0a;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    padding: 0.7rem 1rem;
+    width: 100%;
+    max-width: 460px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  #perche-input:focus {
+    border-color: var(--accent);
+  }
+  #perche-input::placeholder {
+    color: var(--muted);
+    opacity: 0.5;
+  }
+  #traccia-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #171412;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.25rem;
+    justify-self: start;
+    transition: opacity 0.2s;
+  }
+  #traccia-btn:hover {
+    opacity: 0.85;
+  }
+  .traccia-output {
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    margin: 0.5rem 0 1rem;
+    padding: 1.5rem;
+    animation: fadeUp 0.3s ease;
+  }
+  .traccia-output[hidden] {
+    display: none;
+  }
+  .traccia-output p {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    line-height: 1.55;
+    margin: 0;
+  }
+  .privacy-note {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+    margin: 0;
+  }
+  @keyframes fadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .df-intro {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: -1rem 0 1.25rem;
+  }
+  .df-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+  .df-card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: 0.86rem;
+    font-style: italic;
+    line-height: 1.55;
+    padding: 0.9rem;
+  }
+  .chiusura {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-style: italic;
+    line-height: 1.7;
+    margin: 0;
+    text-align: center;
+  }
+  .nav-section {
+    border-top: 1px solid var(--line);
+  }
+  .nav-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .nav-card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    display: block;
+    transition: border-color 0.2s;
+  }
+  .nav-card:hover {
+    border-color: var(--accent);
+  }
+  .nav-card h3 {
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 0.45rem;
+  }
+  .nav-card p {
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+  .back-link {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .back-link:hover {
+    color: var(--cream);
+  }
+  @media (max-width: 640px) {
+    .hero {
+      min-height: 70vh;
+      padding: 5rem 1.1rem 3rem;
+    }
+    .confronto {
+      grid-template-columns: 1fr;
+      gap: 0.25rem;
+    }
+    .confronto-arrow {
+      display: none;
+    }
+    #perche-input {
+      max-width: 100%;
+    }
+    #traccia-btn {
+      width: 100%;
+      justify-self: stretch;
+      text-align: center;
+    }
+    .lab-form-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

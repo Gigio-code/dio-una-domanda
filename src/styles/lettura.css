@@ -98,3 +98,8 @@
 .year-card--rich .year-lists {
   padding-left: 18px;
 }
+
+/* Le griglie dei laboratori si aprono soltanto dopo la scelta prevista. */
+main [hidden]:not([hidden="until-found"]) {
+  display: none !important;
+}

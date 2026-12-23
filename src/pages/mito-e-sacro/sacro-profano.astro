@@ -1,4 +1,5 @@
 ---
+import Scene from "../../components/Scene.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 const title = "Sacro e profano | DIO. UNA DOMANDA";
 const description = "Che cosa non vuoi venga trattato come una cosa qualunque?";
@@ -15,6 +16,7 @@ const description = "Che cosa non vuoi venga trattato come una cosa qualunque?";
       <p class="eyebrow">Mito e sacro</p>
       <h1>Sacro e profano</h1>
       <p class="hero-sub">Che cosa non vuoi venga trattato come una cosa qualunque?</p>
+      <a class="text-link" style="margin-top:1.4rem" href="#galleria">Vai alle otto immagini ↓</a>
     </div>
   </section>
   <section class="section shell">
@@ -120,107 +122,7 @@ const description = "Che cosa non vuoi venga trattato come una cosa qualunque?";
       </p>
     </div>
   </section>
-  <section class="section shell">
-    <p class="label-kicker">Galleria: sacro o profano?</p>
-    <p class="galleria-intro">
-      In classe abbiamo guardato immagini ambigue.
-      <br />
-      Non sempre c'era una risposta sola. Proprio per questo erano interessanti.
-    </p>
-    <div class="galleria-grid">
-      <article class="gal-card">
-        <span class="gal-n" aria-hidden="true">
-          1
-        </span>
-        <h2>Una cattedrale coperta da pubblicità</h2>
-        <p>
-          Un luogo antico, religioso, storico, coperto da messaggi commerciali. Il sacro appare come qualcosa da
-          custodire — qualcosa che non dovrebbe diventare sfondo per vendere. Ma non tutti reagiscono allo stesso
-          modo.
-        </p>
-        <p class="gal-domanda">Una pubblicità può cancellare il sacro di un luogo?</p>
-      </article>
-      <article class="gal-card">
-        <span class="gal-n" aria-hidden="true">
-          2
-        </span>
-        <h2>Pregare davanti a uno schermo luminoso</h2>
-        <p>
-          Se una persona prega davvero, il mezzo rovina il gesto? Forse no. La preghiera può restare vera. Ma
-          c&#39;è anche il rischio di confondere Dio con lo schermo, o di trasformare la preghiera in consumo.
-        </p>
-        <p class="gal-domanda">Il sacro dipende dal gesto o dal mezzo che usi?</p>
-      </article>
-      <article class="gal-card">
-        <span class="gal-n" aria-hidden="true">
-          3
-        </span>
-        <h2>Un atleta come icona religiosa</h2>
-        <p>
-          Maglie conservate come reliquie. Stadi come templi. Cori come preghiere. Campioni trattati come divinità.
-          Ma ammirare non è adorare. Una cosa è dire: per me è importante. Un&#39;altra è dire: per me è sacro.
-        </p>
-        <p class="gal-domanda">Quando l&#39;ammirazione diventa culto?</p>
-      </article>
-      <article class="gal-card">
-        <span class="gal-n" aria-hidden="true">
-          4
-        </span>
-        <h2>Pregare nel mercato</h2>
-        <p>
-          Una persona prega in mezzo al caos. Intorno: rumore, scambi, merci, fretta. Per qualcuno è un gesto sacro
-          fortissimo. Per qualcun altro è fuori posto: il sacro ha bisogno di silenzio.
-        </p>
-        <p class="gal-domanda">Il sacro è solo dentro di me o ha bisogno anche di un luogo adatto?</p>
-      </article>
-      <article class="gal-card">
-        <span class="gal-n" aria-hidden="true">
-          5
-        </span>
-        <h2>L&#39;Ultima Cena in un fast food</h2>
-        <p>
-          Un&#39;immagine religiosa importante messa in un contesto commerciale. Per alcuni è offensivo. Per altri
-          è ironico. Per altri ancora l&#39;immagine resta sacra anche se il contesto la banalizza.
-        </p>
-        <p class="gal-domanda">Un simbolo sacro resta sacro anche nel contesto sbagliato?</p>
-      </article>
-      <article class="gal-card">
-        <span class="gal-n" aria-hidden="true">
-          6
-        </span>
-        <h2>Un monaco con cuffie rap</h2>
-        <p>
-          Per qualcuno è profano: distrazione, mancanza di disciplina. Per qualcun altro la musica può aiutare a
-          meditare. Il problema allora non è solo la musica.
-        </p>
-        <p class="gal-domanda">Il sacro dipende dalla tradizione o dallo stato interiore?</p>
-      </article>
-      <article class="gal-card">
-        <span class="gal-n" aria-hidden="true">
-          7
-        </span>
-        <h2>Una statua sacra vandalizzata</h2>
-        <p>
-          Una statua sacra rovinata non è solo un oggetto danneggiato. È una memoria ferita. Un gesto di mancanza
-          di rispetto. Un simbolo manipolato senza cura.
-        </p>
-        <p class="gal-domanda">
-          La libertà di espressione ha un limite quando distrugge ciò che altri considerano sacro?
-        </p>
-      </article>
-      <article class="gal-card">
-        <span class="gal-n" aria-hidden="true">
-          8
-        </span>
-        <h2>Una discoteca dentro una cattedrale</h2>
-        <p>
-          Musica, luci, festa, corpi, movimento dentro un luogo nato per il silenzio. Per alcuni è chiaramente
-          profano. Per altri può esserci qualcosa di sacro nella felicità condivisa.
-        </p>
-        <p class="gal-domanda">Un luogo sacro può cambiare uso senza perdere la sua anima?</p>
-      </article>
-    </div>
-  </section>
+  <Scene />
   <section class="section band">
     <div class="shell">
       <p class="label-kicker">Tre criteri per orientarsi</p>
@@ -728,57 +630,6 @@ const description = "Che cosa non vuoi venga trattato come una cosa qualunque?";
     margin: 0;
     padding-left: 0.9rem;
     border-left: 1px solid var(--line);
-  }
-  .galleria-intro {
-    color: var(--muted);
-    font-size: 0.95rem;
-    line-height: 1.7;
-    margin: -1rem 0 2rem;
-  }
-  .galleria-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 1.1rem;
-  }
-  .gal-card {
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 1.5rem;
-    display: grid;
-    gap: 0.8rem;
-    transition: border-color 0.2s;
-  }
-  .gal-card:hover {
-    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
-  }
-  .gal-n {
-    color: var(--accent);
-    font-family: var(--font-display);
-    font-size: 1.5rem;
-    font-weight: 500;
-    line-height: 1;
-    opacity: 0.55;
-  }
-  .gal-card h2 {
-    color: var(--cream);
-    font-family: var(--font-display);
-    font-size: 1rem;
-    font-weight: 500;
-    margin: 0;
-  }
-  .gal-card p {
-    color: var(--muted);
-    font-size: 0.88rem;
-    line-height: 1.7;
-    margin: 0;
-    flex: 1;
-  }
-  .gal-domanda {
-    color: var(--accent) !important;
-    font-style: italic;
-    font-size: 0.86rem !important;
-    padding-top: 0.6rem;
-    border-top: 1px solid var(--line);
   }
   .criteri-grid {
     display: grid;
